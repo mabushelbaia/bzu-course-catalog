@@ -1,7 +1,7 @@
 {
  "term": "1261",
  "name": "First Semester 2026/2027",
- "updated_at": "2026-11-28T11:47:47+00:00",
+ "updated_at": "2026-11-29T11:58:17+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1261&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -14,7 +14,7 @@
  "counts": {
   "courses": 1170,
   "sections": 2903,
-  "instructors": 743,
+  "instructors": 744,
   "rooms": 260
  },
  "courses": [
@@ -17173,8 +17173,10 @@
     {
      "type": "Lecture",
      "number": "1",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Noura As'Ad Mohammad Khalifah",
+     "instructors": [
+      "Noura As'Ad Mohammad Khalifah"
+     ],
      "enrolled": 28,
      "capacity": null,
      "meetings": [
@@ -17190,8 +17192,10 @@
     {
      "type": "Lab",
      "number": "1",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Noura As'Ad Mohammad Khalifah",
+     "instructors": [
+      "Noura As'Ad Mohammad Khalifah"
+     ],
      "enrolled": 16,
      "capacity": null,
      "meetings": [
@@ -17655,8 +17659,10 @@
     {
      "type": "Lecture",
      "number": "12",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Noura As'Ad Mohammad Khalifah",
+     "instructors": [
+      "Noura As'Ad Mohammad Khalifah"
+     ],
      "enrolled": 3,
      "capacity": null,
      "meetings": []
@@ -17664,8 +17670,10 @@
     {
      "type": "Lecture",
      "number": "13",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Noura As'Ad Mohammad Khalifah",
+     "instructors": [
+      "Noura As'Ad Mohammad Khalifah"
+     ],
      "enrolled": 3,
      "capacity": null,
      "meetings": []
