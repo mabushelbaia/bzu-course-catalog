@@ -3,8 +3,8 @@
  "terms": {
   "1261": {
    "name": "First Semester 2026/2027",
-   "updated_at": "2026-11-29T11:58:17+00:00",
-   "hash": "56e6bd90e3af8080c10d921b3edbc4b27882f4bb38c82c16cc282dd96834da43",
+   "updated_at": "2026-11-30T13:43:03+00:00",
+   "hash": "da9ad4138d6ce9071d9b0734fc333e0448b273feff049f38e2d8b888c43b5599",
    "counts": {
     "courses": 1170,
     "sections": 2903,
@@ -623,7 +623,7 @@
   "1253",
   "1252"
  ],
- "checked_at": "2026-11-29T11:59:38+00:00",
+ "checked_at": "2026-11-30T13:44:24+00:00",
  "current": {
   "term": "1261",
   "name": "First Semester 2026/2027",
