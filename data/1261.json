@@ -1,7 +1,7 @@
 {
  "term": "1261",
  "name": "First Semester 2026/2027",
- "updated_at": "2026-11-30T13:43:03+00:00",
+ "updated_at": "2026-12-01T21:27:37+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1261&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -12,8 +12,8 @@
   "R": "Thu"
  },
  "counts": {
-  "courses": 1170,
-  "sections": 2903,
+  "courses": 1171,
+  "sections": 2906,
   "instructors": 744,
   "rooms": 260
  },
@@ -14533,7 +14533,7 @@
      "instructors": [
       "Bader Mohummad Mahmuod \"Abdalrahman Alaraj\""
      ],
-     "enrolled": 6,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -15251,7 +15251,7 @@
      "instructors": [
       "Abdul Karim Majed Mustafa Barghothi"
      ],
-     "enrolled": 50,
+     "enrolled": 49,
      "capacity": null,
      "meetings": [
       {
@@ -16090,7 +16090,7 @@
      "instructors": [
       "Sa'D Fathi Said Nimer"
      ],
-     "enrolled": 48,
+     "enrolled": 49,
      "capacity": null,
      "meetings": [
       {
@@ -30519,6 +30519,22 @@
        "building": "Masri"
       }
      ]
+    }
+   ]
+  },
+  {
+   "code": "ENET9090",
+   "prefix": "ENET",
+   "name": "QUALIFICATION EXAM",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 11,
+     "capacity": null,
+     "meetings": []
     }
    ]
   },
@@ -50628,6 +50644,17 @@
      "enrolled": 1,
      "capacity": null,
      "meetings": []
+    },
+    {
+     "type": "Lecture",
+     "number": "7",
+     "instructor": "Farid Mohammad Farid Irshaid",
+     "instructors": [
+      "Farid Mohammad Farid Irshaid"
+     ],
+     "enrolled": 1,
+     "capacity": null,
+     "meetings": []
     }
    ]
   },
@@ -57077,6 +57104,17 @@
      "instructor": "Mahmoud W. M. Kaied",
      "instructors": [
       "Mahmoud W. M. Kaied"
+     ],
+     "enrolled": 1,
+     "capacity": null,
+     "meetings": []
+    },
+    {
+     "type": "Lecture",
+     "number": "6",
+     "instructor": "Tareq Gazi Ayesh Raja",
+     "instructors": [
+      "Tareq Gazi Ayesh Raja"
      ],
      "enrolled": 1,
      "capacity": null,

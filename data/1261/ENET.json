@@ -1,7 +1,7 @@
 {
  "term": "1261",
  "name": "First Semester 2026/2027",
- "updated_at": "2026-11-14T16:23:19+00:00",
+ "updated_at": "2026-12-01T21:27:37+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1261&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -13,12 +13,28 @@
  },
  "prefix": "ENET",
  "counts": {
-  "courses": 4,
-  "sections": 4,
+  "courses": 5,
+  "sections": 5,
   "instructors": 6,
   "rooms": 4
  },
  "courses": [
+  {
+   "code": "ENET9090",
+   "prefix": "ENET",
+   "name": "QUALIFICATION EXAM",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 11,
+     "capacity": null,
+     "meetings": []
+    }
+   ]
+  },
   {
    "code": "ENET9312",
    "prefix": "ENET",
