@@ -1,7 +1,7 @@
 {
  "term": "1261",
  "name": "First Semester 2026/2027",
- "updated_at": "2026-11-24T13:45:28+00:00",
+ "updated_at": "2026-12-03T02:20:32+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1261&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -13,8 +13,8 @@
  },
  "prefix": "COVA",
  "counts": {
-  "courses": 17,
-  "sections": 23,
+  "courses": 15,
+  "sections": 20,
   "instructors": 8,
   "rooms": 0
  },
@@ -466,37 +466,6 @@
    ]
   },
   {
-   "code": "COVA4300",
-   "prefix": "COVA",
-   "name": "SEMINAR",
-   "sections": [
-    {
-     "type": "Lecture",
-     "number": "1",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
-     "capacity": null,
-     "meetings": [
-      {
-       "day": "S",
-       "start": "11:00",
-       "end": "12:20",
-       "room": null,
-       "building": null
-      },
-      {
-       "day": "M",
-       "start": "11:00",
-       "end": "12:20",
-       "room": null,
-       "building": null
-      }
-     ]
-    }
-   ]
-  },
-  {
    "code": "COVA4311",
    "prefix": "COVA",
    "name": "GRADUATION PROJECT 1",
@@ -509,17 +478,6 @@
       "Bashar Mustafa Mohammed Khalaf"
      ],
      "enrolled": 1,
-     "capacity": null,
-     "meetings": []
-    },
-    {
-     "type": "Lecture",
-     "number": "2",
-     "instructor": "Rula Helmi Sadeq Halawani",
-     "instructors": [
-      "Rula Helmi Sadeq Halawani"
-     ],
-     "enrolled": 0,
      "capacity": null,
      "meetings": []
     },
@@ -584,32 +542,6 @@
        "day": "W",
        "start": "13:00",
        "end": "17:20",
-       "room": null,
-       "building": null
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "code": "COVA4380",
-   "prefix": "COVA",
-   "name": "CONTEMPORARY DEBATES IN VISUAL ART PRACTICES",
-   "sections": [
-    {
-     "type": "Lecture",
-     "number": "1",
-     "instructor": "Reem N. A. Masri",
-     "instructors": [
-      "Reem N. A. Masri"
-     ],
-     "enrolled": 0,
-     "capacity": null,
-     "meetings": [
-      {
-       "day": "M",
-       "start": "09:00",
-       "end": "11:50",
        "room": null,
        "building": null
       }

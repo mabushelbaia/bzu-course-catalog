@@ -1,7 +1,7 @@
 {
  "term": "1261",
  "name": "First Semester 2026/2027",
- "updated_at": "2026-11-25T12:57:53+00:00",
+ "updated_at": "2026-12-03T02:20:32+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1261&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -14,7 +14,7 @@
  "prefix": "PRLW",
  "counts": {
   "courses": 9,
-  "sections": 18,
+  "sections": 19,
   "instructors": 8,
   "rooms": 4
  },
@@ -346,6 +346,17 @@
      "instructor": "Mahmoud M. I. Dodeen",
      "instructors": [
       "Mahmoud M. I. Dodeen"
+     ],
+     "enrolled": 1,
+     "capacity": null,
+     "meetings": []
+    },
+    {
+     "type": "Lecture",
+     "number": "10",
+     "instructor": "Diab Mohammad Diab Alshikh",
+     "instructors": [
+      "Diab Mohammad Diab Alshikh"
      ],
      "enrolled": 1,
      "capacity": null,
