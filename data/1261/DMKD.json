@@ -1,7 +1,7 @@
 {
  "term": "1261",
  "name": "First Semester 2026/2027",
- "updated_at": "2026-11-14T16:23:19+00:00",
+ "updated_at": "2026-12-04T04:19:08+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1261&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -15,7 +15,7 @@
  "counts": {
   "courses": 3,
   "sections": 3,
-  "instructors": 1,
+  "instructors": 2,
   "rooms": 0
  },
  "courses": [
@@ -74,8 +74,10 @@
     {
      "type": "Lecture",
      "number": "1",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Carmen Nader Mounir Martha",
+     "instructors": [
+      "Carmen Nader Mounir Martha"
+     ],
      "enrolled": 31,
      "capacity": null,
      "meetings": []
@@ -90,8 +92,10 @@
     {
      "type": "Lecture",
      "number": "1",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Nibal Mohammad Khalil Al-Thwabteh",
+     "instructors": [
+      "Nibal Mohammad Khalil Al-Thwabteh"
+     ],
      "enrolled": 31,
      "capacity": null,
      "meetings": []

@@ -1,7 +1,7 @@
 {
  "term": "1261",
  "name": "First Semester 2026/2027",
- "updated_at": "2026-12-01T21:27:37+00:00",
+ "updated_at": "2026-12-04T04:19:08+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1261&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -27,8 +27,10 @@
     {
      "type": "Lecture",
      "number": "1",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Ahmed Mohammed Ahmed Abu Hanieh",
+     "instructors": [
+      "Ahmed Mohammed Ahmed Abu Hanieh"
+     ],
      "enrolled": 11,
      "capacity": null,
      "meetings": []
