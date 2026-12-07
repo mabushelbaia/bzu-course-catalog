@@ -1,7 +1,7 @@
 {
  "term": "1261",
  "name": "First Semester 2026/2027",
- "updated_at": "2026-12-01T21:27:37+00:00",
+ "updated_at": "2026-12-07T13:29:01+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1261&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -14,7 +14,7 @@
  "prefix": "PHED",
  "counts": {
   "courses": 32,
-  "sections": 62,
+  "sections": 63,
   "instructors": 8,
   "rooms": 17
  },
@@ -1489,6 +1489,17 @@
     {
      "type": "Lecture",
      "number": "6",
+     "instructor": "Tareq Gazi Ayesh Raja",
+     "instructors": [
+      "Tareq Gazi Ayesh Raja"
+     ],
+     "enrolled": 1,
+     "capacity": null,
+     "meetings": []
+    },
+    {
+     "type": "Lecture",
+     "number": "7",
      "instructor": "Tareq Gazi Ayesh Raja",
      "instructors": [
       "Tareq Gazi Ayesh Raja"
