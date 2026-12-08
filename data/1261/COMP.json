@@ -1,7 +1,7 @@
 {
  "term": "1261",
  "name": "First Semester 2026/2027",
- "updated_at": "2026-12-07T13:29:01+00:00",
+ "updated_at": "2026-12-08T14:28:23+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1261&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -13,7 +13,7 @@
  },
  "prefix": "COMP",
  "counts": {
-  "courses": 37,
+  "courses": 38,
   "sections": 216,
   "instructors": 48,
   "rooms": 31
@@ -2880,17 +2880,6 @@
     },
     {
      "type": "Lecture",
-     "number": "24",
-     "instructor": "Hisham W. Y. Ihshaish",
-     "instructors": [
-      "Hisham W. Y. Ihshaish"
-     ],
-     "enrolled": 3,
-     "capacity": null,
-     "meetings": []
-    },
-    {
-     "type": "Lecture",
      "number": "25",
      "instructor": "Fadi Atta Aredi Khalil",
      "instructors": [
@@ -3027,6 +3016,24 @@
      "instructor": "Ruba N. S. Awadallah",
      "instructors": [
       "Ruba N. S. Awadallah"
+     ],
+     "enrolled": 3,
+     "capacity": null,
+     "meetings": []
+    }
+   ]
+  },
+  {
+   "code": "COMP4250",
+   "prefix": "COMP",
+   "name": "INTRODUCTION TO INDUSTRY-ORIENTED APPLIED GRADUATION PROJECT IN COMPUTER SCIENCE",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Hisham W. Y. Ihshaish",
+     "instructors": [
+      "Hisham W. Y. Ihshaish"
      ],
      "enrolled": 3,
      "capacity": null,

@@ -1,7 +1,7 @@
 {
  "term": "1261",
  "name": "First Semester 2026/2027",
- "updated_at": "2026-11-19T11:42:46+00:00",
+ "updated_at": "2026-12-08T14:28:23+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1261&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -13,8 +13,8 @@
  },
  "prefix": "ENCS",
  "counts": {
-  "courses": 38,
-  "sections": 210,
+  "courses": 40,
+  "sections": 211,
   "instructors": 44,
   "rooms": 29
  },
@@ -2931,17 +2931,6 @@
     },
     {
      "type": "Lecture",
-     "number": "36",
-     "instructor": "Hanna Saba Hanna Bullata",
-     "instructors": [
-      "Hanna Saba Hanna Bullata"
-     ],
-     "enrolled": 3,
-     "capacity": null,
-     "meetings": []
-    },
-    {
-     "type": "Lecture",
      "number": "37",
      "instructor": "Yousef T. Y. Abuhamda",
      "instructors": [
@@ -2991,9 +2980,17 @@
      "instructors": [
       "Yousef T. Y. Abuhamda"
      ],
-     "enrolled": 3,
+     "enrolled": 0,
      "capacity": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": "S",
+       "start": "07:00",
+       "end": "07:50",
+       "room": null,
+       "building": null
+      }
+     ]
     },
     {
      "type": "Lecture",
@@ -3152,6 +3149,35 @@
    ]
   },
   {
+   "code": "ENCS5250",
+   "prefix": "ENCS",
+   "name": "INTRODUCTION TO INDUSTRY-ORIENTED APPLIED GRADUATION PROJECT IN COMPUTER ENGINEERING",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Hanna Saba Hanna Bullata",
+     "instructors": [
+      "Hanna Saba Hanna Bullata"
+     ],
+     "enrolled": 3,
+     "capacity": null,
+     "meetings": []
+    },
+    {
+     "type": "Lecture",
+     "number": "2",
+     "instructor": "Yousef T. Y. Abuhamda",
+     "instructors": [
+      "Yousef T. Y. Abuhamda"
+     ],
+     "enrolled": 3,
+     "capacity": null,
+     "meetings": []
+    }
+   ]
+  },
+  {
    "code": "ENCS5300",
    "prefix": "ENCS",
    "name": "GRADUATION PROJECT",
@@ -3241,17 +3267,6 @@
       "Ismail Mohammad Mousa Khater"
      ],
      "enrolled": 3,
-     "capacity": null,
-     "meetings": []
-    },
-    {
-     "type": "Lecture",
-     "number": "9",
-     "instructor": "Ismail Mohammad Mousa Khater",
-     "instructors": [
-      "Ismail Mohammad Mousa Khater"
-     ],
-     "enrolled": 2,
      "capacity": null,
      "meetings": []
     },
@@ -3875,6 +3890,24 @@
        "building": "Masri"
       }
      ]
+    }
+   ]
+  },
+  {
+   "code": "ENCS5350",
+   "prefix": "ENCS",
+   "name": "GRADUATION INDUSTRY-ORIENTED APPLIED PROJECT IN COMPUTER ENGINEERING",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Ismail Mohammad Mousa Khater",
+     "instructors": [
+      "Ismail Mohammad Mousa Khater"
+     ],
+     "enrolled": 2,
+     "capacity": null,
+     "meetings": []
     }
    ]
   }
