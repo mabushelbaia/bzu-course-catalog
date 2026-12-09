@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T02:22:08+00:00",
+ "updated_at": "2026-12-09T16:47:51+00:00",
  "years": {
   "2026/2027": {
    "source": "https://ritaj.birzeit.edu/be1/en/academic/academic-calendar/public-academic-calendar?academic-year=2026%2F2027",
@@ -64,17 +64,16 @@
      "end": "2027-01-01"
     },
     {
-     "date": "2027-01-07",
+     "date": "2027-01-05",
      "kind": "holiday",
-     "title": "Christmas (Eastern)",
-     "ar": "عطلة بمناسبة عيد الميلاد المجيد (حسب التقويم الشرقي)"
+     "title": "Isra and Mi'raj",
+     "ar": "عطلة بمناسبة ذكرى الإسراء والمعراج"
     },
     {
      "date": "2027-01-07",
      "kind": "holiday",
-     "title": "Isra and Mi'raj",
-     "ar": "عطلة بمناسبة ذكرى الإسراء والمعراج (متوقع)",
-     "expected": true
+     "title": "Christmas (Eastern)",
+     "ar": "عطلة بمناسبة عيد الميلاد المجيد (حسب التقويم الشرقي)"
     },
     {
      "date": "2027-01-20",
