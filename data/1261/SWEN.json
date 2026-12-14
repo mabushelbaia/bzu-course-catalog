@@ -1,7 +1,7 @@
 {
  "term": "1261",
  "name": "First Semester 2026/2027",
- "updated_at": "2026-11-14T16:23:19+00:00",
+ "updated_at": "2026-12-14T19:18:07+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1261&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -13,10 +13,10 @@
  },
  "prefix": "SWEN",
  "counts": {
-  "courses": 6,
-  "sections": 13,
+  "courses": 5,
+  "sections": 12,
   "instructors": 7,
-  "rooms": 5
+  "rooms": 4
  },
  "courses": [
   {
@@ -117,30 +117,6 @@
        "start": "11:00",
        "end": "13:50",
        "room": "Masri505",
-       "building": "Masri"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "code": "SWEN831",
-   "prefix": "SWEN",
-   "name": "SEMINAR 2",
-   "sections": [
-    {
-     "type": "Lecture",
-     "number": "1",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
-     "capacity": null,
-     "meetings": [
-      {
-       "day": "S",
-       "start": "11:00",
-       "end": "13:50",
-       "room": "Masri403",
        "building": "Masri"
       }
      ]

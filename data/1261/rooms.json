@@ -1,7 +1,7 @@
 {
  "term": "1261",
  "name": "First Semester 2026/2027",
- "updated_at": "2026-12-09T16:46:48+00:00",
+ "updated_at": "2026-12-14T19:18:07+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1261&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -10654,7 +10654,7 @@
    [
     "DSIN2230",
     "1",
-    "Yousef M. Y. Khateeb",
+    "Yousef Mwwafaq Yousef Khatib",
     "M",
     "08:00",
     "10:50"
@@ -10670,7 +10670,7 @@
    [
     "DSIN2230",
     "1",
-    "Yousef M. Y. Khateeb",
+    "Yousef Mwwafaq Yousef Khatib",
     "W",
     "08:00",
     "10:50"
@@ -16803,14 +16803,6 @@
    ]
   ],
   "Masri403": [
-   [
-    "SWEN831",
-    "1",
-    null,
-    "S",
-    "11:00",
-    "13:50"
-   ],
    [
     "COMP2311",
     "3",

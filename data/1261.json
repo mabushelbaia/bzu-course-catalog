@@ -1,7 +1,7 @@
 {
  "term": "1261",
  "name": "First Semester 2026/2027",
- "updated_at": "2026-12-09T16:46:48+00:00",
+ "updated_at": "2026-12-14T19:18:07+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1261&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -12,8 +12,8 @@
   "R": "Thu"
  },
  "counts": {
-  "courses": 1172,
-  "sections": 2903,
+  "courses": 1171,
+  "sections": 2902,
   "instructors": 745,
   "rooms": 260
  },
@@ -18089,9 +18089,9 @@
     {
      "type": "Lecture",
      "number": "1",
-     "instructor": "Yousef M. Y. Khateeb",
+     "instructor": "Yousef Mwwafaq Yousef Khatib",
      "instructors": [
-      "Yousef M. Y. Khateeb"
+      "Yousef Mwwafaq Yousef Khatib"
      ],
      "enrolled": 15,
      "capacity": null,
@@ -18458,9 +18458,9 @@
     {
      "type": "Lab",
      "number": "2",
-     "instructor": "Yousef M. Y. Khateeb",
+     "instructor": "Yousef Mwwafaq Yousef Khatib",
      "instructors": [
-      "Yousef M. Y. Khateeb"
+      "Yousef Mwwafaq Yousef Khatib"
      ],
      "enrolled": 21,
      "capacity": null,
@@ -63898,30 +63898,6 @@
        "start": "11:00",
        "end": "13:50",
        "room": "Masri505",
-       "building": "Masri"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "code": "SWEN831",
-   "prefix": "SWEN",
-   "name": "SEMINAR 2",
-   "sections": [
-    {
-     "type": "Lecture",
-     "number": "1",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
-     "capacity": null,
-     "meetings": [
-      {
-       "day": "S",
-       "start": "11:00",
-       "end": "13:50",
-       "room": "Masri403",
        "building": "Masri"
       }
      ]
