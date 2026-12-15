@@ -1,7 +1,7 @@
 {
  "term": "1261",
  "name": "First Semester 2026/2027",
- "updated_at": "2026-12-14T19:18:07+00:00",
+ "updated_at": "2026-12-15T23:08:56+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1261&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -12,9 +12,9 @@
   "R": "Thu"
  },
  "counts": {
-  "courses": 1171,
-  "sections": 2902,
-  "instructors": 745,
+  "courses": 1170,
+  "sections": 2895,
+  "instructors": 746,
   "rooms": 260
  },
  "courses": [
@@ -13419,76 +13419,6 @@
        "building": "Masri"
       }
      ]
-    }
-   ]
-  },
-  {
-   "code": "COMP9303",
-   "prefix": "COMP",
-   "name": "DIRECTED STUDY IN COMPUTER SCIENCE",
-   "sections": [
-    {
-     "type": "Lecture",
-     "number": "1",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
-     "capacity": null,
-     "meetings": []
-    },
-    {
-     "type": "Lecture",
-     "number": "2",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
-     "capacity": null,
-     "meetings": []
-    },
-    {
-     "type": "Lecture",
-     "number": "3",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
-     "capacity": null,
-     "meetings": []
-    },
-    {
-     "type": "Lecture",
-     "number": "4",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
-     "capacity": null,
-     "meetings": []
-    },
-    {
-     "type": "Lecture",
-     "number": "5",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
-     "capacity": null,
-     "meetings": []
-    },
-    {
-     "type": "Lecture",
-     "number": "6",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
-     "capacity": null,
-     "meetings": []
-    },
-    {
-     "type": "Lecture",
-     "number": "7",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
-     "capacity": null,
-     "meetings": []
     }
    ]
   },
@@ -31711,8 +31641,9 @@
     {
      "type": "Lecture",
      "number": "4",
-     "instructor": "Majida \"Mohammed Yousef\" Fahmi Dajani",
+     "instructor": "Mahmud Mohammad Abdallah Abu Katish, Majida \"Mohammed Yousef\" Fahmi Dajani",
      "instructors": [
+      "Mahmud Mohammad Abdallah Abu Katish",
       "Majida \"Mohammed Yousef\" Fahmi Dajani"
      ],
      "enrolled": 30,
@@ -42258,7 +42189,7 @@
      "instructors": [
       "Nabih Ibrahim Mohammad Bashir"
      ],
-     "enrolled": 11,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
