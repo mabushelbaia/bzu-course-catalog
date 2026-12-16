@@ -1,7 +1,7 @@
 {
  "term": "1261",
  "name": "First Semester 2026/2027",
- "updated_at": "2026-12-15T23:08:56+00:00",
+ "updated_at": "2026-12-16T14:25:42+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1261&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -15,7 +15,7 @@
  "counts": {
   "courses": 11,
   "sections": 95,
-  "instructors": 41,
+  "instructors": 40,
   "rooms": 49
  },
  "courses": [
@@ -1137,9 +1137,9 @@
     {
      "type": "Lecture",
      "number": "4",
-     "instructor": "Mahmud Mohammad Abdallah Abu Katish, Majida \"Mohammed Yousef\" Fahmi Dajani",
+     "instructor": "Mahmoud Mustafa Ali Bsharat, Majida \"Mohammed Yousef\" Fahmi Dajani",
      "instructors": [
-      "Mahmud Mohammad Abdallah Abu Katish",
+      "Mahmoud Mustafa Ali Bsharat",
       "Majida \"Mohammed Yousef\" Fahmi Dajani"
      ],
      "enrolled": 30,
