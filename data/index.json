@@ -3,11 +3,11 @@
  "terms": {
   "1261": {
    "name": "First Semester 2026/2027",
-   "updated_at": "2026-12-16T14:25:42+00:00",
-   "hash": "851f32a41909235e6defa36e25a577cba51845f20370df07ce416dd767f2d239",
+   "updated_at": "2026-12-17T09:52:29+00:00",
+   "hash": "feb9ba98a05e71ccfbfd9cca8c2d7d3df6452f8d34b7629b92c5ade4bc03616b",
    "counts": {
     "courses": 1170,
-    "sections": 2895,
+    "sections": 2893,
     "instructors": 745,
     "rooms": 260
    },
@@ -623,7 +623,7 @@
   "1253",
   "1252"
  ],
- "checked_at": "2026-12-16T14:27:08+00:00",
+ "checked_at": "2026-12-17T09:53:56+00:00",
  "current": {
   "term": "1261",
   "name": "First Semester 2026/2027",

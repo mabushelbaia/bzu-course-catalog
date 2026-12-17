@@ -1,7 +1,7 @@
 {
  "term": "1261",
  "name": "First Semester 2026/2027",
- "updated_at": "2026-12-14T19:18:07+00:00",
+ "updated_at": "2026-12-17T09:52:29+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1261&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -14,7 +14,7 @@
  "prefix": "DSIN",
  "counts": {
   "courses": 20,
-  "sections": 60,
+  "sections": 58,
   "instructors": 23,
   "rooms": 7
  },
@@ -1112,17 +1112,6 @@
     },
     {
      "type": "Lecture",
-     "number": "6",
-     "instructor": "Dima Jaser Najeeb Yaser",
-     "instructors": [
-      "Dima Jaser Najeeb Yaser"
-     ],
-     "enrolled": 0,
-     "capacity": null,
-     "meetings": []
-    },
-    {
-     "type": "Lecture",
      "number": "7",
      "instructor": "Shatha O. N. Safi",
      "instructors": [
@@ -1140,17 +1129,6 @@
       "Haider Fadel Nasereddin Nasereddin"
      ],
      "enrolled": 3,
-     "capacity": null,
-     "meetings": []
-    },
-    {
-     "type": "Lecture",
-     "number": "9",
-     "instructor": "Samara Mahmoud Shehadeh Abughanam",
-     "instructors": [
-      "Samara Mahmoud Shehadeh Abughanam"
-     ],
-     "enrolled": 0,
      "capacity": null,
      "meetings": []
     },
