@@ -27,3 +27,10 @@ def test_fetch_error_names_the_page_it_got(monkeypatch):
     monkeypatch.setattr(fetching.httpx, "post", fake_post(["<title> Maintenance </title>"] * 10))
     with pytest.raises(fetching.FetchError, match="title='Maintenance'"):
         fetching.fetch("https://example.test", attempts=2)
+
+
+def test_fetch_error_shows_a_short_stub(monkeypatch):
+    monkeypatch.setattr(fetching.time, "sleep", lambda s: None)
+    monkeypatch.setattr(fetching.httpx, "post", fake_post(["<html><body>Term not open</body></html>"] * 10))
+    with pytest.raises(fetching.FetchError, match="Term not open"):
+        fetching.fetch("https://example.test", attempts=1)

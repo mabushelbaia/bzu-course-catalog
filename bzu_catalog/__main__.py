@@ -130,12 +130,24 @@ def cmd_scrape(args) -> None:
     out = Path(args.out)
     index = load_index(out)
     fetching.wait_for_flaresolverr()
-    pages: dict[str, tuple[str, str]] = {}
+    pages: dict[str, tuple[str, str] | None] = {}
+    published = set(index.get("published_terms", []))
 
     def get(code: str) -> tuple[str, str] | None:
         """The page for a semester, or None when Ritaj hasn't published it (it shows another one instead)."""
         if code not in pages:
-            url, html = fetching.fetch_term(code)
+            try:
+                # A term we never published gets two tries, not the full retry schedule
+                url, html = fetching.fetch_term(code, attempts=None if code in published else 2)
+            except fetching.FetchError as e:
+                # The menu lists semesters before Ritaj publishes them, and for some of those it now
+                # answers with a short stub instead of falling back to the current semester. A term we
+                # have never published can't be fetched yet; one we have published must still fail the run.
+                if code in published:
+                    raise
+                print(f"  {code}: could not be fetched ({e}); treating it as not published yet")
+                pages[code] = None
+                return None
             shown = shown_term(html)
             # Keep whatever page came back under the semester it really shows, to avoid fetching it twice
             if shown:
@@ -144,10 +156,15 @@ def cmd_scrape(args) -> None:
                 pages.setdefault(code, None)
         return pages.get(code)
 
-    # Any page carries the full semester list; start from the newest one we know of
-    seed = args.terms[0] if args.terms else (index["available_terms"][0]["code"] if index["available_terms"] else "1253")
-    get(seed)
-    html = next((p[1] for p in pages.values() if p), "")
+    # Any page carries the full semester list, so start from one we know is published: the newest entry
+    # in the menu may not be, and fetching it first could fail the whole run
+    seeds = list(dict.fromkeys([*index.get("published_terms", []), *(args.terms or []), "1253"]))
+    html = ""
+    for seed in seeds:
+        page = get(seed)
+        if page:
+            html = page[1]
+            break
     terms = parse_terms(html)
     if terms:
         index["available_terms"] = terms

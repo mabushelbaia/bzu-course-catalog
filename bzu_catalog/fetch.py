@@ -53,7 +53,9 @@ def fetch(url: str, attempts: int = len(BACKOFF) + 1, marker: str = "Course Brow
             if data.get("status") == "ok" and sol.get("status") == 200 and marker in body:
                 return body
             last = (f"status={data.get('status')} http={sol.get('status')} message={data.get('message')} "
-                    f"title={page_title(body)!r} length={len(body)}")
+                    f"title={page_title(body)!r} length={len(body)}"
+                    # A short page is an error stub, not a catalog: show its start so a failure says why
+                    + (f" body={' '.join(body.split())[:200]!r}" if len(body) < 2000 else ""))
         except (httpx.HTTPError, ValueError) as e:
             last = repr(e)
         if i < attempts - 1:
@@ -63,9 +65,9 @@ def fetch(url: str, attempts: int = len(BACKOFF) + 1, marker: str = "Course Brow
     raise FetchError(f"Could not fetch {url} after {attempts} attempts: {last}")
 
 
-def fetch_term(term: str) -> tuple[str, str]:
+def fetch_term(term: str, attempts: int | None = None) -> tuple[str, str]:
     url = COURSES_URL.format(term=term)
-    return url, fetch(url)
+    return url, fetch(url, **({"attempts": attempts} if attempts else {}))
 
 
 def fetch_hierarchy() -> tuple[str, str]:
