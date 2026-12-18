@@ -1,0 +1,163 @@
+{
+ "term": "1262",
+ "name": "Second Semester 2026/2027",
+ "updated_at": "2026-12-18T16:20:10+00:00",
+ "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
+ "days": {
+  "S": "Sat",
+  "U": "Sun",
+  "M": "Mon",
+  "T": "Tue",
+  "W": "Wed",
+  "R": "Thu"
+ },
+ "prefix": "MDGD",
+ "counts": {
+  "courses": 5,
+  "sections": 7,
+  "instructors": 3,
+  "rooms": 2
+ },
+ "courses": [
+  {
+   "code": "MDGD6300",
+   "prefix": "MDGD",
+   "name": "COMMUNICATION THEORIES AND MEDIA PHILOSOPHY IN THE DIGITAL ENVIRONMENT",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Walid Omar Awad Shurafa",
+     "instructors": [
+      "Walid Omar Awad Shurafa"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "08:00",
+       "end": "10:50",
+       "room": "Masrouji016",
+       "building": "Masrouji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDGD6310",
+   "prefix": "MDGD",
+   "name": "SCIENTIFIC RESEARCH IN DIGITAL MEDIA STUDIES",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Bassam Rizeq Mofleh Ewaida",
+     "instructors": [
+      "Bassam Rizeq Mofleh Ewaida"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "11:00",
+       "end": "13:50",
+       "room": "Masrouji016",
+       "building": "Masrouji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDGD6320",
+   "prefix": "MDGD",
+   "name": "PALESTINIAN AND ARAB DIGITAL MEDIA",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "Masrouji016",
+       "building": "Masrouji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDGD7320",
+   "prefix": "MDGD",
+   "name": "ARTIFICIAL INTELLIGENCE AND DIGITAL MEDIA",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "11:00",
+       "end": "13:50",
+       "room": "Masrouji014",
+       "building": "Masrouji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDGD8600",
+   "prefix": "MDGD",
+   "name": "THESIS",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Bassam Rizeq Mofleh Ewaida",
+     "instructors": [
+      "Bassam Rizeq Mofleh Ewaida"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": []
+    },
+    {
+     "type": "Lecture",
+     "number": "2",
+     "instructor": "Walid Omar Awad Shurafa",
+     "instructors": [
+      "Walid Omar Awad Shurafa"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": []
+    },
+    {
+     "type": "Lecture",
+     "number": "3",
+     "instructor": "Nashaat A. A. Aqtash",
+     "instructors": [
+      "Nashaat A. A. Aqtash"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": []
+    }
+   ]
+  }
+ ]
+}

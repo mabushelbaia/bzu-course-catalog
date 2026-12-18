@@ -1,0 +1,155 @@
+{
+ "term": "1262",
+ "name": "Second Semester 2026/2027",
+ "updated_at": "2026-12-18T16:20:10+00:00",
+ "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
+ "days": {
+  "S": "Sat",
+  "U": "Sun",
+  "M": "Mon",
+  "T": "Tue",
+  "W": "Wed",
+  "R": "Thu"
+ },
+ "prefix": "MIPT",
+ "counts": {
+  "courses": 4,
+  "sections": 6,
+  "instructors": 3,
+  "rooms": 0
+ },
+ "courses": [
+  {
+   "code": "MIPT6440",
+   "prefix": "MIPT",
+   "name": "PHARMACEUTICAL TECHNOLOGY 1",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Hani Abul Hafez Ibrahim Shtaya",
+     "instructors": [
+      "Hani Abul Hafez Ibrahim Shtaya"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "08:00",
+       "end": "10:50",
+       "room": null,
+       "building": null
+      }
+     ]
+    },
+    {
+     "type": "Lab",
+     "number": "1",
+     "instructor": "Hani Abul Hafez Ibrahim Shtaya",
+     "instructors": [
+      "Hani Abul Hafez Ibrahim Shtaya"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "11:00",
+       "end": "13:50",
+       "room": null,
+       "building": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MIPT7350",
+   "prefix": "MIPT",
+   "name": "ADVANCED PHARMACEUTICAL ANALYTICAL TECHNIQUES",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Feras Imad Rafeq Qanaze",
+     "instructors": [
+      "Feras Imad Rafeq Qanaze"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "R",
+       "start": "08:00",
+       "end": "09:50",
+       "room": null,
+       "building": null
+      }
+     ]
+    },
+    {
+     "type": "Lab",
+     "number": "1",
+     "instructor": "Feras Imad Rafeq Qanaze",
+     "instructors": [
+      "Feras Imad Rafeq Qanaze"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "R",
+       "start": "11:00",
+       "end": "13:50",
+       "room": null,
+       "building": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MIPT7370",
+   "prefix": "MIPT",
+   "name": "COSMETIC TECHNOLOGY 1",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Moammal S. H. Qurt",
+     "instructors": [
+      "Moammal S. H. Qurt"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "14:00",
+       "end": "16:50",
+       "room": null,
+       "building": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MIPT8300",
+   "prefix": "MIPT",
+   "name": "SEMINAR 1",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": []
+    }
+   ]
+  }
+ ]
+}

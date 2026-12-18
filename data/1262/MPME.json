@@ -1,0 +1,222 @@
+{
+ "term": "1262",
+ "name": "Second Semester 2026/2027",
+ "updated_at": "2026-12-18T16:20:10+00:00",
+ "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
+ "days": {
+  "S": "Sat",
+  "U": "Sun",
+  "M": "Mon",
+  "T": "Tue",
+  "W": "Wed",
+  "R": "Thu"
+ },
+ "prefix": "MPME",
+ "counts": {
+  "courses": 7,
+  "sections": 8,
+  "instructors": 6,
+  "rooms": 5
+ },
+ "courses": [
+  {
+   "code": "MPME6310",
+   "prefix": "MPME",
+   "name": "PROJECT MANAGEMENT",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Mustafa Shaban Mas'Oud Abed Musa",
+     "instructors": [
+      "Mustafa Shaban Mas'Oud Abed Musa"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "11:00",
+       "end": "13:50",
+       "room": "Al-Juraysi323",
+       "building": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MPME6311",
+   "prefix": "MPME",
+   "name": "MONITORING & EVALUATION FOR DEVELOPMENT PRACTICE",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "Al-Juraysi325",
+       "building": null
+      }
+     ]
+    },
+    {
+     "type": "Lecture",
+     "number": "2",
+     "instructor": "Suhail Sami Sadeq Sultan",
+     "instructors": [
+      "Suhail Sami Sadeq Sultan"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "08:00",
+       "end": "10:50",
+       "room": "Al-Juraysi222",
+       "building": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MPME6312",
+   "prefix": "MPME",
+   "name": "RESEARCH METHODS",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Maysaa Yousef Khaled Nemer",
+     "instructors": [
+      "Maysaa Yousef Khaled Nemer"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "Al-Juraysi327",
+       "building": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MPME6314",
+   "prefix": "MPME",
+   "name": "DATA MANAGEMENT AND ANALYSIS FOR M&E",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Sameera M. I. Awawda",
+     "instructors": [
+      "Sameera M. I. Awawda"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "08:00",
+       "end": "10:50",
+       "room": "Al-Juraysi325",
+       "building": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MPME6315",
+   "prefix": "MPME",
+   "name": "STRATEGIC SOURCING AND PROCUREMENT",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Suhail Sami Sadeq Sultan",
+     "instructors": [
+      "Suhail Sami Sadeq Sultan"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "11:00",
+       "end": "13:50",
+       "room": "Al-Juraysi322",
+       "building": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MPME7313",
+   "prefix": "MPME",
+   "name": "ADVANCED STATISTICAL TECHNIQUES IN M&E",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Radi A. R. Jarrar",
+     "instructors": [
+      "Radi A. R. Jarrar"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "Al-Juraysi322",
+       "building": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MPME739",
+   "prefix": "MPME",
+   "name": "development policy analysis and evaluation",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Samia Mahmoud Ahmad Al-Botmeh",
+     "instructors": [
+      "Samia Mahmoud Ahmad Al-Botmeh"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "Al-Juraysi222",
+       "building": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

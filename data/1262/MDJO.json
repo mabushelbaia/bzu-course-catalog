@@ -1,0 +1,1168 @@
+{
+ "term": "1262",
+ "name": "Second Semester 2026/2027",
+ "updated_at": "2026-12-18T16:20:10+00:00",
+ "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
+ "days": {
+  "S": "Sat",
+  "U": "Sun",
+  "M": "Mon",
+  "T": "Tue",
+  "W": "Wed",
+  "R": "Thu"
+ },
+ "prefix": "MDJO",
+ "counts": {
+  "courses": 24,
+  "sections": 49,
+  "instructors": 8,
+  "rooms": 11
+ },
+ "courses": [
+  {
+   "code": "MDJO131",
+   "prefix": "MDJO",
+   "name": "INTRODUCTION TO COMMUNICATION STUDIES",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Nashaat A. A. Aqtash",
+     "instructors": [
+      "Nashaat A. A. Aqtash"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "11:00",
+       "end": "12:20",
+       "room": "Masrouji023",
+       "building": "Masrouji"
+      },
+      {
+       "day": "M",
+       "start": "11:00",
+       "end": "12:20",
+       "room": "Masrouji023",
+       "building": "Masrouji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDJO133",
+   "prefix": "MDJO",
+   "name": "PHOTOJOURNALISM",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Belal A. S. Doufesh",
+     "instructors": [
+      "Belal A. S. Doufesh"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "M",
+       "start": "08:00",
+       "end": "09:50",
+       "room": "Aggad221",
+       "building": "Aggad"
+      }
+     ]
+    },
+    {
+     "type": "Lab",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "W",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "Masrouji014",
+       "building": "Masrouji"
+      }
+     ]
+    },
+    {
+     "type": "Lab",
+     "number": "2",
+     "instructor": "Belal A. S. Doufesh",
+     "instructors": [
+      "Belal A. S. Doufesh"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "08:00",
+       "end": "10:50",
+       "room": "Masrouji014",
+       "building": "Masrouji"
+      }
+     ]
+    },
+    {
+     "type": "Lab",
+     "number": "3",
+     "instructor": "Belal A. S. Doufesh",
+     "instructors": [
+      "Belal A. S. Doufesh"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "M",
+       "start": "11:00",
+       "end": "13:50",
+       "room": "Masrouji111",
+       "building": "Masrouji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDJO1350",
+   "prefix": "MDJO",
+   "name": "MOBILE JOURNALISM",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "R",
+       "start": "08:00",
+       "end": "09:50",
+       "room": "Masrouji016",
+       "building": "Masrouji"
+      }
+     ]
+    },
+    {
+     "type": "Lab",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "Masrouji111",
+       "building": "Masrouji"
+      }
+     ]
+    },
+    {
+     "type": "Lab",
+     "number": "2",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "R",
+       "start": "11:00",
+       "end": "13:50",
+       "room": "Masrouji111",
+       "building": "Masrouji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDJO138",
+   "prefix": "MDJO",
+   "name": "MEDIA LAWS AND ETHICS",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Belal A. S. Doufesh",
+     "instructors": [
+      "Belal A. S. Doufesh"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "11:00",
+       "end": "12:20",
+       "room": "Masrouji023",
+       "building": "Masrouji"
+      },
+      {
+       "day": "W",
+       "start": "11:00",
+       "end": "12:20",
+       "room": "Masrouji023",
+       "building": "Masrouji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDJO223",
+   "prefix": "MDJO",
+   "name": "PRESENTING",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Jumane Ali Mustafa Qunnaisse",
+     "instructors": [
+      "Jumane Ali Mustafa Qunnaisse"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "W",
+       "start": "13:00",
+       "end": "13:50",
+       "room": "Masrouji023",
+       "building": "Masrouji"
+      }
+     ]
+    },
+    {
+     "type": "Lab",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "W",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "Maktoum319",
+       "building": "Maktoum"
+      }
+     ]
+    },
+    {
+     "type": "Lab",
+     "number": "2",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "R",
+       "start": "11:00",
+       "end": "13:50",
+       "room": "Maktoum319",
+       "building": "Maktoum"
+      }
+     ]
+    },
+    {
+     "type": "Lab",
+     "number": "3",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "R",
+       "start": "08:00",
+       "end": "10:50",
+       "room": "Maktoum319",
+       "building": "Maktoum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDJO227",
+   "prefix": "MDJO",
+   "name": "TV TECHNIQUES",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Belal A. S. Doufesh",
+     "instructors": [
+      "Belal A. S. Doufesh"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "M",
+       "start": "14:00",
+       "end": "14:50",
+       "room": "Masrouji023",
+       "building": "Masrouji"
+      }
+     ]
+    },
+    {
+     "type": "Lab",
+     "number": "1",
+     "instructor": "Nasser Aldden J. K. Khasib",
+     "instructors": [
+      "Nasser Aldden J. K. Khasib"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "W",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "Maktoum336",
+       "building": "Maktoum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDJO230",
+   "prefix": "MDJO",
+   "name": "INTRODUCTION TO NEW MEDIA",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Nasser Aldden J. K. Khasib",
+     "instructors": [
+      "Nasser Aldden J. K. Khasib"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "12:30",
+       "end": "13:50",
+       "room": "Masrouji023",
+       "building": "Masrouji"
+      },
+      {
+       "day": "M",
+       "start": "12:30",
+       "end": "13:50",
+       "room": "Masrouji023",
+       "building": "Masrouji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDJO231",
+   "prefix": "MDJO",
+   "name": "INTRODUCTION TO PUBLIC RELATIONS",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Nashaat A. A. Aqtash",
+     "instructors": [
+      "Nashaat A. A. Aqtash"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "09:30",
+       "end": "10:50",
+       "room": "Masrouji023",
+       "building": "Masrouji"
+      },
+      {
+       "day": "M",
+       "start": "09:30",
+       "end": "10:50",
+       "room": "Masrouji023",
+       "building": "Masrouji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDJO234",
+   "prefix": "MDJO",
+   "name": "WRITING FOR RADIO AND PROGRAMS",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Bassam Rizeq Mofleh Ewaida",
+     "instructors": [
+      "Bassam Rizeq Mofleh Ewaida"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "11:00",
+       "end": "13:50",
+       "room": "Maktoum319",
+       "building": "Maktoum"
+      }
+     ]
+    },
+    {
+     "type": "Lecture",
+     "number": "2",
+     "instructor": "Bassam Rizeq Mofleh Ewaida",
+     "instructors": [
+      "Bassam Rizeq Mofleh Ewaida"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "W",
+       "start": "11:00",
+       "end": "13:50",
+       "room": "Maktoum319",
+       "building": "Maktoum"
+      }
+     ]
+    },
+    {
+     "type": "Lecture",
+     "number": "3",
+     "instructor": "Laura Yousif Issa Sayej",
+     "instructors": [
+      "Laura Yousif Issa Sayej"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "W",
+       "start": "08:00",
+       "end": "10:50",
+       "room": "Maktoum319",
+       "building": "Maktoum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDJO236",
+   "prefix": "MDJO",
+   "name": "SOCIAL NETWORKING",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "08:00",
+       "end": "09:50",
+       "room": "A.Shaheen102",
+       "building": "A.Shaheen"
+      }
+     ]
+    },
+    {
+     "type": "Lab",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "W",
+       "start": "08:00",
+       "end": "10:50",
+       "room": "Masrouji111",
+       "building": "Masrouji"
+      }
+     ]
+    },
+    {
+     "type": "Lab",
+     "number": "2",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "R",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "Masrouji111",
+       "building": "Masrouji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDJO237",
+   "prefix": "MDJO",
+   "name": "ENGLISH LANGUAGE FOR PRESS",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Duha Abdulatif Rateb Abu Hijjleh",
+     "instructors": [
+      "Duha Abdulatif Rateb Abu Hijjleh"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "14:00",
+       "end": "15:20",
+       "room": "Masrouji023",
+       "building": "Masrouji"
+      },
+      {
+       "day": "R",
+       "start": "14:00",
+       "end": "15:20",
+       "room": "Masrouji023",
+       "building": "Masrouji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDJO239",
+   "prefix": "MDJO",
+   "name": "MEDIA LANGUAGE RULES 2",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "M",
+       "start": "12:00",
+       "end": "13:50",
+       "room": "Masrouji016",
+       "building": "Masrouji"
+      }
+     ]
+    },
+    {
+     "type": "Lecture",
+     "number": "2",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "R",
+       "start": "14:00",
+       "end": "15:50",
+       "room": "Masrouji016",
+       "building": "Masrouji"
+      }
+     ]
+    },
+    {
+     "type": "Lab",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "W",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "Masrouji111",
+       "building": "Masrouji"
+      }
+     ]
+    },
+    {
+     "type": "Lab",
+     "number": "2",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "Masrouji112",
+       "building": "Masrouji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDJO331",
+   "prefix": "MDJO",
+   "name": "MEDIA THEORIES",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Walid Omar Awad Shurafa",
+     "instructors": [
+      "Walid Omar Awad Shurafa"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "08:00",
+       "end": "09:20",
+       "room": "Masrouji023",
+       "building": "Masrouji"
+      },
+      {
+       "day": "R",
+       "start": "08:00",
+       "end": "09:20",
+       "room": "Masrouji014",
+       "building": "Masrouji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDJO333",
+   "prefix": "MDJO",
+   "name": "FEATURE STORY",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Walid Omar Awad Shurafa",
+     "instructors": [
+      "Walid Omar Awad Shurafa"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "12:30",
+       "end": "13:50",
+       "room": "Masrouji023",
+       "building": "Masrouji"
+      },
+      {
+       "day": "R",
+       "start": "12:30",
+       "end": "13:50",
+       "room": "Masrouji023",
+       "building": "Masrouji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDJO334",
+   "prefix": "MDJO",
+   "name": "WRITING FOR ELECTRONIC MEDIA",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Belal A. S. Doufesh",
+     "instructors": [
+      "Belal A. S. Doufesh"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "14:00",
+       "end": "15:50",
+       "room": "Masrouji016",
+       "building": "Masrouji"
+      }
+     ]
+    },
+    {
+     "type": "Lab",
+     "number": "1",
+     "instructor": "Bassam Rizeq Mofleh Ewaida",
+     "instructors": [
+      "Bassam Rizeq Mofleh Ewaida"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "M",
+       "start": "11:00",
+       "end": "13:50",
+       "room": "Masrouji014",
+       "building": "Masrouji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDJO338",
+   "prefix": "MDJO",
+   "name": "TV REPORTS",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Jumane Ali Mustafa Qunnaisse",
+     "instructors": [
+      "Jumane Ali Mustafa Qunnaisse"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "M",
+       "start": "08:00",
+       "end": "09:50",
+       "room": "Masrouji016",
+       "building": "Masrouji"
+      }
+     ]
+    },
+    {
+     "type": "Lab",
+     "number": "1",
+     "instructor": "Jumane Ali Mustafa Qunnaisse",
+     "instructors": [
+      "Jumane Ali Mustafa Qunnaisse"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "14:00",
+       "end": "16:50",
+       "room": null,
+       "building": null
+      }
+     ]
+    },
+    {
+     "type": "Lab",
+     "number": "2",
+     "instructor": "Jumane Ali Mustafa Qunnaisse",
+     "instructors": [
+      "Jumane Ali Mustafa Qunnaisse"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "W",
+       "start": "14:00",
+       "end": "16:50",
+       "room": null,
+       "building": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDJO4120",
+   "prefix": "MDJO",
+   "name": "PRACTICAL TRAINING",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Nasser Aldden J. K. Khasib",
+     "instructors": [
+      "Nasser Aldden J. K. Khasib"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": []
+    }
+   ]
+  },
+  {
+   "code": "MDJO428",
+   "prefix": "MDJO",
+   "name": "DIGITAL STORYTELLING",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Nasser Aldden J. K. Khasib",
+     "instructors": [
+      "Nasser Aldden J. K. Khasib"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "11:00",
+       "end": "13:50",
+       "room": "Maktoum336",
+       "building": "Maktoum"
+      },
+      {
+       "day": "W",
+       "start": "11:00",
+       "end": "13:50",
+       "room": "Maktoum336",
+       "building": "Maktoum"
+      }
+     ]
+    },
+    {
+     "type": "Lecture",
+     "number": "2",
+     "instructor": "Nasser Aldden J. K. Khasib",
+     "instructors": [
+      "Nasser Aldden J. K. Khasib"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "08:00",
+       "end": "10:50",
+       "room": "Maktoum336",
+       "building": "Maktoum"
+      },
+      {
+       "day": "W",
+       "start": "08:00",
+       "end": "10:50",
+       "room": "Maktoum336",
+       "building": "Maktoum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDJO430",
+   "prefix": "MDJO",
+   "name": "INVESTIGATIVE JOURNALISM",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Bassam Rizeq Mofleh Ewaida",
+     "instructors": [
+      "Bassam Rizeq Mofleh Ewaida"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "09:30",
+       "end": "10:50",
+       "room": "Masrouji023",
+       "building": "Masrouji"
+      },
+      {
+       "day": "W",
+       "start": "09:30",
+       "end": "10:50",
+       "room": "Masrouji023",
+       "building": "Masrouji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDJO431",
+   "prefix": "MDJO",
+   "name": "TV PROGRAMS",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "R",
+       "start": "08:00",
+       "end": "09:50",
+       "room": "Masrouji023",
+       "building": "Masrouji"
+      }
+     ]
+    },
+    {
+     "type": "Lab",
+     "number": "1",
+     "instructor": "Jumane Ali Mustafa Qunnaisse",
+     "instructors": [
+      "Jumane Ali Mustafa Qunnaisse"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "11:00",
+       "end": "13:50",
+       "room": "Maktoum321",
+       "building": "Maktoum"
+      }
+     ]
+    },
+    {
+     "type": "Lab",
+     "number": "2",
+     "instructor": "Jumane Ali Mustafa Qunnaisse",
+     "instructors": [
+      "Jumane Ali Mustafa Qunnaisse"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "R",
+       "start": "11:00",
+       "end": "13:50",
+       "room": "Maktoum321",
+       "building": "Maktoum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDJO4310",
+   "prefix": "MDJO",
+   "name": "ADVANCED VIDEO EDITING",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Belal A. S. Doufesh",
+     "instructors": [
+      "Belal A. S. Doufesh"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "W",
+       "start": "08:00",
+       "end": "09:50",
+       "room": "Masrouji016",
+       "building": "Masrouji"
+      }
+     ]
+    },
+    {
+     "type": "Lab",
+     "number": "1",
+     "instructor": "Nasser Aldden J. K. Khasib",
+     "instructors": [
+      "Nasser Aldden J. K. Khasib"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "Maktoum336",
+       "building": "Maktoum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDJO433",
+   "prefix": "MDJO",
+   "name": "TV AND RADIO DIALOGUE",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Bassam Rizeq Mofleh Ewaida",
+     "instructors": [
+      "Bassam Rizeq Mofleh Ewaida"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "W",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "Masrouji112",
+       "building": "Masrouji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDJO438",
+   "prefix": "MDJO",
+   "name": "SEMINAR IN MEDIA",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Walid Omar Awad Shurafa",
+     "instructors": [
+      "Walid Omar Awad Shurafa"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "W",
+       "start": "08:00",
+       "end": "10:50",
+       "room": "Masrouji112",
+       "building": "Masrouji"
+      }
+     ]
+    },
+    {
+     "type": "Lecture",
+     "number": "2",
+     "instructor": "Nashaat A. A. Aqtash",
+     "instructors": [
+      "Nashaat A. A. Aqtash"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "W",
+       "start": "11:00",
+       "end": "13:50",
+       "room": "Masrouji016",
+       "building": "Masrouji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDJO439",
+   "prefix": "MDJO",
+   "name": "SP.TOP: DISCOURSE ANALYSIS",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Walid Omar Awad Shurafa",
+     "instructors": [
+      "Walid Omar Awad Shurafa"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "11:00",
+       "end": "12:20",
+       "room": "Masrouji016",
+       "building": "Masrouji"
+      },
+      {
+       "day": "R",
+       "start": "11:00",
+       "end": "12:20",
+       "room": "Masrouji016",
+       "building": "Masrouji"
+      }
+     ]
+    },
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Bassam Rizeq Mofleh Ewaida",
+     "instructors": [
+      "Bassam Rizeq Mofleh Ewaida"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "09:30",
+       "end": "10:50",
+       "room": "Khoury112",
+       "building": "Khoury"
+      },
+      {
+       "day": "M",
+       "start": "09:30",
+       "end": "10:50",
+       "room": "Khoury112",
+       "building": "Khoury"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

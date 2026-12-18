@@ -1,0 +1,99 @@
+{
+ "term": "1262",
+ "name": "Second Semester 2026/2027",
+ "updated_at": "2026-12-18T16:20:10+00:00",
+ "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
+ "days": {
+  "S": "Sat",
+  "U": "Sun",
+  "M": "Mon",
+  "T": "Tue",
+  "W": "Wed",
+  "R": "Thu"
+ },
+ "prefix": "LAIT",
+ "counts": {
+  "courses": 3,
+  "sections": 3,
+  "instructors": 2,
+  "rooms": 1
+ },
+ "courses": [
+  {
+   "code": "LAIT7343",
+   "prefix": "LAIT",
+   "name": "ARTIFICIAL INTELLIGENCE IN LEGAL SYSTEMS",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Mohammed Fawzi Amin Alkhader",
+     "instructors": [
+      "Mohammed Fawzi Amin Alkhader"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "W",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "IOL311",
+       "building": "IOL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "LAIT7380",
+   "prefix": "LAIT",
+   "name": "DIGITAL GOVERNANCE",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "M",
+       "start": "11:00",
+       "end": "13:50",
+       "room": "IOL311",
+       "building": "IOL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "LAIT831",
+   "prefix": "LAIT",
+   "name": "SEMINAR 2",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Jamil Elias Jamil Salem",
+     "instructors": [
+      "Jamil Elias Jamil Salem"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "IOL311",
+       "building": "IOL"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

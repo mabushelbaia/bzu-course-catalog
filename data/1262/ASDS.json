@@ -1,0 +1,153 @@
+{
+ "term": "1262",
+ "name": "Second Semester 2026/2027",
+ "updated_at": "2026-12-18T16:20:10+00:00",
+ "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
+ "days": {
+  "S": "Sat",
+  "U": "Sun",
+  "M": "Mon",
+  "T": "Tue",
+  "W": "Wed",
+  "R": "Thu"
+ },
+ "prefix": "ASDS",
+ "counts": {
+  "courses": 5,
+  "sections": 5,
+  "instructors": 4,
+  "rooms": 4
+ },
+ "courses": [
+  {
+   "code": "ASDS6111",
+   "prefix": "ASDS",
+   "name": "STATISTICAL PACKAGES R",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Ijtiead A. H. Abu Thabet",
+     "instructors": [
+      "Ijtiead A. H. Abu Thabet"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "10:00",
+       "end": "10:50",
+       "room": "Al-Juraysi123",
+       "building": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "ASDS6291",
+   "prefix": "ASDS",
+   "name": "MONITORING AND EVALUATION",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Ijtiead A. H. Abu Thabet",
+     "instructors": [
+      "Ijtiead A. H. Abu Thabet"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "08:00",
+       "end": "09:50",
+       "room": "Al-Juraysi123",
+       "building": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "ASDS6302",
+   "prefix": "ASDS",
+   "name": "STATISTICAL INFERENCE",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Abdelhadi Wajeeh Said Sabbah",
+     "instructors": [
+      "Abdelhadi Wajeeh Said Sabbah"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "N.Shaheen203",
+       "building": "N.Shaheen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "ASDS6331",
+   "prefix": "ASDS",
+   "name": "REGRESSION ANALYSIS 1",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Sameera M. I. Awawda",
+     "instructors": [
+      "Sameera M. I. Awawda"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "11:00",
+       "end": "13:50",
+       "room": "Al-Juraysi222",
+       "building": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "ASDS7381",
+   "prefix": "ASDS",
+   "name": "SP.TOP: QUALITATIVE DATA ANALYSIS FOR BUSINESS",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Mira Taysir Ibrahim El-Far",
+     "instructors": [
+      "Mira Taysir Ibrahim El-Far"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "R",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "Al-Juraysi125",
+       "building": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

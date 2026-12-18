@@ -1,0 +1,75 @@
+{
+ "term": "1262",
+ "name": "Second Semester 2026/2027",
+ "updated_at": "2026-12-18T16:20:10+00:00",
+ "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
+ "days": {
+  "S": "Sat",
+  "U": "Sun",
+  "M": "Mon",
+  "T": "Tue",
+  "W": "Wed",
+  "R": "Thu"
+ },
+ "prefix": "SWEN",
+ "counts": {
+  "courses": 3,
+  "sections": 3,
+  "instructors": 2,
+  "rooms": 0
+ },
+ "courses": [
+  {
+   "code": "SWEN6303",
+   "prefix": "SWEN",
+   "name": "SOFTWARE REQUIREMENTS ENGINEERING",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Yousef Asad Fares Hassouneh",
+     "instructors": [
+      "Yousef Asad Fares Hassouneh"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": []
+    }
+   ]
+  },
+  {
+   "code": "SWEN6305",
+   "prefix": "SWEN",
+   "name": "SOFTWARE ENGINEERING MANAGEMENT",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Adel Abdul Mughani Abdul Ghani Taweel",
+     "instructors": [
+      "Adel Abdul Mughani Abdul Ghani Taweel"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": []
+    }
+   ]
+  },
+  {
+   "code": "SWEN830",
+   "prefix": "SWEN",
+   "name": "SEMINAR 1",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": []
+    }
+   ]
+  }
+ ]
+}

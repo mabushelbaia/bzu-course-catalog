@@ -1,0 +1,221 @@
+{
+ "term": "1262",
+ "name": "Second Semester 2026/2027",
+ "updated_at": "2026-12-18T16:20:10+00:00",
+ "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
+ "days": {
+  "S": "Sat",
+  "U": "Sun",
+  "M": "Mon",
+  "T": "Tue",
+  "W": "Wed",
+  "R": "Thu"
+ },
+ "prefix": "GERM",
+ "counts": {
+  "courses": 6,
+  "sections": 6,
+  "instructors": 2,
+  "rooms": 4
+ },
+ "courses": [
+  {
+   "code": "GERM132",
+   "prefix": "GERM",
+   "name": "GERMAN FOR BEGINNERS 2/A",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Miral Ghaleb Mohammad Kadamani",
+     "instructors": [
+      "Miral Ghaleb Mohammad Kadamani"
+     ],
+     "enrolled": 6,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "09:30",
+       "end": "10:50",
+       "room": "Khoury010",
+       "building": "Khoury"
+      },
+      {
+       "day": "M",
+       "start": "09:30",
+       "end": "10:50",
+       "room": "Khoury010",
+       "building": "Khoury"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "GERM133",
+   "prefix": "GERM",
+   "name": "GERMAN FOR BEGINNERS 2/B",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Saleh N. F. Abuawad",
+     "instructors": [
+      "Saleh N. F. Abuawad"
+     ],
+     "enrolled": 6,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "14:00",
+       "end": "15:20",
+       "room": "Bamieh206",
+       "building": "Bamieh"
+      },
+      {
+       "day": "R",
+       "start": "14:00",
+       "end": "15:20",
+       "room": "Bamieh206",
+       "building": "Bamieh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "GERM231",
+   "prefix": "GERM",
+   "name": "GERMAN LANGUAGE 1",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Saleh N. F. Abuawad",
+     "instructors": [
+      "Saleh N. F. Abuawad"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "11:00",
+       "end": "12:20",
+       "room": "Bamieh105",
+       "building": "Bamieh"
+      },
+      {
+       "day": "R",
+       "start": "11:00",
+       "end": "12:20",
+       "room": "Bamieh105",
+       "building": "Bamieh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "GERM2331",
+   "prefix": "GERM",
+   "name": "INTERMEDIATE GERMAN 2/A",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Miral Ghaleb Mohammad Kadamani",
+     "instructors": [
+      "Miral Ghaleb Mohammad Kadamani"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "11:00",
+       "end": "12:20",
+       "room": "SCI012",
+       "building": "SCI"
+      },
+      {
+       "day": "M",
+       "start": "11:00",
+       "end": "12:20",
+       "room": "SCI012",
+       "building": "SCI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "GERM2332",
+   "prefix": "GERM",
+   "name": "INTERMEDIATE GERMAN 2/B",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Miral Ghaleb Mohammad Kadamani",
+     "instructors": [
+      "Miral Ghaleb Mohammad Kadamani"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "09:30",
+       "end": "10:50",
+       "room": "SCI012",
+       "building": "SCI"
+      },
+      {
+       "day": "R",
+       "start": "09:30",
+       "end": "10:50",
+       "room": "SCI012",
+       "building": "SCI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "GERM2351",
+   "prefix": "GERM",
+   "name": "ACADEMIC STUDY SKILLS",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Miral Ghaleb Mohammad Kadamani",
+     "instructors": [
+      "Miral Ghaleb Mohammad Kadamani"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "11:00",
+       "end": "12:20",
+       "room": "SCI012",
+       "building": "SCI"
+      },
+      {
+       "day": "R",
+       "start": "11:00",
+       "end": "12:20",
+       "room": "SCI012",
+       "building": "SCI"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

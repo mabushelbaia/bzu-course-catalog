@@ -1,0 +1,82 @@
+{
+ "term": "1262",
+ "name": "Second Semester 2026/2027",
+ "updated_at": "2026-12-18T16:20:10+00:00",
+ "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
+ "days": {
+  "S": "Sat",
+  "U": "Sun",
+  "M": "Mon",
+  "T": "Tue",
+  "W": "Wed",
+  "R": "Thu"
+ },
+ "prefix": "TIFR",
+ "counts": {
+  "courses": 2,
+  "sections": 2,
+  "instructors": 2,
+  "rooms": 2
+ },
+ "courses": [
+  {
+   "code": "TIFR331",
+   "prefix": "TIFR",
+   "name": "INTRODUCTION TO TRANSLATION",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Afaf R. A. Said",
+     "instructors": [
+      "Afaf R. A. Said"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "14:00",
+       "end": "15:20",
+       "room": "Bamieh302",
+       "building": "Bamieh"
+      },
+      {
+       "day": "W",
+       "start": "14:00",
+       "end": "15:20",
+       "room": "Bamieh302",
+       "building": "Bamieh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "TIFR426",
+   "prefix": "TIFR",
+   "name": "ORAL TRANSLATION",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Bissan Mohammed Ahmed Abu-Zaid",
+     "instructors": [
+      "Bissan Mohammed Ahmed Abu-Zaid"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "W",
+       "start": "14:00",
+       "end": "15:50",
+       "room": "Bamieh116",
+       "building": "Bamieh"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

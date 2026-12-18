@@ -1,0 +1,153 @@
+{
+ "term": "1262",
+ "name": "Second Semester 2026/2027",
+ "updated_at": "2026-12-18T16:20:10+00:00",
+ "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
+ "days": {
+  "S": "Sat",
+  "U": "Sun",
+  "M": "Mon",
+  "T": "Tue",
+  "W": "Wed",
+  "R": "Thu"
+ },
+ "prefix": "MDAB",
+ "counts": {
+  "courses": 5,
+  "sections": 5,
+  "instructors": 5,
+  "rooms": 4
+ },
+ "courses": [
+  {
+   "code": "MDAB6211",
+   "prefix": "MDAB",
+   "name": "DATA MANAGEMENT",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Najibeh Mohammad Saleh Morar",
+     "instructors": [
+      "Najibeh Mohammad Saleh Morar"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "14:00",
+       "end": "15:50",
+       "room": "N.Shaheen307",
+       "building": "N.Shaheen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDAB6312",
+   "prefix": "MDAB",
+   "name": "DATA VISUALIZATION",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Mohand M. B. Tuffaha",
+     "instructors": [
+      "Mohand M. B. Tuffaha"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "M",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "Al-Juraysi222",
+       "building": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDAB6313",
+   "prefix": "MDAB",
+   "name": "APPLIED REGRESSION ANALYSIS FOR BUSINESS",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Sameera M. I. Awawda",
+     "instructors": [
+      "Sameera M. I. Awawda"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "11:00",
+       "end": "13:50",
+       "room": "Al-Juraysi122",
+       "building": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDAB6314",
+   "prefix": "MDAB",
+   "name": "CUSTOMER ANALYTICS",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Ahmad A. M. Jarrar",
+     "instructors": [
+      "Ahmad A. M. Jarrar"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "08:00",
+       "end": "10:50",
+       "room": "Al-Juraysi122",
+       "building": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MDAB7310",
+   "prefix": "MDAB",
+   "name": "QUALITATIVE DATA ANALYSIS FOR BUSINESS",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Mira Taysir Ibrahim El-Far",
+     "instructors": [
+      "Mira Taysir Ibrahim El-Far"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "R",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "Al-Juraysi125",
+       "building": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

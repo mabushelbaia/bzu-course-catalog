@@ -1,0 +1,191 @@
+{
+ "term": "1262",
+ "name": "Second Semester 2026/2027",
+ "updated_at": "2026-12-18T16:20:10+00:00",
+ "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
+ "days": {
+  "S": "Sat",
+  "U": "Sun",
+  "M": "Mon",
+  "T": "Tue",
+  "W": "Wed",
+  "R": "Thu"
+ },
+ "prefix": "HLTH",
+ "counts": {
+  "courses": 5,
+  "sections": 7,
+  "instructors": 5,
+  "rooms": 2
+ },
+ "courses": [
+  {
+   "code": "HLTH6100",
+   "prefix": "HLTH",
+   "name": "SP.TOP: FUNDAMENTALS OF QUANTITATIVE DATA ANALYSIS AND INTERPRETATION USING SPSS",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Rula Abdul Karim Mustafa \"Ghandour Daoud\"",
+     "instructors": [
+      "Rula Abdul Karim Mustafa \"Ghandour Daoud\""
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "R",
+       "start": "11:00",
+       "end": "11:50",
+       "room": "Khoury226",
+       "building": "Khoury"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "HLTH625",
+   "prefix": "HLTH",
+   "name": "ADVANCED CLASSICAL AND SOCIAL EPIDEMIOLOGY",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Abdullatif Said Abdullatif Husseini",
+     "instructors": [
+      "Abdullatif Said Abdullatif Husseini"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "R",
+       "start": "12:00",
+       "end": "13:50",
+       "room": "Khoury226",
+       "building": "Khoury"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "HLTH6340",
+   "prefix": "HLTH",
+   "name": "HEALTH STATISTICS",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Rula Abdul Karim Mustafa \"Ghandour Daoud\"",
+     "instructors": [
+      "Rula Abdul Karim Mustafa \"Ghandour Daoud\""
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "R",
+       "start": "08:00",
+       "end": "10:50",
+       "room": "Khoury226",
+       "building": "Khoury"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "HLTH734",
+   "prefix": "HLTH",
+   "name": "SEL.TOP: INTRODUCTION TO OCCUPATIONAL HEALTH AND SAFETY",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Maysaa Yousef Khaled Nemer",
+     "instructors": [
+      "Maysaa Yousef Khaled Nemer"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "11:00",
+       "end": "13:50",
+       "room": "Khoury226",
+       "building": "Khoury"
+      }
+     ]
+    },
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Said F. S. Abukhattab",
+     "instructors": [
+      "Said F. S. Abukhattab"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "08:00",
+       "end": "10:50",
+       "room": "Khoury226",
+       "building": "Khoury"
+      }
+     ]
+    },
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Aisha Abdel Munem Omran Shalash",
+     "instructors": [
+      "Aisha Abdel Munem Omran Shalash"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "R",
+       "start": "08:00",
+       "end": "10:50",
+       "room": "Khoury228",
+       "building": "Khoury"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "HLTH831",
+   "prefix": "HLTH",
+   "name": "SEMINAR 2",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Rula Abdul Karim Mustafa \"Ghandour Daoud\"",
+     "instructors": [
+      "Rula Abdul Karim Mustafa \"Ghandour Daoud\""
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "08:00",
+       "end": "10:50",
+       "room": "Khoury228",
+       "building": "Khoury"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
