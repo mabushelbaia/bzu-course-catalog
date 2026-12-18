@@ -6,6 +6,7 @@ the authenticated session.
 """
 
 import os
+import re
 import time
 
 import httpx
@@ -31,20 +32,35 @@ def wait_for_flaresolverr(retries: int = 30, delay: float = 2.0) -> None:
     raise FetchError(f"FlareSolverr did not answer at {FLARESOLVERR_URL}")
 
 
-def fetch(url: str, attempts: int = 3, marker: str = "Course Browser") -> str:
+def page_title(html: str) -> str:
+    m = re.search(r"<title[^>]*>(.*?)</title>", html or "", re.S | re.I)
+    return " ".join(m.group(1).split())[:80] if m else ""
+
+
+# Ritaj sometimes serves a short-lived error or maintenance page with HTTP 200, so a miss is retried
+# with a growing wait (about 5 minutes in all) before the run gives up.
+BACKOFF = (10, 20, 40, 60, 90)
+
+
+def fetch(url: str, attempts: int = len(BACKOFF) + 1, marker: str = "Course Browser") -> str:
     last = None
     for i in range(attempts):
         try:
             r = httpx.post(FLARESOLVERR_URL, json={"cmd": "request.get", "url": url, "maxTimeout": 90000}, timeout=150)
             data = r.json()
             sol = data.get("solution") or {}
-            if data.get("status") == "ok" and sol.get("status") == 200 and marker in sol.get("response", ""):
-                return sol["response"]
-            last = f"status={data.get('status')} http={sol.get('status')} message={data.get('message')}"
+            body = sol.get("response") or ""
+            if data.get("status") == "ok" and sol.get("status") == 200 and marker in body:
+                return body
+            last = (f"status={data.get('status')} http={sol.get('status')} message={data.get('message')} "
+                    f"title={page_title(body)!r} length={len(body)}")
         except (httpx.HTTPError, ValueError) as e:
             last = repr(e)
-        time.sleep(5 * (i + 1))
-    raise FetchError(f"Could not fetch {url}: {last}")
+        if i < attempts - 1:
+            wait = BACKOFF[min(i, len(BACKOFF) - 1)]
+            print(f"  fetch attempt {i + 1}/{attempts} missed ({last}); retrying in {wait}s", flush=True)
+            time.sleep(wait)
+    raise FetchError(f"Could not fetch {url} after {attempts} attempts: {last}")
 
 
 def fetch_term(term: str) -> tuple[str, str]:
