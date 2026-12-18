@@ -1,0 +1,33 @@
+name: Ritaj smoke test
+
+# Run by hand: checks whether Ritaj serves its real pages to GitHub's runners, without scraping
+on:
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    services:
+      flaresolverr:
+        image: flaresolverr/flaresolverr:latest
+        ports:
+          - 8191:8191
+    env:
+      FLARESOLVERR_URL: http://localhost:8191/v1
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Runner's public IP
+        run: curl -s --max-time 10 https://api.ipify.org?format=json || true
+
+      - name: Wait for FlareSolverr
+        run: |
+          for i in $(seq 30); do
+            curl -sf -X POST "$FLARESOLVERR_URL" -H 'Content-Type: application/json' -d '{"cmd":"sessions.list"}' >/dev/null && exit 0
+            sleep 2
+          done
+          echo "FlareSolverr did not start"; exit 1
+
+      - name: Fetch Ritaj pages
+        run: python3 .github/scripts/ritaj_smoke.py
