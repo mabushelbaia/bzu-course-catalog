@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-18T16:20:10+00:00",
+ "updated_at": "2026-12-19T19:57:50+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -16,7 +16,7 @@
   "courses": 18,
   "sections": 44,
   "instructors": 17,
-  "rooms": 20
+  "rooms": 21
  },
  "courses": [
   {
@@ -31,7 +31,7 @@
      "instructors": [
       "Bashar Shukri Hanna Al Qara'"
      ],
-     "enrolled": 15,
+     "enrolled": 81,
      "capacity": null,
      "meetings": [
       {
@@ -57,7 +57,7 @@
      "instructors": [
       "Zeyad Fawaz Fouzi Munawer"
      ],
-     "enrolled": 6,
+     "enrolled": 96,
      "capacity": null,
      "meetings": [
       {
@@ -83,18 +83,18 @@
      "instructors": [
       "Karim Sani Nasib Al-Bitar"
      ],
-     "enrolled": 3,
+     "enrolled": 36,
      "capacity": null,
      "meetings": [
       {
-       "day": "T",
+       "day": "W",
        "start": "09:30",
        "end": "10:50",
        "room": "Al-Juraysi001",
        "building": null
       },
       {
-       "day": "W",
+       "day": "R",
        "start": "09:30",
        "end": "10:50",
        "room": "Al-Juraysi001",
@@ -142,7 +142,7 @@
      "instructors": [
       "Karim Sani Nasib Al-Bitar"
      ],
-     "enrolled": 107,
+     "enrolled": 114,
      "capacity": null,
      "meetings": [
       {
@@ -168,7 +168,7 @@
      "instructors": [
       "Bashar Shukri Hanna Al Qara'"
      ],
-     "enrolled": 63,
+     "enrolled": 109,
      "capacity": null,
      "meetings": [
       {
@@ -194,7 +194,7 @@
      "instructors": [
       "Bashar Shukri Hanna Al Qara'"
      ],
-     "enrolled": 62,
+     "enrolled": 115,
      "capacity": null,
      "meetings": [
       {
@@ -220,7 +220,7 @@
      "instructors": [
       "Karim Sani Nasib Al-Bitar"
      ],
-     "enrolled": 50,
+     "enrolled": 65,
      "capacity": null,
      "meetings": [
       {
@@ -279,7 +279,7 @@
      "instructors": [
       "Shadi Ahmad Fayez Alhaj"
      ],
-     "enrolled": 0,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -312,7 +312,7 @@
      "instructors": [
       "Hatem Yousef Ahmad Daoud"
      ],
-     "enrolled": 0,
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -338,7 +338,7 @@
      "instructors": [
       "Jamal Fadel Daoud Fawadleh"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -371,7 +371,7 @@
      "instructors": [
       "Hind Mohammad Bashir Helmi Almohtasib"
      ],
-     "enrolled": 0,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -397,7 +397,7 @@
      "instructors": [
       "Shadi Ahmad Fayez Alhaj"
      ],
-     "enrolled": 0,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -423,7 +423,7 @@
      "instructors": [
       "Shadi Ahmad Fayez Alhaj"
      ],
-     "enrolled": 0,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -456,7 +456,7 @@
      "instructors": [
       "Huthayfa N. I. Jabari"
      ],
-     "enrolled": 0,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -489,7 +489,7 @@
      "instructors": [
       "Zeyad Fawaz Fouzi Munawer"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -515,7 +515,7 @@
      "instructors": [
       "Bashar Shukri Hanna Al Qara'"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -548,7 +548,7 @@
      "instructors": [
       "Samia George Issa Shammas"
      ],
-     "enrolled": 0,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -574,7 +574,7 @@
      "instructors": [
       "Samia George Issa Shammas"
      ],
-     "enrolled": 0,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -600,7 +600,7 @@
      "instructors": [
       "Mirabo Nael Bolous Shammas"
      ],
-     "enrolled": 0,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -626,7 +626,7 @@
      "instructors": [
       "Mirabo Nael Bolous Shammas"
      ],
-     "enrolled": 0,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -659,7 +659,7 @@
      "instructors": [
       "Shadi Ahmad Fayez Alhaj"
      ],
-     "enrolled": 0,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -692,7 +692,7 @@
      "instructors": [
       "Jamal Jamil Mohammad Milhem"
      ],
-     "enrolled": 0,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -725,7 +725,7 @@
      "instructors": [
       "Saher Mohammad Abdallah Aqel"
      ],
-     "enrolled": 0,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -751,7 +751,7 @@
      "instructors": [
       "Saher Mohammad Abdallah Aqel"
      ],
-     "enrolled": 0,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -777,7 +777,7 @@
      "instructors": [
       "Suha Mohammad Tayseir Ya'Qoub Zalloum"
      ],
-     "enrolled": 0,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -810,7 +810,7 @@
      "instructors": [
       "Samia George Issa Shammas"
      ],
-     "enrolled": 0,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -836,7 +836,7 @@
      "instructors": [
       "Samia George Issa Shammas"
      ],
-     "enrolled": 0,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -862,7 +862,7 @@
      "instructors": [
       "Mirabo Nael Bolous Shammas"
      ],
-     "enrolled": 0,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -895,22 +895,22 @@
      "instructors": [
       "Karim Sani Nasib Al-Bitar"
      ],
-     "enrolled": 0,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
        "day": "T",
        "start": "12:30",
        "end": "13:50",
-       "room": "O.Abdulhadi151",
-       "building": "O.Abdulhadi"
+       "room": "Al-Juraysi025",
+       "building": null
       },
       {
-       "day": "R",
+       "day": "W",
        "start": "12:30",
        "end": "13:50",
-       "room": "O.Abdulhadi151",
-       "building": "O.Abdulhadi"
+       "room": "Al-Juraysi025",
+       "building": null
       }
      ]
     }
@@ -928,7 +928,7 @@
      "instructors": [
       "Adnan M. A. Humos"
      ],
-     "enrolled": 0,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -954,7 +954,7 @@
      "instructors": [
       "Adnan M. A. Humos"
      ],
-     "enrolled": 0,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -980,7 +980,7 @@
      "instructors": [
       "Adnan M. A. Humos"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -1013,7 +1013,7 @@
      "instructors": [
       "Moath Hassan Mohammad Balout"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -1046,7 +1046,7 @@
      "instructors": [
       "Saher Mohammad Abdallah Aqel"
      ],
-     "enrolled": 0,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -1072,7 +1072,7 @@
      "instructors": [
       "Saher Mohammad Abdallah Aqel"
      ],
-     "enrolled": 0,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -1098,7 +1098,7 @@
      "instructors": [
       "Yousef Mohammad Yousef Hassan"
      ],
-     "enrolled": 0,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -1124,7 +1124,7 @@
      "instructors": [
       "Yousef Mohammad Yousef Hassan"
      ],
-     "enrolled": 0,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -1150,7 +1150,7 @@
      "instructors": [
       "Hind Mohammad Bashir Helmi Almohtasib"
      ],
-     "enrolled": 0,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -1176,7 +1176,7 @@
      "instructors": [
       "Hind Mohammad Bashir Helmi Almohtasib"
      ],
-     "enrolled": 0,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -1202,7 +1202,7 @@
      "instructors": [
       "Adnan M. A. Humos"
      ],
-     "enrolled": 0,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -1235,7 +1235,7 @@
      "instructors": [
       "Zeyad Fawaz Fouzi Munawer"
      ],
-     "enrolled": 0,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -1268,7 +1268,7 @@
      "instructors": [
       "Adnan M. A. Humos"
      ],
-     "enrolled": 0,
+     "enrolled": 15,
      "capacity": null,
      "meetings": []
     }

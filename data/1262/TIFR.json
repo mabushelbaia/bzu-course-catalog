@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-18T16:20:10+00:00",
+ "updated_at": "2026-12-19T19:57:50+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Afaf R. A. Said"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -64,13 +64,13 @@
      "instructors": [
       "Bissan Mohammed Ahmed Abu-Zaid"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
        "day": "W",
-       "start": "14:00",
-       "end": "15:50",
+       "start": "12:00",
+       "end": "13:50",
        "room": "Bamieh116",
        "building": "Bamieh"
       }

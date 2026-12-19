@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-18T16:20:10+00:00",
+ "updated_at": "2026-12-19T19:57:50+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -29,7 +29,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 1,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -55,7 +55,7 @@
      "instructors": [
       "Dana Khaled Kamal Qaimary Siaj"
      ],
-     "enrolled": 2,
+     "enrolled": 26,
      "capacity": null,
      "meetings": [
       {
@@ -81,7 +81,7 @@
      "instructors": [
       "Dana Khaled Kamal Qaimary Siaj"
      ],
-     "enrolled": 0,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -112,7 +112,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 102,
      "capacity": null,
      "meetings": [
       {
@@ -138,7 +138,7 @@
      "instructors": [
       "Suzan Jamal Mousa Shkukani"
      ],
-     "enrolled": 0,
+     "enrolled": 74,
      "capacity": null,
      "meetings": [
       {
@@ -171,7 +171,7 @@
      "instructors": [
       "Samah Ahmad Hamed Abu Assab"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -204,7 +204,7 @@
      "instructors": [
       "Shadi Ismail Taha Abu Rmailah"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -237,7 +237,7 @@
      "instructors": [
       "Rania Yaser Qostande Jaber"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -270,7 +270,7 @@
      "instructors": [
       "Hanin S. J. Ramahi"
      ],
-     "enrolled": 0,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -303,7 +303,7 @@
      "instructors": [
       "Arwa B. Y. Abed"
      ],
-     "enrolled": 0,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -336,7 +336,7 @@
      "instructors": [
       "Dahouk Husain Abdel Afo Dawoudi"
      ],
-     "enrolled": 0,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -369,7 +369,7 @@
      "instructors": [
       "Shadi Ismail Taha Abu Rmailah"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -402,7 +402,7 @@
      "instructors": [
       "Dahouk Husain Abdel Afo Dawoudi"
      ],
-     "enrolled": 0,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -435,7 +435,7 @@
      "instructors": [
       "Nojoud Subhi Shukri Habash"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -468,7 +468,7 @@
      "instructors": [
       "Nadine Asa'D Said Sinokrot"
      ],
-     "enrolled": 0,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -501,7 +501,7 @@
      "instructors": [
       "Samah Ahmad Hamed Abu Assab"
      ],
-     "enrolled": 0,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -534,7 +534,7 @@
      "instructors": [
       "Amal Wasef Mousa Nazzal"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -567,7 +567,7 @@
      "instructors": [
       "Amal Wasef Mousa Nazzal"
      ],
-     "enrolled": 0,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -600,7 +600,7 @@
      "instructors": [
       "Suzan Jamal Mousa Shkukani"
      ],
-     "enrolled": 0,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -633,7 +633,7 @@
      "instructors": [
       "Dahouk Husain Abdel Afo Dawoudi"
      ],
-     "enrolled": 0,
+     "enrolled": 9,
      "capacity": null,
      "meetings": []
     }

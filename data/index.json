@@ -3,13 +3,13 @@
  "terms": {
   "1262": {
    "name": "Second Semester 2026/2027",
-   "updated_at": "2026-12-18T16:20:10+00:00",
-   "hash": "6c1d7522bc9d4505bc752ea560c2ed1b32ebc499bc834ac310091b820a7e589e",
+   "updated_at": "2026-12-19T19:57:50+00:00",
+   "hash": "524396ba082b295f878be6dec47441b66868a6db5826ad55d1e33533c5674b72",
    "counts": {
-    "courses": 1119,
-    "sections": 2521,
-    "instructors": 496,
-    "rooms": 247
+    "courses": 1128,
+    "sections": 2527,
+    "instructors": 516,
+    "rooms": 245
    },
    "prefixes": [
     "ACCA",
@@ -55,6 +55,7 @@
     "FINN",
     "FREN",
     "FRSC",
+    "GENG",
     "GENS",
     "GEOG",
     "GEOI",
@@ -740,7 +741,7 @@
   "1261",
   "1253"
  ],
- "checked_at": "2026-12-18T16:20:58+00:00",
+ "checked_at": "2026-12-19T19:59:05+00:00",
  "current": {
   "term": "1261",
   "name": "First Semester 2026/2027",

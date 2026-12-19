@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-18T16:20:10+00:00",
+ "updated_at": "2026-12-19T19:57:50+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -14,7 +14,7 @@
  "prefix": "DSIN",
  "counts": {
   "courses": 19,
-  "sections": 53,
+  "sections": 52,
   "instructors": 21,
   "rooms": 4
  },
@@ -31,7 +31,7 @@
      "instructors": [
       "Yara Mohamed Mousa Bamieh"
      ],
-     "enrolled": 0,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -50,7 +50,7 @@
      "instructors": [
       "Bashar Mustafa Mohammed Khalaf"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -69,7 +69,7 @@
      "instructors": [
       "Yara Mohamed Mousa Bamieh"
      ],
-     "enrolled": 0,
+     "enrolled": 37,
      "capacity": null,
      "meetings": [
       {
@@ -95,7 +95,7 @@
      "instructors": [
       "Mera Zeyad Mohammad Idries"
      ],
-     "enrolled": 0,
+     "enrolled": 55,
      "capacity": null,
      "meetings": [
       {
@@ -121,7 +121,7 @@
      "instructors": [
       "Mohammad Ibrahim Ahmad Samarah"
      ],
-     "enrolled": 0,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -147,7 +147,7 @@
      "instructors": [
       "Rawan O. B. Masharqa"
      ],
-     "enrolled": 0,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -173,7 +173,7 @@
      "instructors": [
       "Iyad Mahmoud Ahmad Issa"
      ],
-     "enrolled": 0,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -206,7 +206,7 @@
      "instructors": [
       "Farah S. S. Barham"
      ],
-     "enrolled": 0,
+     "enrolled": 56,
      "capacity": null,
      "meetings": [
       {
@@ -225,7 +225,7 @@
      "instructors": [
       "Mohammad Ibrahim Ahmad Samarah"
      ],
-     "enrolled": 0,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -251,7 +251,7 @@
      "instructors": [
       "Rawan O. B. Masharqa"
      ],
-     "enrolled": 0,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -277,7 +277,7 @@
      "instructors": [
       "Farah S. S. Barham"
      ],
-     "enrolled": 0,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -310,7 +310,7 @@
      "instructors": [
       "Farah S. S. Barham"
      ],
-     "enrolled": 0,
+     "enrolled": 56,
      "capacity": null,
      "meetings": [
       {
@@ -329,7 +329,7 @@
      "instructors": [
       "Ayman S. I. Zaid"
      ],
-     "enrolled": 0,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -355,7 +355,7 @@
      "instructors": [
       "Farah S. S. Barham"
      ],
-     "enrolled": 0,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -381,7 +381,7 @@
      "instructors": [
       "Samara Mahmoud Shehadeh Abughanam"
      ],
-     "enrolled": 0,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -414,7 +414,7 @@
      "instructors": [
       "Hussein Awadallah Ibrahim Zeitawi"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -492,7 +492,7 @@
      "instructors": [
       "Yousef Mwwafaq Yousef Khatib"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -525,7 +525,7 @@
      "instructors": [
       "Iyad Mahmoud Ahmad Issa"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -544,7 +544,7 @@
      "instructors": [
       "Iyad Mahmoud Ahmad Issa"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -603,7 +603,7 @@
      "instructors": [
       "Nihal L. H. Shamieh"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -622,7 +622,7 @@
      "instructors": [
       "Nihal L. H. Shamieh"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -667,7 +667,7 @@
      "instructors": [
       "Dina A. M. Eweidat"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -693,7 +693,7 @@
      "instructors": [
       "Samara Mahmoud Shehadeh Abughanam"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -712,7 +712,7 @@
      "instructors": [
       "Samara Mahmoud Shehadeh Abughanam"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -738,7 +738,7 @@
      "instructors": [
       "Heba O. G. Tannous"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -764,7 +764,7 @@
      "instructors": [
       "Mera Zeyad Mohammad Idries"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -797,7 +797,7 @@
      "instructors": [
       "Yasid Mahmoud Khaled El Rifai"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -821,7 +821,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     },
@@ -848,7 +848,7 @@
      "instructors": [
       "Haider Fadel Nasereddin Nasereddin"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -867,7 +867,7 @@
      "instructors": [
       "Haider Fadel Nasereddin Nasereddin"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -893,7 +893,7 @@
      "instructors": [
       "Heba O. G. Tannous"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     },
@@ -904,7 +904,7 @@
      "instructors": [
       "Farah S. S. Barham"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     },
@@ -915,7 +915,7 @@
      "instructors": [
       "Shatha O. N. Safi"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     },
@@ -926,7 +926,7 @@
      "instructors": [
       "Samara Mahmoud Shehadeh Abughanam"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     },
@@ -937,7 +937,7 @@
      "instructors": [
       "Iyad Mahmoud Ahmad Issa"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     },
@@ -948,7 +948,7 @@
      "instructors": [
       "Aseel A. J. Abusada"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     },
@@ -959,7 +959,7 @@
      "instructors": [
       "Ibrahim Mustafa Ibrahim Khamis"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     },
@@ -970,7 +970,7 @@
      "instructors": [
       "Rawan O. B. Masharqa"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": []
     },
@@ -981,7 +981,7 @@
      "instructors": [
       "Dima Jaser Najeeb Yaser"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": []
     },
@@ -992,7 +992,7 @@
      "instructors": [
       "Shatha O. N. Safi"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": []
     },
@@ -1001,7 +1001,7 @@
      "number": "11",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     },
@@ -1046,7 +1046,7 @@
      "instructors": [
       "Mera Zeyad Mohammad Idries"
      ],
-     "enrolled": 0,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -1070,7 +1070,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -1084,33 +1084,16 @@
     },
     {
      "type": "Lab",
-     "number": "1",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
-     "capacity": null,
-     "meetings": [
-      {
-       "day": "T",
-       "start": "08:00",
-       "end": "10:50",
-       "room": null,
-       "building": null
-      }
-     ]
-    },
-    {
-     "type": "Lab",
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
        "day": "R",
-       "start": "11:00",
-       "end": "13:50",
+       "start": "08:00",
+       "end": "10:50",
        "room": null,
        "building": null
       }

@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-18T16:20:10+00:00",
+ "updated_at": "2026-12-19T19:57:50+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Saleh Mohammad Sulaiman Sulaiman"
      ],
-     "enrolled": 0,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -57,7 +57,7 @@
      "instructors": [
       "Fatema Ibrahim Hasan Hamdan"
      ],
-     "enrolled": 0,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -76,7 +76,7 @@
      "instructors": [
       "Diab T. D. Qadah"
      ],
-     "enrolled": 0,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -95,7 +95,7 @@
      "instructors": [
       "Saleh Mohammad Sulaiman Sulaiman"
      ],
-     "enrolled": 0,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -112,7 +112,7 @@
      "number": "4",
      "instructor": null,
      "instructors": [],
-     "enrolled": 12,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -131,7 +131,7 @@
      "instructors": [
       "Imtiaz Mohammad Darwish Darwish"
      ],
-     "enrolled": 2,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -150,7 +150,7 @@
      "instructors": [
       "Mohammed H. M. Aljabari"
      ],
-     "enrolled": 1,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -169,7 +169,7 @@
      "instructors": [
       "Mohammed H. M. Aljabari"
      ],
-     "enrolled": 12,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -186,7 +186,7 @@
      "number": "8",
      "instructor": null,
      "instructors": [],
-     "enrolled": 3,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -245,7 +245,7 @@
      "instructors": [
       "Mohammed H. M. Aljabari"
      ],
-     "enrolled": 30,
+     "enrolled": 154,
      "capacity": null,
      "meetings": [
       {
@@ -271,7 +271,7 @@
      "instructors": [
       "Fatema Ibrahim Hasan Hamdan"
      ],
-     "enrolled": 12,
+     "enrolled": 34,
      "capacity": null,
      "meetings": [
       {
@@ -290,7 +290,7 @@
      "instructors": [
       "Diab T. D. Qadah"
      ],
-     "enrolled": 0,
+     "enrolled": 39,
      "capacity": null,
      "meetings": [
       {
@@ -309,7 +309,7 @@
      "instructors": [
       "Mohammed H. M. Aljabari"
      ],
-     "enrolled": 5,
+     "enrolled": 41,
      "capacity": null,
      "meetings": [
       {
@@ -326,7 +326,7 @@
      "number": "4",
      "instructor": null,
      "instructors": [],
-     "enrolled": 13,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -352,7 +352,7 @@
      "instructors": [
       "Saleh Mohammad Sulaiman Sulaiman"
      ],
-     "enrolled": 0,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -392,7 +392,7 @@
      "instructors": [
       "Imtiaz Mohammad Darwish Darwish"
      ],
-     "enrolled": 0,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -418,7 +418,7 @@
      "instructors": [
       "Imtiaz Mohammad Darwish Darwish"
      ],
-     "enrolled": 0,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -444,7 +444,7 @@
      "instructors": [
       "Eman Yousef Attaalah Makharza"
      ],
-     "enrolled": 66,
+     "enrolled": 70,
      "capacity": null,
      "meetings": [
       {
@@ -463,7 +463,7 @@
      "instructors": [
       "Eman Yousef Attaalah Makharza"
      ],
-     "enrolled": 13,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -482,7 +482,7 @@
      "instructors": [
       "Riham W. M. Qawasma"
      ],
-     "enrolled": 10,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -520,7 +520,7 @@
      "instructors": [
       "Adel Jamil Khalid Al Hidmi"
      ],
-     "enrolled": 12,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -584,7 +584,7 @@
      "instructors": [
       "Adel Jamil Khalid Al Hidmi"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -603,7 +603,7 @@
      "instructors": [
       "Adel Jamil Khalid Al Hidmi"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -629,7 +629,7 @@
      "instructors": [
       "Amin Mahmoud Abed Al-Mone'M Thawabteh"
      ],
-     "enrolled": 32,
+     "enrolled": 38,
      "capacity": null,
      "meetings": [
       {
@@ -759,7 +759,7 @@
      "instructors": [
       "Waseem Wajih Said Abo Oun"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -792,7 +792,7 @@
      "instructors": [
       "Waseem Wajih Said Abo Oun"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -825,27 +825,20 @@
      "instructors": [
       "Riham W. M. Qawasma"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
        "day": "S",
        "start": "14:00",
-       "end": "15:20",
+       "end": "15:50",
        "room": "SCI116",
        "building": "SCI"
       },
       {
        "day": "M",
        "start": "14:00",
-       "end": "15:20",
-       "room": "SCI116",
-       "building": "SCI"
-      },
-      {
-       "day": "W",
-       "start": "14:00",
-       "end": "14:50",
+       "end": "15:50",
        "room": "SCI116",
        "building": "SCI"
       }
@@ -865,7 +858,7 @@
      "instructors": [
       "Saleh Mohammad Sulaiman Sulaiman"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -891,7 +884,7 @@
      "instructors": [
       "Mohammed H. M. Aljabari"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -910,7 +903,7 @@
      "instructors": [
       "Mohammed H. M. Aljabari"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -936,7 +929,7 @@
      "instructors": [
       "Amin Mahmoud Abed Al-Mone'M Thawabteh"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -967,15 +960,15 @@
      "meetings": [
       {
        "day": "T",
-       "start": "14:00",
-       "end": "15:20",
+       "start": "15:30",
+       "end": "16:50",
        "room": "SCI113",
        "building": "SCI"
       },
       {
        "day": "W",
-       "start": "14:00",
-       "end": "15:20",
+       "start": "15:30",
+       "end": "16:50",
        "room": "SCI113",
        "building": "SCI"
       }
@@ -995,7 +988,7 @@
      "instructors": [
       "Mohammed H. M. Aljabari"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -1028,7 +1021,7 @@
      "instructors": [
       "Diab T. D. Qadah"
      ],
-     "enrolled": 0,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -1094,7 +1087,7 @@
      "instructors": [
       "Saleh Mohammad Sulaiman Sulaiman"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": []
     },
@@ -1116,7 +1109,7 @@
      "instructors": [
       "Mohammed H. M. Aljabari"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     },
@@ -1145,7 +1138,7 @@
      "instructors": [
       "Saleh Mohammad Sulaiman Sulaiman"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": []
     }
@@ -1163,7 +1156,7 @@
      "instructors": [
       "Amin Mahmoud Abed Al-Mone'M Thawabteh"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -1189,15 +1182,15 @@
      "instructors": [
       "Saleh Mohammad Sulaiman Sulaiman"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
-       "day": "T",
-       "start": "11:00",
-       "end": "11:50",
-       "room": "S.Abdulhadi372",
-       "building": "S.Abdulhadi"
+       "day": "S",
+       "start": "10:00",
+       "end": "10:50",
+       "room": "SCI116",
+       "building": "SCI"
       }
      ]
     },
@@ -1208,15 +1201,15 @@
      "instructors": [
       "Saleh Mohammad Sulaiman Sulaiman"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
        "day": "T",
-       "start": "12:00",
-       "end": "15:50",
-       "room": null,
-       "building": null
+       "start": "13:00",
+       "end": "16:50",
+       "room": "SCI355",
+       "building": "SCI"
       }
      ]
     }
@@ -1234,7 +1227,7 @@
      "instructors": [
       "Hijazi Issa Hussein Abu Ali"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -1267,7 +1260,7 @@
      "instructors": [
       "Imtiaz Mohammad Darwish Darwish"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -1300,7 +1293,7 @@
      "instructors": [
       "Waseem Wajih Said Abo Oun"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -1326,7 +1319,7 @@
      "instructors": [
       "Imtiaz Mohammad Darwish Darwish"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {

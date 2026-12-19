@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-18T16:20:10+00:00",
+ "updated_at": "2026-12-19T19:57:50+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Wael Ishaq Hasan Karain"
      ],
-     "enrolled": 23,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -48,7 +48,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 15,
+     "enrolled": 23,
      "capacity": null,
      "meetings": [
       {
@@ -86,7 +86,7 @@
      "instructors": [
       "Abdallah Salahedin Saleh Sayyed Ahmad"
      ],
-     "enrolled": 0,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -103,7 +103,7 @@
      "number": "5",
      "instructor": null,
      "instructors": [],
-     "enrolled": 23,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -122,7 +122,7 @@
      "instructors": [
       "Mohammad Abedalqader Ismail T.Amawi"
      ],
-     "enrolled": 4,
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -141,7 +141,7 @@
      "instructors": [
       "Wael Ishaq Hasan Karain"
      ],
-     "enrolled": 7,
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -177,7 +177,7 @@
      "instructors": [
       "Eman Abd Alrahem Dawod Raddad"
      ],
-     "enrolled": 21,
+     "enrolled": 23,
      "capacity": null,
      "meetings": [
       {
@@ -232,7 +232,7 @@
      "instructors": [
       "Eman Abd Alrahem Dawod Raddad"
      ],
-     "enrolled": 20,
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -251,7 +251,7 @@
      "instructors": [
       "Eman Abd Alrahem Dawod Raddad"
      ],
-     "enrolled": 21,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -308,7 +308,7 @@
      "instructors": [
       "Mohammad Abedalqader Ismail T.Amawi"
      ],
-     "enrolled": 21,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -334,7 +334,7 @@
      "instructors": [
       "Khalid Fathi Abdalrazzaq Eid"
      ],
-     "enrolled": 0,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -353,7 +353,7 @@
      "instructors": [
       "Isma'El Daoud Mohummad Badran"
      ],
-     "enrolled": 0,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -370,7 +370,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -389,7 +389,7 @@
      "instructors": [
       "Khalid Fathi Abdalrazzaq Eid"
      ],
-     "enrolled": 0,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -406,7 +406,7 @@
      "number": "5",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -425,7 +425,7 @@
      "instructors": [
       "Zafer M. A. Hawash"
      ],
-     "enrolled": 0,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -534,7 +534,7 @@
      "instructors": [
       "Wael Ishaq Hasan Karain"
      ],
-     "enrolled": 136,
+     "enrolled": 189,
      "capacity": null,
      "meetings": [
       {
@@ -560,7 +560,7 @@
      "instructors": [
       "Zafer M. A. Hawash"
      ],
-     "enrolled": 188,
+     "enrolled": 193,
      "capacity": null,
      "meetings": [
       {
@@ -586,7 +586,7 @@
      "instructors": [
       "Khalid Fathi Abdalrazzaq Eid"
      ],
-     "enrolled": 153,
+     "enrolled": 196,
      "capacity": null,
      "meetings": [
       {
@@ -612,7 +612,7 @@
      "instructors": [
       "Hazem Sadee Abdul Rahman Abu Sara"
      ],
-     "enrolled": 128,
+     "enrolled": 146,
      "capacity": null,
      "meetings": [
       {
@@ -636,7 +636,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 39,
+     "enrolled": 54,
      "capacity": null,
      "meetings": [
       {
@@ -655,7 +655,7 @@
      "instructors": [
       "Eman Abd Alrahem Dawod Raddad"
      ],
-     "enrolled": 34,
+     "enrolled": 46,
      "capacity": null,
      "meetings": [
       {
@@ -674,7 +674,7 @@
      "instructors": [
       "Khalid Fathi Abdalrazzaq Eid"
      ],
-     "enrolled": 37,
+     "enrolled": 43,
      "capacity": null,
      "meetings": [
       {
@@ -693,7 +693,7 @@
      "instructors": [
       "Wael Ishaq Hasan Karain"
      ],
-     "enrolled": 26,
+     "enrolled": 46,
      "capacity": null,
      "meetings": [
       {
@@ -712,7 +712,7 @@
      "instructors": [
       "Eman Abd Alrahem Dawod Raddad"
      ],
-     "enrolled": 51,
+     "enrolled": 55,
      "capacity": null,
      "meetings": [
       {
@@ -750,7 +750,7 @@
      "instructors": [
       "Zafer M. A. Hawash"
      ],
-     "enrolled": 37,
+     "enrolled": 38,
      "capacity": null,
      "meetings": [
       {
@@ -788,7 +788,7 @@
      "instructors": [
       "Khalid Fathi Abdalrazzaq Eid"
      ],
-     "enrolled": 41,
+     "enrolled": 43,
      "capacity": null,
      "meetings": [
       {
@@ -807,7 +807,7 @@
      "instructors": [
       "Eman Abd Alrahem Dawod Raddad"
      ],
-     "enrolled": 45,
+     "enrolled": 61,
      "capacity": null,
      "meetings": [
       {
@@ -824,7 +824,7 @@
      "number": "11",
      "instructor": null,
      "instructors": [],
-     "enrolled": 43,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -843,7 +843,7 @@
      "instructors": [
       "Wafaa Khaled Yehya Khater"
      ],
-     "enrolled": 24,
+     "enrolled": 47,
      "capacity": null,
      "meetings": [
       {
@@ -860,7 +860,7 @@
      "number": "13",
      "instructor": null,
      "instructors": [],
-     "enrolled": 46,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -879,7 +879,7 @@
      "instructors": [
       "Wafaa Khaled Yehya Khater"
      ],
-     "enrolled": 26,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -905,7 +905,7 @@
        "day": "R",
        "start": "11:00",
        "end": "11:50",
-       "room": "SCI115",
+       "room": "SCI113",
        "building": "SCI"
       }
      ]
@@ -924,7 +924,7 @@
      "instructors": [
       "Isma'El Daoud Mohummad Badran"
      ],
-     "enrolled": 2,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -950,7 +950,7 @@
      "instructors": [
       "Khalid Fathi Abdalrazzaq Eid"
      ],
-     "enrolled": 0,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -969,7 +969,7 @@
      "instructors": [
       "Eman Abd Alrahem Dawod Raddad"
      ],
-     "enrolled": 2,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -988,7 +988,7 @@
      "instructors": [
       "Isma'El Daoud Mohummad Badran"
      ],
-     "enrolled": 0,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -1014,7 +1014,7 @@
      "instructors": [
       "Wafaa Khaled Yehya Khater"
      ],
-     "enrolled": 28,
+     "enrolled": 35,
      "capacity": null,
      "meetings": [
       {
@@ -1054,7 +1054,7 @@
      "instructors": [
       "Wael Ishaq Hasan Karain"
      ],
-     "enrolled": 0,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -1080,7 +1080,7 @@
      "instructors": [
       "Wael Ishaq Hasan Karain"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -1146,7 +1146,7 @@
      "instructors": [
       "Isma'El Daoud Mohummad Badran"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -1179,7 +1179,7 @@
      "instructors": [
       "Abdallah Salahedin Saleh Sayyed Ahmad"
      ],
-     "enrolled": 0,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -1212,7 +1212,7 @@
      "instructors": [
       "Isma'El Daoud Mohummad Badran"
      ],
-     "enrolled": 0,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -1245,7 +1245,7 @@
      "instructors": [
       "Abdallah Salahedin Saleh Sayyed Ahmad"
      ],
-     "enrolled": 0,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -1278,7 +1278,7 @@
      "instructors": [
       "Abdallah Salahedin Saleh Sayyed Ahmad"
      ],
-     "enrolled": 0,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -1304,7 +1304,7 @@
      "instructors": [
       "Khalid Fathi Abdalrazzaq Eid"
      ],
-     "enrolled": 0,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -1323,7 +1323,7 @@
      "instructors": [
       "Khalid Fathi Abdalrazzaq Eid"
      ],
-     "enrolled": 0,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -1356,7 +1356,7 @@
      "instructors": [
       "Mohammad Abedalqader Ismail T.Amawi"
      ],
-     "enrolled": 0,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -1389,7 +1389,7 @@
      "instructors": [
       "Zafer M. A. Hawash"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -1415,7 +1415,7 @@
      "instructors": [
       "Mohammad Abedalqader Ismail T.Amawi"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {

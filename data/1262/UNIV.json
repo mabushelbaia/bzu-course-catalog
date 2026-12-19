@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-18T16:20:10+00:00",
+ "updated_at": "2026-12-19T19:57:50+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -16,7 +16,7 @@
   "courses": 3,
   "sections": 51,
   "instructors": 0,
-  "rooms": 36
+  "rooms": 35
  },
  "courses": [
   {
@@ -29,7 +29,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 14,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -46,7 +46,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 34,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -63,7 +63,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 6,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -80,7 +80,7 @@
      "number": "4",
      "instructor": null,
      "instructors": [],
-     "enrolled": 12,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -97,7 +97,7 @@
      "number": "5",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -114,7 +114,7 @@
      "number": "6",
      "instructor": null,
      "instructors": [],
-     "enrolled": 6,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -131,7 +131,7 @@
      "number": "7",
      "instructor": null,
      "instructors": [],
-     "enrolled": 18,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -148,7 +148,7 @@
      "number": "8",
      "instructor": null,
      "instructors": [],
-     "enrolled": 12,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -165,7 +165,7 @@
      "number": "9",
      "instructor": null,
      "instructors": [],
-     "enrolled": 25,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -182,7 +182,7 @@
      "number": "10",
      "instructor": null,
      "instructors": [],
-     "enrolled": 12,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -199,7 +199,7 @@
      "number": "11",
      "instructor": null,
      "instructors": [],
-     "enrolled": 26,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -216,7 +216,7 @@
      "number": "12",
      "instructor": null,
      "instructors": [],
-     "enrolled": 46,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -233,15 +233,15 @@
      "number": "13",
      "instructor": null,
      "instructors": [],
-     "enrolled": 30,
+     "enrolled": 37,
      "capacity": null,
      "meetings": [
       {
        "day": "M",
        "start": "11:00",
        "end": "12:20",
-       "room": "Aggad143",
-       "building": "Aggad"
+       "room": "A.Shaheen016",
+       "building": "A.Shaheen"
       }
      ]
     },
@@ -250,7 +250,7 @@
      "number": "14",
      "instructor": null,
      "instructors": [],
-     "enrolled": 19,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -267,7 +267,7 @@
      "number": "15",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -284,7 +284,7 @@
      "number": "16",
      "instructor": null,
      "instructors": [],
-     "enrolled": 4,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -301,7 +301,7 @@
      "number": "17",
      "instructor": null,
      "instructors": [],
-     "enrolled": 25,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -325,7 +325,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 7,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -342,7 +342,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 17,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -359,7 +359,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 33,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -376,7 +376,7 @@
      "number": "4",
      "instructor": null,
      "instructors": [],
-     "enrolled": 9,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -393,7 +393,7 @@
      "number": "5",
      "instructor": null,
      "instructors": [],
-     "enrolled": 16,
+     "enrolled": 38,
      "capacity": null,
      "meetings": [
       {
@@ -410,7 +410,7 @@
      "number": "6",
      "instructor": null,
      "instructors": [],
-     "enrolled": 9,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -427,7 +427,7 @@
      "number": "7",
      "instructor": null,
      "instructors": [],
-     "enrolled": 15,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -444,7 +444,7 @@
      "number": "8",
      "instructor": null,
      "instructors": [],
-     "enrolled": 35,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -461,7 +461,7 @@
      "number": "9",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -478,7 +478,7 @@
      "number": "10",
      "instructor": null,
      "instructors": [],
-     "enrolled": 11,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -495,7 +495,7 @@
      "number": "11",
      "instructor": null,
      "instructors": [],
-     "enrolled": 36,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -512,7 +512,7 @@
      "number": "12",
      "instructor": null,
      "instructors": [],
-     "enrolled": 13,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -529,7 +529,7 @@
      "number": "13",
      "instructor": null,
      "instructors": [],
-     "enrolled": 3,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -546,7 +546,7 @@
      "number": "14",
      "instructor": null,
      "instructors": [],
-     "enrolled": 20,
+     "enrolled": 38,
      "capacity": null,
      "meetings": [
       {
@@ -563,7 +563,7 @@
      "number": "15",
      "instructor": null,
      "instructors": [],
-     "enrolled": 24,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -580,7 +580,7 @@
      "number": "16",
      "instructor": null,
      "instructors": [],
-     "enrolled": 17,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -597,7 +597,7 @@
      "number": "17",
      "instructor": null,
      "instructors": [],
-     "enrolled": 24,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -621,7 +621,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 22,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -638,7 +638,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 26,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -655,7 +655,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 25,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -672,7 +672,7 @@
      "number": "4",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -689,7 +689,7 @@
      "number": "5",
      "instructor": null,
      "instructors": [],
-     "enrolled": 38,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -706,7 +706,7 @@
      "number": "6",
      "instructor": null,
      "instructors": [],
-     "enrolled": 8,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -723,7 +723,7 @@
      "number": "7",
      "instructor": null,
      "instructors": [],
-     "enrolled": 19,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -740,7 +740,7 @@
      "number": "8",
      "instructor": null,
      "instructors": [],
-     "enrolled": 13,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -757,7 +757,7 @@
      "number": "9",
      "instructor": null,
      "instructors": [],
-     "enrolled": 17,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -774,7 +774,7 @@
      "number": "10",
      "instructor": null,
      "instructors": [],
-     "enrolled": 15,
+     "enrolled": 41,
      "capacity": null,
      "meetings": [
       {
@@ -791,7 +791,7 @@
      "number": "11",
      "instructor": null,
      "instructors": [],
-     "enrolled": 17,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -808,7 +808,7 @@
      "number": "12",
      "instructor": null,
      "instructors": [],
-     "enrolled": 19,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -825,7 +825,7 @@
      "number": "13",
      "instructor": null,
      "instructors": [],
-     "enrolled": 10,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -842,7 +842,7 @@
      "number": "14",
      "instructor": null,
      "instructors": [],
-     "enrolled": 20,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -859,7 +859,7 @@
      "number": "15",
      "instructor": null,
      "instructors": [],
-     "enrolled": 15,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -876,7 +876,7 @@
      "number": "16",
      "instructor": null,
      "instructors": [],
-     "enrolled": 8,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -893,7 +893,7 @@
      "number": "17",
      "instructor": null,
      "instructors": [],
-     "enrolled": 19,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {

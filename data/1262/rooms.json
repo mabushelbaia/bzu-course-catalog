@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-18T16:20:10+00:00",
+ "updated_at": "2026-12-19T19:57:50+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -32,6 +32,30 @@
   ],
   "A.Shaheen016": [
    [
+    "TRAN3350",
+    "1",
+    "Samir Mohammad Nimer Mouqada",
+    "S",
+    "09:30",
+    "10:50"
+   ],
+   [
+    "TRAN3350",
+    "1",
+    "Samir Mohammad Nimer Mouqada",
+    "M",
+    "09:30",
+    "10:50"
+   ],
+   [
+    "UNIV1110",
+    "13",
+    null,
+    "M",
+    "11:00",
+    "12:20"
+   ],
+   [
     "UNIV1130",
     "8",
     null,
@@ -42,7 +66,7 @@
    [
     "ENGC3340",
     "2",
-    "Adnan Ibrahim Abdallah Abuayyash",
+    "Rania Mohammad Nu'Man Qassrawi",
     "T",
     "12:30",
     "13:50"
@@ -58,7 +82,7 @@
    [
     "ENGC3340",
     "2",
-    "Adnan Ibrahim Abdallah Abuayyash",
+    "Rania Mohammad Nu'Man Qassrawi",
     "R",
     "12:30",
     "13:50"
@@ -84,7 +108,7 @@
    [
     "ENGC1010",
     "3",
-    null,
+    "Salam A. A. Affoneh",
     "T",
     "09:30",
     "10:50"
@@ -92,7 +116,7 @@
    [
     "ENGC1010",
     "2",
-    null,
+    "Mohamad Ibrahim Khalil Abu Thaher",
     "T",
     "12:30",
     "13:50"
@@ -100,7 +124,7 @@
    [
     "ENGC1010",
     "3",
-    null,
+    "Salam A. A. Affoneh",
     "W",
     "09:30",
     "10:50"
@@ -108,7 +132,7 @@
    [
     "ENGC1010",
     "2",
-    null,
+    "Mohamad Ibrahim Khalil Abu Thaher",
     "R",
     "12:30",
     "13:50"
@@ -182,7 +206,7 @@
    [
     "ENGC1300",
     "2",
-    null,
+    "Tagreed Bajes Butros Abed",
     "T",
     "08:00",
     "09:20"
@@ -198,7 +222,7 @@
    [
     "ENGC2300",
     "11",
-    null,
+    "Andira A. M. Abdallah",
     "T",
     "11:00",
     "12:20"
@@ -230,7 +254,7 @@
    [
     "ENGC2300",
     "11",
-    null,
+    "Andira A. M. Abdallah",
     "W",
     "11:00",
     "12:20"
@@ -254,7 +278,7 @@
    [
     "ENGC1300",
     "2",
-    null,
+    "Tagreed Bajes Butros Abed",
     "R",
     "08:00",
     "09:20"
@@ -270,7 +294,7 @@
    [
     "ENGC2300",
     "23",
-    null,
+    "Mohamed Kamel Ahmad Ishnaiwer",
     "R",
     "11:00",
     "12:20"
@@ -296,7 +320,7 @@
    [
     "ENGC2300",
     "3",
-    null,
+    "Fatima Yacoub Jum'Ah Qarash",
     "S",
     "09:30",
     "10:50"
@@ -336,7 +360,7 @@
    [
     "ENGC2300",
     "3",
-    null,
+    "Fatima Yacoub Jum'Ah Qarash",
     "M",
     "09:30",
     "10:50"
@@ -384,7 +408,7 @@
    [
     "ENGC2400",
     "3",
-    null,
+    "Ahmad Shukri Ahmad Shayeb",
     "T",
     "12:30",
     "13:50"
@@ -416,7 +440,7 @@
    [
     "ENGC2400",
     "3",
-    null,
+    "Ahmad Shukri Ahmad Shayeb",
     "W",
     "12:30",
     "13:50"
@@ -448,7 +472,7 @@
    [
     "ENGC2400",
     "3",
-    null,
+    "Ahmad Shukri Ahmad Shayeb",
     "R",
     "13:00",
     "13:50"
@@ -532,6 +556,14 @@
     "1",
     null,
     "W",
+    "11:00",
+    "12:20"
+   ],
+   [
+    "GENG2310",
+    "1",
+    "Nidal Jawdat Masoud Mahmoud",
+    "R",
     "11:00",
     "12:20"
    ],
@@ -658,6 +690,14 @@
     "13:50"
    ],
    [
+    "ENGC2323",
+    "1",
+    null,
+    "T",
+    "14:00",
+    "15:20"
+   ],
+   [
     "HIST333",
     "1",
     "Musa Abdelmuti Isaa Sroor",
@@ -732,6 +772,14 @@
   ],
   "A.Shaheen116": [
    [
+    "TRAN3360",
+    "1",
+    null,
+    "S",
+    "08:00",
+    "09:20"
+   ],
+   [
     "ARAB230",
     "1",
     "Mousa Mitry Ibraheem Khoury",
@@ -748,12 +796,12 @@
     "12:20"
    ],
    [
-    "ARAB2390",
+    "TRAN3360",
     "1",
-    "Thabit Muhammad Khalil Hamed",
-    "S",
-    "12:30",
-    "13:50"
+    null,
+    "M",
+    "08:00",
+    "09:20"
    ],
    [
     "ARAB230",
@@ -770,14 +818,6 @@
     "M",
     "11:00",
     "12:20"
-   ],
-   [
-    "ARAB2390",
-    "1",
-    "Thabit Muhammad Khalil Hamed",
-    "M",
-    "12:30",
-    "13:50"
    ],
    [
     "CULS332",
@@ -1018,6 +1058,14 @@
   ],
   "A.Shaheen162": [
    [
+    "GENG2310",
+    "3",
+    "Issam Ahmad Saleh Khatib",
+    "S",
+    "09:30",
+    "10:50"
+   ],
+   [
     "GENS133",
     "1",
     "Thekra B. M. Hweih",
@@ -1028,10 +1076,18 @@
    [
     "HIST133",
     "1",
-    "Isma'El Issa Issma'El Najar",
+    "Amer Najeeb Mousa Barakat",
     "S",
     "14:00",
     "15:20"
+   ],
+   [
+    "GENG2310",
+    "3",
+    "Issam Ahmad Saleh Khatib",
+    "M",
+    "09:30",
+    "10:50"
    ],
    [
     "GENS133",
@@ -1044,7 +1100,7 @@
    [
     "HIST133",
     "1",
-    "Isma'El Issa Issma'El Najar",
+    "Amer Najeeb Mousa Barakat",
     "M",
     "14:00",
     "15:20"
@@ -1328,7 +1384,7 @@
    [
     "ARAB2320",
     "2",
-    null,
+    "Nasralla Mohammad Ahmad Alshaier",
     "T",
     "09:30",
     "10:50"
@@ -1384,7 +1440,7 @@
    [
     "ARAB135",
     "1",
-    null,
+    "Ali Hasan Ali Khawaja",
     "W",
     "14:00",
     "15:20"
@@ -1392,7 +1448,7 @@
    [
     "ARAB2320",
     "2",
-    null,
+    "Nasralla Mohammad Ahmad Alshaier",
     "R",
     "09:30",
     "10:50"
@@ -1644,7 +1700,7 @@
    [
     "ENGC233",
     "2",
-    null,
+    "Tina Yaser Kostandi Rafidi",
     "T",
     "11:00",
     "12:20"
@@ -1684,7 +1740,7 @@
    [
     "ENGC233",
     "2",
-    null,
+    "Tina Yaser Kostandi Rafidi",
     "W",
     "11:00",
     "12:20"
@@ -2492,7 +2548,7 @@
    [
     "ARAB135",
     "1",
-    null,
+    "Ali Hasan Ali Khawaja",
     "T",
     "14:00",
     "15:20"
@@ -2642,14 +2698,6 @@
     "M",
     "14:00",
     "15:20"
-   ],
-   [
-    "PUBA2320",
-    "1",
-    null,
-    "T",
-    "08:00",
-    "09:20"
    ],
    [
     "PUBA334",
@@ -2894,12 +2942,12 @@
     "13:50"
    ],
    [
-    "POLS1110",
+    "PACS2330",
     "1",
-    "Ibrahim Sameeh Ibrahim Rabai'Ah",
+    null,
     "W",
     "14:00",
-    "14:50"
+    "15:20"
    ],
    [
     "PUBA435",
@@ -3176,6 +3224,14 @@
     "M",
     "11:00",
     "12:20"
+   ],
+   [
+    "POLS1110",
+    "1",
+    "Ibrahim Sameeh Ibrahim Rabai'Ah",
+    "M",
+    "13:00",
+    "13:50"
    ],
    [
     "PUBA338",
@@ -3640,6 +3696,14 @@
     "12:20"
    ],
    [
+    "IRDS6350",
+    "1",
+    "Lourdes B. A. Habash",
+    "M",
+    "14:00",
+    "16:50"
+   ],
+   [
     "PUBA135",
     "6",
     "Ismail Salama Ismail Iriqat",
@@ -3834,14 +3898,6 @@
     "15:20"
    ],
    [
-    "PUBA2320",
-    "1",
-    null,
-    "R",
-    "08:00",
-    "09:20"
-   ],
-   [
     "POLS234",
     "1",
     "Imad Hassan Musa Ghayathah",
@@ -3864,6 +3920,14 @@
     "R",
     "12:30",
     "13:50"
+   ],
+   [
+    "PACS2330",
+    "1",
+    null,
+    "R",
+    "14:00",
+    "15:20"
    ]
   ],
   "ALSADIK307": [
@@ -4132,6 +4196,14 @@
     "W",
     "12:30",
     "13:50"
+   ],
+   [
+    "ENGC2323",
+    "1",
+    null,
+    "W",
+    "14:00",
+    "15:20"
    ],
    [
     "INRE3340",
@@ -4702,6 +4774,22 @@
   ],
   "Aggad125": [
    [
+    "ENAR2212",
+    "3",
+    "Amir Z. J. Abu Aisheh",
+    "S",
+    "11:00",
+    "13:50"
+   ],
+   [
+    "ENAR2212",
+    "3",
+    "Amir Z. J. Abu Aisheh",
+    "M",
+    "11:00",
+    "13:50"
+   ],
+   [
     "ENCE4120",
     "1",
     null,
@@ -4713,23 +4801,15 @@
   "Aggad126": [
    [
     "ENAR3311",
-    "4",
+    "2",
     "Lara-Marian Rizek Naji Makhoul",
-    "S",
-    "12:30",
-    "16:50"
-   ],
-   [
-    "ENAR3311",
-    "3",
-    "Samer R. H. Wanan",
     "M",
     "08:00",
     "12:20"
    ],
    [
     "ENAR3311",
-    "1",
+    "3",
     "Samer R. H. Wanan",
     "T",
     "08:00",
@@ -4738,42 +4818,18 @@
    [
     "ENAR3311",
     "2",
-    "Meral G. K. Abuaita",
-    "T",
-    "12:30",
-    "16:50"
+    "Lara-Marian Rizek Naji Makhoul",
+    "W",
+    "08:00",
+    "12:20"
    ],
    [
     "ENAR3311",
     "3",
     "Samer R. H. Wanan",
-    "W",
-    "08:00",
-    "12:20"
-   ],
-   [
-    "ENAR3311",
-    "4",
-    "Lara-Marian Rizek Naji Makhoul",
-    "W",
-    "12:30",
-    "16:50"
-   ],
-   [
-    "ENAR3311",
-    "1",
-    "Samer R. H. Wanan",
     "R",
     "08:00",
     "12:20"
-   ],
-   [
-    "ENAR3311",
-    "2",
-    "Meral G. K. Abuaita",
-    "R",
-    "12:30",
-    "16:50"
    ]
   ],
   "Aggad131": [
@@ -4840,24 +4896,38 @@
     "16:50"
    ]
   ],
-  "Aggad143": [
-   [
-    "UNIV1110",
-    "13",
-    null,
-    "M",
-    "11:00",
-    "12:20"
-   ]
-  ],
   "Aggad213": [
    [
-    "ENAR2212",
-    "2",
-    "Omar A. O. Qawasma",
+    "ENAR3311",
+    "1",
+    "Samer R. H. Wanan",
     "M",
-    "11:00",
-    "13:50"
+    "08:00",
+    "12:20"
+   ],
+   [
+    "ENAR3311",
+    "4",
+    "Meral G. K. Abuaita",
+    "T",
+    "08:00",
+    "12:20"
+   ],
+   [
+    "ENAR3311",
+    "1",
+    "Samer R. H. Wanan",
+    "W",
+    "08:00",
+    "12:20"
+   ],
+   [
+    "ENAR3311",
+    "4",
+    "Meral G. K. Abuaita",
+    "R",
+    "08:00",
+    "12:20"
    ]
   ],
   "Aggad214": [
@@ -4871,16 +4941,8 @@
    ],
    [
     "ENAR1311",
-    "4",
-    null,
-    "S",
-    "14:00",
-    "16:50"
-   ],
-   [
-    "ENAR1311",
     "1",
-    null,
+    "Sanaa Maher Wasef Anabtawi",
     "M",
     "08:00",
     "10:50"
@@ -4912,7 +4974,7 @@
    [
     "ENAR1311",
     "1",
-    null,
+    "Sanaa Maher Wasef Anabtawi",
     "W",
     "08:00",
     "10:50"
@@ -4924,14 +4986,6 @@
     "W",
     "11:00",
     "13:50"
-   ],
-   [
-    "ENAR1311",
-    "4",
-    null,
-    "W",
-    "14:00",
-    "16:50"
    ],
    [
     "ENAR2321",
@@ -4968,12 +5022,12 @@
     "10:50"
    ],
    [
-    "ENPL3242",
+    "GENG2310",
     "2",
-    "Salem Abdul Latif Abdul Karim Thawaba",
+    "Maher Omar Rushdi Abu-Madi",
     "S",
-    "12:00",
-    "12:50"
+    "12:30",
+    "13:50"
    ],
    [
     "MDJO133",
@@ -4982,6 +5036,14 @@
     "M",
     "08:00",
     "09:50"
+   ],
+   [
+    "GENG2310",
+    "2",
+    "Maher Omar Rushdi Abu-Madi",
+    "M",
+    "12:30",
+    "13:50"
    ],
    [
     "CULS331",
@@ -4998,6 +5060,14 @@
     "T",
     "11:00",
     "11:50"
+   ],
+   [
+    "ENAR2282",
+    "1",
+    "Ibrahim Mohammad Sa'Id Ibrahim Al-Hindi",
+    "T",
+    "12:00",
+    "13:50"
    ],
    [
     "CULS331",
@@ -5064,6 +5134,14 @@
     "T",
     "09:30",
     "10:50"
+   ],
+   [
+    "GENG2310",
+    "1",
+    "Nidal Jawdat Masoud Mahmoud",
+    "T",
+    "11:00",
+    "12:20"
    ],
    [
     "GENS132",
@@ -5168,12 +5246,20 @@
     "16:50"
    ],
    [
-    "ENAR2371",
-    "3",
-    "Rula M. S. Elkhalili",
+    "ENAR5111",
+    "1",
+    "Samar Wadi Husain Alnazer",
     "W",
     "08:00",
     "10:50"
+   ],
+   [
+    "ENAR3421",
+    "1",
+    "Mohammad R. M. Jawabreh",
+    "W",
+    "11:00",
+    "15:20"
    ],
    [
     "ENAR2321",
@@ -5182,6 +5268,14 @@
     "R",
     "08:00",
     "10:50"
+   ],
+   [
+    "ENAR5111",
+    "3",
+    "Lara-Marian Rizek Naji Makhoul",
+    "R",
+    "11:00",
+    "13:50"
    ],
    [
     "ENAR3252",
@@ -5266,12 +5360,20 @@
     "12:20"
    ],
    [
-    "ENAR2282",
-    "1",
-    "Ibrahim Mohammad Sa'Id Ibrahim Al-Hindi",
+    "NURS4110",
+    "4",
+    "Khalid Samer Ahmad Yaseen",
     "T",
     "14:00",
-    "15:50"
+    "14:50"
+   ],
+   [
+    "GENG2210",
+    "2",
+    "Nidal Jawdat Masoud Mahmoud",
+    "W",
+    "08:00",
+    "09:50"
    ],
    [
     "ENCE4421",
@@ -5364,6 +5466,14 @@
     "12:20"
    ],
    [
+    "ENAR4421",
+    "1",
+    "Shaden S. O. Awad",
+    "M",
+    "13:00",
+    "13:50"
+   ],
+   [
     "ENME4301",
     "1",
     "Adel Abd Elkader Atef Dweik",
@@ -5374,7 +5484,7 @@
    [
     "ENGC2300",
     "26",
-    null,
+    "Rula Tony Jabra Yousef",
     "T",
     "09:30",
     "10:50"
@@ -5398,7 +5508,7 @@
    [
     "ENGC2300",
     "26",
-    null,
+    "Rula Tony Jabra Yousef",
     "W",
     "09:30",
     "10:50"
@@ -5426,14 +5536,6 @@
     "R",
     "08:00",
     "09:20"
-   ],
-   [
-    "ENPL336",
-    "1",
-    "Samar Wadi Husain Alnazer",
-    "R",
-    "11:00",
-    "12:20"
    ],
    [
     "ENME335",
@@ -5462,6 +5564,14 @@
     "12:20"
    ],
    [
+    "ENEE5313",
+    "1",
+    "Mahran S. R. Quraan",
+    "S",
+    "14:00",
+    "15:20"
+   ],
+   [
     "ENME5392",
     "1",
     "Rashad Irsan Hassan Mustafa",
@@ -5476,6 +5586,14 @@
     "M",
     "11:00",
     "12:20"
+   ],
+   [
+    "ENEE5313",
+    "1",
+    "Mahran S. R. Quraan",
+    "M",
+    "14:00",
+    "15:20"
    ],
    [
     "ENME436",
@@ -5570,7 +5688,7 @@
    [
     "ENGC1300",
     "6",
-    null,
+    "Amira Mohammad Awad Abu Zeed",
     "S",
     "11:00",
     "12:20"
@@ -5594,7 +5712,7 @@
    [
     "ENGC1300",
     "6",
-    null,
+    "Amira Mohammad Awad Abu Zeed",
     "M",
     "11:00",
     "12:20"
@@ -5662,17 +5780,17 @@
     "W",
     "12:30",
     "13:50"
+   ],
+   [
+    "ENAR2282",
+    "2",
+    "Ibrahim Mohammad Sa'Id Ibrahim Al-Hindi",
+    "R",
+    "12:00",
+    "13:50"
    ]
   ],
   "Aggad331": [
-   [
-    "ENAR2212",
-    "3",
-    "Amir Z. J. Abu Aisheh",
-    "S",
-    "11:00",
-    "13:50"
-   ],
    [
     "ENAR2212",
     "1",
@@ -5683,8 +5801,8 @@
    ],
    [
     "ENAR2212",
-    "3",
-    "Amir Z. J. Abu Aisheh",
+    "2",
+    "Omar A. O. Qawasma",
     "M",
     "11:00",
     "13:50"
@@ -5696,14 +5814,6 @@
     "T",
     "08:00",
     "10:50"
-   ],
-   [
-    "ENAR2212",
-    "4",
-    null,
-    "T",
-    "11:00",
-    "13:50"
    ],
    [
     "ENAR2212",
@@ -5736,14 +5846,6 @@
     "R",
     "08:00",
     "10:50"
-   ],
-   [
-    "ENAR2212",
-    "4",
-    null,
-    "R",
-    "11:00",
-    "13:50"
    ],
    [
     "COMP122",
@@ -6122,6 +6224,14 @@
     "10:50"
    ],
    [
+    "ENPL336",
+    "1",
+    "Samar Wadi Husain Alnazer",
+    "W",
+    "11:00",
+    "12:20"
+   ],
+   [
     "ENME335",
     "1",
     "Sameh Nabil Abdel Jabbar Abu Awad",
@@ -6214,7 +6324,7 @@
    [
     "HIST231",
     "3",
-    "Musa Abdelmuti Isaa Sroor",
+    "Issam K. H. Halayqa",
     "T",
     "09:30",
     "10:50"
@@ -6246,7 +6356,7 @@
    [
     "HIST231",
     "3",
-    "Musa Abdelmuti Isaa Sroor",
+    "Issam K. H. Halayqa",
     "W",
     "09:30",
     "10:50"
@@ -6624,9 +6734,17 @@
     "10:50"
    ],
    [
+    "ENPL414",
+    "1",
+    "Shireen B. A. Alqade",
+    "T",
+    "12:00",
+    "12:50"
+   ],
+   [
     "ARAB1360",
     "13",
-    null,
+    "Ammar Abed Elqader Mohammad Shibli",
     "T",
     "14:00",
     "15:20"
@@ -6674,7 +6792,7 @@
    [
     "ARAB1360",
     "13",
-    null,
+    "Ammar Abed Elqader Mohammad Shibli",
     "R",
     "14:00",
     "15:20"
@@ -6688,6 +6806,14 @@
     "S",
     "10:00",
     "11:50"
+   ],
+   [
+    "GENG2210",
+    "5",
+    "Issam Ahmad Saleh Khatib",
+    "S",
+    "12:00",
+    "13:50"
    ],
    [
     "UNIV1120",
@@ -6748,6 +6874,22 @@
     "11:50"
    ],
    [
+    "ENPL3242",
+    "2",
+    "Salem Abdul Latif Abdul Karim Thawaba",
+    "S",
+    "12:00",
+    "12:50"
+   ],
+   [
+    "STAT2200",
+    "1",
+    "Maher Mohammad Abdallah Abdallatif",
+    "M",
+    "08:00",
+    "09:50"
+   ],
+   [
     "MATH1412",
     "2",
     "Alaeddin Elayyan Alaeddin Elayyan",
@@ -6770,6 +6912,14 @@
     "T",
     "11:00",
     "12:20"
+   ],
+   [
+    "COMP2323",
+    "4",
+    "Radi A. R. Jarrar",
+    "T",
+    "12:30",
+    "13:50"
    ],
    [
     "ENCE2320",
@@ -6804,12 +6954,28 @@
     "16:50"
    ],
    [
+    "GENG2210",
+    "4",
+    "Maher Omar Rushdi Abu-Madi",
+    "R",
+    "08:00",
+    "09:50"
+   ],
+   [
     "MATH1412",
     "3",
     null,
     "R",
     "10:00",
     "10:50"
+   ],
+   [
+    "COMP2323",
+    "4",
+    "Radi A. R. Jarrar",
+    "R",
+    "12:30",
+    "13:50"
    ],
    [
     "ENCE2320",
@@ -6870,17 +7036,9 @@
     "10:50"
    ],
    [
-    "ENAR4421",
-    "1",
-    "Shaden S. O. Awad",
-    "M",
-    "14:00",
-    "14:50"
-   ],
-   [
     "ENAR1252",
     "1",
-    null,
+    "Ibrahim Mohammad Sa'Id Ibrahim Al-Hindi",
     "T",
     "08:00",
     "09:50"
@@ -6920,7 +7078,7 @@
    [
     "ENAR1252",
     "2",
-    null,
+    "Ibrahim Mohammad Sa'Id Ibrahim Al-Hindi",
     "R",
     "08:00",
     "09:50"
@@ -6932,14 +7090,6 @@
     "R",
     "11:00",
     "12:20"
-   ],
-   [
-    "ENAR2282",
-    "2",
-    "Ibrahim Mohammad Sa'Id Ibrahim Al-Hindi",
-    "R",
-    "14:00",
-    "15:50"
    ]
   ],
   "Aggad425": [
@@ -6960,6 +7110,14 @@
     "10:50"
    ],
    [
+    "ENAR3421",
+    "2",
+    "Muain Abedl Aziz Qasem Jawabrah",
+    "M",
+    "11:00",
+    "15:20"
+   ],
+   [
     "ENAR2371",
     "2",
     "Shireen B. A. Alqade",
@@ -6970,7 +7128,7 @@
    [
     "ENAR4391",
     "3",
-    null,
+    "May Sami Ahmad Sayrafi",
     "T",
     "11:00",
     "13:50"
@@ -6984,33 +7142,17 @@
     "10:50"
    ],
    [
-    "ENAR5111",
-    "1",
-    "Samar Wadi Husain Alnazer",
+    "ENAR3421",
+    "2",
+    "Muain Abedl Aziz Qasem Jawabrah",
     "W",
     "11:00",
-    "13:50"
-   ],
-   [
-    "ENPL3210",
-    "1",
-    "Salem Abdul Latif Abdul Karim Thawaba",
-    "W",
-    "14:00",
-    "16:50"
-   ],
-   [
-    "ENAR2371",
-    "1",
-    "Mohammad R. M. Jawabreh",
-    "R",
-    "08:00",
-    "10:50"
+    "15:20"
    ],
    [
     "ENAR4391",
     "3",
-    null,
+    "May Sami Ahmad Sayrafi",
     "R",
     "11:00",
     "13:50"
@@ -7054,22 +7196,6 @@
     "4",
     "Sara O. I. Khasib",
     "W",
-    "08:00",
-    "10:50"
-   ],
-   [
-    "ENAR5111",
-    "3",
-    "Lara-Marian Rizek Naji Makhoul",
-    "W",
-    "11:00",
-    "13:50"
-   ],
-   [
-    "ENPL438",
-    "1",
-    "Salem Abdul Latif Abdul Karim Thawaba",
-    "R",
     "08:00",
     "10:50"
    ],
@@ -7124,12 +7250,28 @@
     "16:50"
    ],
    [
+    "ENPL437",
+    "1",
+    "Sanaa Maher Wasef Anabtawi",
+    "M",
+    "08:00",
+    "10:50"
+   ],
+   [
     "ENCE4110",
     "1",
     null,
     "T",
     "11:00",
     "11:50"
+   ],
+   [
+    "ENPL437",
+    "1",
+    "Sanaa Maher Wasef Anabtawi",
+    "W",
+    "08:00",
+    "10:50"
    ],
    [
     "ENAR4121",
@@ -7148,12 +7290,12 @@
     "15:50"
    ],
    [
-    "ENPL414",
+    "ENPL438",
     "1",
-    "Sanaa Maher Wasef Anabtawi",
+    "Salem Abdul Latif Abdul Karim Thawaba",
     "R",
-    "11:00",
-    "11:50"
+    "08:00",
+    "10:50"
    ]
   ],
   "Aggad521": [
@@ -7166,9 +7308,9 @@
     "10:50"
    ],
    [
-    "ENAR3421",
+    "ENAR4421",
     "1",
-    "Mohammad R. M. Jawabreh",
+    "Shireen B. A. Alqade",
     "M",
     "08:00",
     "12:20"
@@ -7182,22 +7324,30 @@
     "12:20"
    ],
    [
-    "ENAR4421",
-    "1",
-    "Shireen B. A. Alqade",
+    "ENAR2212",
+    "4",
+    null,
     "T",
-    "12:30",
+    "14:00",
     "16:50"
    ],
    [
-    "ENAR3421",
+    "ENAR4421",
     "1",
-    "Mohammad R. M. Jawabreh",
+    "Shireen B. A. Alqade",
     "W",
     "08:00",
     "12:20"
    ],
    [
+    "ENPL3210",
+    "1",
+    "Salem Abdul Latif Abdul Karim Thawaba",
+    "W",
+    "14:00",
+    "16:50"
+   ],
+   [
     "ENAR3421",
     "3",
     "Sara O. I. Khasib",
@@ -7206,22 +7356,30 @@
     "12:20"
    ],
    [
-    "ENAR4421",
-    "1",
-    "Shireen B. A. Alqade",
+    "ENAR2212",
+    "4",
+    null,
     "R",
-    "12:30",
+    "14:00",
     "16:50"
    ]
   ],
   "Aggad525": [
    [
-    "ENAR3421",
+    "ENAR4391",
     "2",
-    "Muain Abedl Aziz Qasem Jawabrah",
+    "Bailasan Walid Masoud Abualsoud",
     "M",
     "08:00",
-    "12:20"
+    "10:50"
+   ],
+   [
+    "ENAR3421",
+    "1",
+    "Mohammad R. M. Jawabreh",
+    "M",
+    "11:00",
+    "15:20"
    ],
    [
     "ENAR3421",
@@ -7234,18 +7392,18 @@
    [
     "ENAR4391",
     "1",
-    "May Sami Ahmad Sayrafi",
+    "Malak Fadel A. Albatran",
     "T",
     "14:00",
     "16:50"
    ],
    [
-    "ENAR3421",
+    "ENAR4391",
     "2",
-    "Muain Abedl Aziz Qasem Jawabrah",
+    "Bailasan Walid Masoud Abualsoud",
     "W",
     "08:00",
-    "12:20"
+    "10:50"
    ],
    [
     "ENPL3242",
@@ -7266,7 +7424,7 @@
    [
     "ENAR4391",
     "1",
-    "May Sami Ahmad Sayrafi",
+    "Malak Fadel A. Albatran",
     "R",
     "14:00",
     "16:50"
@@ -7274,52 +7432,36 @@
   ],
   "Aggad527": [
    [
-    "ENAR4391",
-    "2",
-    "Bailasan Walid Masoud Abualsoud",
+    "ENAR4421",
+    "3",
+    "Salem Abdul Latif Abdul Karim Thawaba",
     "M",
     "08:00",
-    "10:50"
+    "12:20"
    ],
    [
-    "ENPL437",
+    "ENAR2371",
     "1",
-    "Sanaa Maher Wasef Anabtawi",
-    "M",
-    "11:00",
-    "13:50"
+    "Mohammad R. M. Jawabreh",
+    "T",
+    "08:00",
+    "10:50"
    ],
    [
     "ENAR4421",
     "2",
     "Shaden S. O. Awad",
     "T",
-    "08:00",
-    "12:20"
+    "11:00",
+    "15:20"
    ],
    [
     "ENAR4421",
     "3",
     "Salem Abdul Latif Abdul Karim Thawaba",
-    "T",
-    "12:30",
-    "16:50"
-   ],
-   [
-    "ENAR4391",
-    "2",
-    "Bailasan Walid Masoud Abualsoud",
     "W",
     "08:00",
-    "10:50"
-   ],
-   [
-    "ENPL437",
-    "1",
-    "Sanaa Maher Wasef Anabtawi",
-    "W",
-    "11:00",
-    "13:50"
+    "12:20"
    ],
    [
     "ENPL3242",
@@ -7334,16 +7476,8 @@
     "2",
     "Shaden S. O. Awad",
     "R",
-    "08:00",
-    "12:20"
-   ],
-   [
-    "ENAR4421",
-    "3",
-    "Salem Abdul Latif Abdul Karim Thawaba",
-    "R",
-    "12:30",
-    "16:50"
+    "11:00",
+    "15:20"
    ]
   ],
   "Al-Juraysi001": [
@@ -7412,14 +7546,6 @@
     "15:20"
    ],
    [
-    "ACCT130",
-    "3",
-    "Karim Sani Nasib Al-Bitar",
-    "T",
-    "09:30",
-    "10:50"
-   ],
-   [
     "MKET230",
     "2",
     "Suzan Jamal Mousa Shkukani",
@@ -7466,6 +7592,14 @@
     "W",
     "12:30",
     "13:50"
+   ],
+   [
+    "ACCT130",
+    "3",
+    "Karim Sani Nasib Al-Bitar",
+    "R",
+    "09:30",
+    "10:50"
    ],
    [
     "FINN2300",
@@ -7624,6 +7758,14 @@
     "10:50"
    ],
    [
+    "FINN431",
+    "2",
+    "Fairouz Sa'Eed Mouhamed Darwish",
+    "S",
+    "11:00",
+    "12:20"
+   ],
+   [
     "BUSA438",
     "2",
     "Mohand M. B. Tuffaha",
@@ -7640,12 +7782,36 @@
     "10:50"
    ],
    [
+    "FINN431",
+    "2",
+    "Fairouz Sa'Eed Mouhamed Darwish",
+    "M",
+    "11:00",
+    "12:20"
+   ],
+   [
+    "ECON235",
+    "9",
+    "Samia Mahmoud Ahmad Al-Botmeh",
+    "T",
+    "09:30",
+    "10:50"
+   ],
+   [
     "FINN438",
     "1",
     "Habib I. H. Hinn",
     "T",
     "14:00",
     "16:50"
+   ],
+   [
+    "ECON235",
+    "9",
+    "Samia Mahmoud Ahmad Al-Botmeh",
+    "R",
+    "09:30",
+    "10:50"
    ]
   ],
   "Al-Juraysi023": [
@@ -7698,6 +7864,14 @@
     "12:20"
    ],
    [
+    "ECON235",
+    "3",
+    "Samia Mahmoud Ahmad Al-Botmeh",
+    "T",
+    "12:30",
+    "13:50"
+   ],
+   [
     "ACFI439",
     "1",
     "Yousef N. Y. Jubran",
@@ -7720,6 +7894,14 @@
     "R",
     "09:30",
     "10:50"
+   ],
+   [
+    "ECON235",
+    "3",
+    "Samia Mahmoud Ahmad Al-Botmeh",
+    "R",
+    "12:30",
+    "13:50"
    ]
   ],
   "Al-Juraysi025": [
@@ -7742,7 +7924,7 @@
    [
     "ENGC1300",
     "13",
-    null,
+    "Salam A. A. Affoneh",
     "S",
     "11:00",
     "12:20"
@@ -7750,7 +7932,7 @@
    [
     "ENGC1300",
     "47",
-    null,
+    "Rania Mohammad Nu'Man Qassrawi",
     "S",
     "12:30",
     "13:50"
@@ -7774,7 +7956,7 @@
    [
     "ENGC1300",
     "13",
-    null,
+    "Salam A. A. Affoneh",
     "M",
     "11:00",
     "12:20"
@@ -7782,7 +7964,7 @@
    [
     "ENGC1300",
     "47",
-    null,
+    "Rania Mohammad Nu'Man Qassrawi",
     "M",
     "12:30",
     "13:50"
@@ -7804,6 +7986,14 @@
     "12:20"
    ],
    [
+    "ACCT433",
+    "1",
+    "Karim Sani Nasib Al-Bitar",
+    "T",
+    "12:30",
+    "13:50"
+   ],
+   [
     "BUSA436",
     "1",
     "Rami Basem Ibrahim Kashou'",
@@ -7818,6 +8008,14 @@
     "W",
     "11:00",
     "12:20"
+   ],
+   [
+    "ACCT433",
+    "1",
+    "Karim Sani Nasib Al-Bitar",
+    "W",
+    "12:30",
+    "13:50"
    ],
    [
     "BUSA436",
@@ -7944,20 +8142,28 @@
   ],
   "Al-Juraysi121": [
    [
-    "ECON235",
-    "3",
-    "Samia Mahmoud Ahmad Al-Botmeh",
+    "MPME6314",
+    "1",
+    "Sameera M. I. Awawda",
     "S",
-    "09:30",
+    "08:00",
     "10:50"
    ],
    [
-    "ECON235",
-    "3",
-    "Samia Mahmoud Ahmad Al-Botmeh",
+    "FINN3302",
+    "2",
+    "Bayan M. M. Arqawi",
+    "S",
+    "12:30",
+    "13:50"
+   ],
+   [
+    "FINN3302",
+    "2",
+    "Bayan M. M. Arqawi",
     "M",
-    "09:30",
-    "10:50"
+    "12:30",
+    "13:50"
    ],
    [
     "FINN3302",
@@ -7978,7 +8184,7 @@
    [
     "ECON235",
     "2",
-    "Mohammad Nassar Ahmad Amreyeh",
+    null,
     "T",
     "14:00",
     "15:20"
@@ -7987,7 +8193,7 @@
     "FINN3302",
     "1",
     "Bayan M. M. Arqawi",
-    "W",
+    "R",
     "11:00",
     "12:20"
    ],
@@ -8002,7 +8208,7 @@
    [
     "ECON235",
     "2",
-    "Mohammad Nassar Ahmad Amreyeh",
+    null,
     "R",
     "14:00",
     "15:20"
@@ -8024,6 +8230,22 @@
     "S",
     "11:00",
     "13:50"
+   ],
+   [
+    "MDAB6211",
+    "1",
+    "Najibeh Mohammad Saleh Morar",
+    "S",
+    "14:00",
+    "15:50"
+   ],
+   [
+    "MDAB6312",
+    "1",
+    "Mohand M. B. Tuffaha",
+    "M",
+    "14:00",
+    "16:50"
    ],
    [
     "ECON235",
@@ -8092,14 +8314,6 @@
     "10:50"
    ],
    [
-    "ECON235",
-    "9",
-    null,
-    "S",
-    "11:00",
-    "12:20"
-   ],
-   [
     "ACCT437",
     "5",
     "Hind Mohammad Bashir Helmi Almohtasib",
@@ -8114,14 +8328,6 @@
     "S",
     "14:00",
     "15:20"
-   ],
-   [
-    "ECON235",
-    "9",
-    null,
-    "M",
-    "11:00",
-    "12:20"
    ],
    [
     "ECON235",
@@ -8222,28 +8428,12 @@
     "09:20"
    ],
    [
-    "FINN3302",
-    "2",
-    "Bayan M. M. Arqawi",
-    "W",
-    "12:30",
-    "13:50"
-   ],
-   [
     "ECON235",
     "10",
     null,
     "R",
     "08:00",
     "09:20"
-   ],
-   [
-    "FINN3302",
-    "2",
-    "Bayan M. M. Arqawi",
-    "R",
-    "12:30",
-    "13:50"
    ],
    [
     "ASDS7381",
@@ -8312,22 +8502,6 @@
     "10:50"
    ],
    [
-    "ECON437",
-    "1",
-    "Samia Mahmoud Ahmad Al-Botmeh",
-    "T",
-    "11:00",
-    "12:20"
-   ],
-   [
-    "ECON4371",
-    "1",
-    "Samia Mahmoud Ahmad Al-Botmeh",
-    "T",
-    "11:00",
-    "12:20"
-   ],
-   [
     "ECON830",
     "1",
     null,
@@ -8342,22 +8516,6 @@
     "R",
     "09:30",
     "10:50"
-   ],
-   [
-    "ECON437",
-    "1",
-    "Samia Mahmoud Ahmad Al-Botmeh",
-    "R",
-    "11:00",
-    "12:20"
-   ],
-   [
-    "ECON4371",
-    "1",
-    "Samia Mahmoud Ahmad Al-Botmeh",
-    "R",
-    "11:00",
-    "12:20"
    ]
   ],
   "Al-Juraysi129": [
@@ -8436,7 +8594,7 @@
    [
     "ENGC2360",
     "1",
-    "Rania Mohammad Nu'Man Qassrawi",
+    "Adnan Ibrahim Abdallah Abuayyash",
     "T",
     "12:30",
     "13:50"
@@ -8612,14 +8770,6 @@
     "M",
     "12:30",
     "13:50"
-   ],
-   [
-    "MDAB6312",
-    "1",
-    "Mohand M. B. Tuffaha",
-    "M",
-    "14:00",
-    "16:50"
    ],
    [
     "BUSA4381",
@@ -8852,7 +9002,7 @@
    [
     "ENGC2360",
     "1",
-    "Rania Mohammad Nu'Man Qassrawi",
+    "Adnan Ibrahim Abdallah Abuayyash",
     "W",
     "12:30",
     "13:50"
@@ -8900,12 +9050,12 @@
     "12:20"
    ],
    [
-    "FINN431",
-    "2",
-    "Fairouz Sa'Eed Mouhamed Darwish",
+    "ECON430",
+    "1",
+    "Mohammad Nassar Ahmad Amreyeh",
     "S",
-    "12:30",
-    "13:50"
+    "14:00",
+    "15:20"
    ],
    [
     "ENGC2400",
@@ -8916,12 +9066,12 @@
     "10:50"
    ],
    [
-    "FINN431",
-    "2",
-    "Fairouz Sa'Eed Mouhamed Darwish",
+    "ECON430",
+    "1",
+    "Mohammad Nassar Ahmad Amreyeh",
     "M",
-    "12:30",
-    "13:50"
+    "14:00",
+    "15:20"
    ],
    [
     "ENGL4392",
@@ -8964,6 +9114,14 @@
     "10:50"
    ],
    [
+    "NURS3280",
+    "1",
+    "Khalid Samer Ahmad Yaseen",
+    "W",
+    "12:00",
+    "13:50"
+   ],
+   [
     "ENGL4392",
     "1",
     "Rania Basil Sadik Jawad",
@@ -8990,11 +9148,35 @@
   ],
   "Al-Juraysi229": [
    [
+    "ARAB2390",
+    "1",
+    "Thabit Muhammad Khalil Hamed",
+    "S",
+    "09:30",
+    "10:50"
+   ],
+   [
     "ACCA7300",
     "1",
     "Saher Mohammad Abdallah Aqel",
     "S",
     "11:00",
+    "13:50"
+   ],
+   [
+    "ARAB2390",
+    "1",
+    "Thabit Muhammad Khalil Hamed",
+    "M",
+    "09:30",
+    "10:50"
+   ],
+   [
+    "NURS3251",
+    "1",
+    "Imad Tawfiq Mohammad Asmar",
+    "M",
+    "12:00",
     "13:50"
    ],
    [
@@ -9016,7 +9198,7 @@
    [
     "ENGC233",
     "3",
-    "Tina Yaser Kostandi Rafidi",
+    "Rula Tony Jabra Yousef",
     "T",
     "12:30",
     "13:50"
@@ -9032,7 +9214,7 @@
    [
     "ENGC233",
     "3",
-    "Tina Yaser Kostandi Rafidi",
+    "Rula Tony Jabra Yousef",
     "W",
     "12:30",
     "13:50"
@@ -9150,6 +9332,14 @@
     "W",
     "12:30",
     "13:50"
+   ],
+   [
+    "ECON437",
+    "1",
+    "Tareq Mohummad Abdul_Rahim Sadeq",
+    "W",
+    "14:00",
+    "16:50"
    ],
    [
     "BUSA333",
@@ -9340,23 +9530,31 @@
     "13:50"
    ],
    [
+    "ECON4371",
+    "1",
+    "Tareq Mohummad Abdul_Rahim Sadeq",
+    "W",
+    "14:00",
+    "16:50"
+   ],
+   [
     "BUSA3371",
     "3",
     "Hada Salem Issa Al-Eryan",
     "R",
     "09:30",
     "10:50"
+   ],
+   [
+    "PUBA2320",
+    "1",
+    null,
+    "R",
+    "12:30",
+    "13:50"
    ]
   ],
   "Al-Juraysi325": [
-   [
-    "MPME6314",
-    "1",
-    "Sameera M. I. Awawda",
-    "S",
-    "08:00",
-    "10:50"
-   ],
    [
     "BUSA739",
     "1",
@@ -9372,6 +9570,14 @@
     "S",
     "14:00",
     "16:50"
+   ],
+   [
+    "GENG2210",
+    "1",
+    "Nidal Jawdat Masoud Mahmoud",
+    "M",
+    "08:00",
+    "09:50"
    ],
    [
     "UNIV1120",
@@ -9588,7 +9794,7 @@
    [
     "ENGC2300",
     "5",
-    null,
+    "Nariman Mohammad Hasan Morrar",
     "T",
     "11:00",
     "12:20"
@@ -9596,7 +9802,7 @@
    [
     "ENGC2300",
     "19",
-    null,
+    "Tagreed Bajes Butros Abed",
     "T",
     "12:30",
     "13:50"
@@ -9618,9 +9824,17 @@
     "12:20"
    ],
    [
+    "PUBA2320",
+    "1",
+    null,
+    "W",
+    "12:30",
+    "13:50"
+   ],
+   [
     "ENGC2300",
     "5",
-    null,
+    "Nariman Mohammad Hasan Morrar",
     "R",
     "11:00",
     "12:20"
@@ -9628,7 +9842,7 @@
    [
     "ENGC2300",
     "19",
-    null,
+    "Tagreed Bajes Butros Abed",
     "R",
     "12:30",
     "13:50"
@@ -10242,6 +10456,14 @@
     "10:50"
    ],
    [
+    "SWEN6305",
+    "1",
+    "Adel Abdul Mughani Abdul Ghani Taweel",
+    "S",
+    "11:00",
+    "13:50"
+   ],
+   [
     "PSYC336",
     "1",
     "Hasan Ahmad Soliman Ladadweh",
@@ -10650,6 +10872,14 @@
     "13:50"
    ],
    [
+    "PUBA135",
+    "4",
+    "Rola A. M. Alfatafta",
+    "M",
+    "14:00",
+    "15:20"
+   ],
+   [
     "ENNS2301",
     "1",
     "Mohammed Sami Abdul Karim Hussein",
@@ -10892,14 +11122,6 @@
     "13:50"
    ],
    [
-    "PUBA135",
-    "4",
-    "Rola A. M. Alfatafta",
-    "W",
-    "14:00",
-    "15:20"
-   ],
-   [
     "PUBA131",
     "4",
     null,
@@ -10922,14 +11144,6 @@
     "R",
     "12:30",
     "13:50"
-   ],
-   [
-    "PUBA135",
-    "4",
-    "Rola A. M. Alfatafta",
-    "R",
-    "14:00",
-    "15:20"
    ]
   ],
   "Bamieh104": [
@@ -11444,20 +11658,12 @@
     "10:50"
    ],
    [
-    "FREN426",
-    "1",
-    "Muna Mohammad Ahmad Ibayyeh",
-    "W",
-    "12:00",
-    "13:50"
-   ],
-   [
     "TIFR426",
     "1",
     "Bissan Mohammed Ahmed Abu-Zaid",
     "W",
-    "14:00",
-    "15:50"
+    "12:00",
+    "13:50"
    ]
   ],
   "Bamieh201": [
@@ -11468,14 +11674,6 @@
     "S",
     "08:00",
     "09:20"
-   ],
-   [
-    "PACS2330",
-    "1",
-    null,
-    "S",
-    "09:30",
-    "10:50"
    ],
    [
     "ENCS4370",
@@ -11508,14 +11706,6 @@
     "M",
     "08:00",
     "09:20"
-   ],
-   [
-    "PACS2330",
-    "1",
-    null,
-    "M",
-    "09:30",
-    "10:50"
    ],
    [
     "ENCS4370",
@@ -12230,6 +12420,14 @@
     "13:50"
    ],
    [
+    "ENEE5307",
+    "1",
+    "Nasser Abdel Jaleel Muhammad Ismail",
+    "T",
+    "14:00",
+    "15:20"
+   ],
+   [
     "TRAN435",
     "1",
     "Majdi Jehad Ahmad Abu_Zahra",
@@ -12304,14 +12502,6 @@
   ],
   "Bamieh206": [
    [
-    "COMP242",
-    "3",
-    null,
-    "S",
-    "09:30",
-    "10:50"
-   ],
-   [
     "ENGL236",
     "1",
     "Wael Abed Lafi Abdeen",
@@ -12334,14 +12524,6 @@
     "S",
     "14:00",
     "16:50"
-   ],
-   [
-    "COMP242",
-    "3",
-    null,
-    "M",
-    "09:30",
-    "10:50"
    ],
    [
     "ENGL236",
@@ -12548,6 +12730,14 @@
     "09:20"
    ],
    [
+    "FREN426",
+    "1",
+    "Muna Mohammad Ahmad Ibayyeh",
+    "W",
+    "10:00",
+    "11:50"
+   ],
+   [
     "FREN131",
     "12",
     null,
@@ -12650,7 +12840,7 @@
    [
     "EDUC9203",
     "1",
-    "Jehad Abdel Hamid Othman Alshwaikh",
+    null,
     "S",
     "14:00",
     "15:50"
@@ -13108,6 +13298,14 @@
     "13:50"
    ],
    [
+    "GENG2210",
+    "3",
+    "Maher Omar Rushdi Abu-Madi",
+    "T",
+    "08:00",
+    "09:50"
+   ],
+   [
     "PSYC3371",
     "1",
     "Lena Mohammad Abdel-Hamid Meari",
@@ -13132,6 +13330,14 @@
     "15:20"
    ],
    [
+    "CSEC1310",
+    "1",
+    "Ruba N. S. Awadallah",
+    "W",
+    "09:30",
+    "10:50"
+   ],
+   [
     "ARAB1111",
     "2",
     "Mashhour Mousa Mashhour Mshahreh",
@@ -13146,6 +13352,14 @@
     "W",
     "12:30",
     "13:50"
+   ],
+   [
+    "CSEC1310",
+    "1",
+    "Ruba N. S. Awadallah",
+    "R",
+    "09:30",
+    "10:50"
    ],
    [
     "PSYC3371",
@@ -13294,21 +13508,11 @@
     "13:50"
    ]
   ],
-  "Khoury224": [
-   [
-    "WOHE8310",
-    "1",
-    "Sahar Jamal Abed El Aziz Hassan",
-    "S",
-    "08:00",
-    "10:50"
-   ]
-  ],
   "Khoury226": [
    [
     "HLTH734",
     "1",
-    "Said F. S. Abukhattab",
+    "Maysaa Yousef Khaled Nemer",
     "S",
     "08:00",
     "10:50"
@@ -13316,7 +13520,7 @@
    [
     "HLTH734",
     "1",
-    "Maysaa Yousef Khaled Nemer",
+    "Said F. S. Abukhattab",
     "S",
     "11:00",
     "13:50"
@@ -13328,22 +13532,6 @@
     "S",
     "14:00",
     "15:50"
-   ],
-   [
-    "IRDS7300",
-    "1",
-    "Murad Abdel-Majid Abdel-Qader Shaheen",
-    "W",
-    "14:00",
-    "16:50"
-   ],
-   [
-    "HLTH6340",
-    "1",
-    "Rula Abdul Karim Mustafa \"Ghandour Daoud\"",
-    "R",
-    "08:00",
-    "10:50"
    ],
    [
     "HLTH6100",
@@ -13358,13 +13546,13 @@
     "1",
     "Abdullatif Said Abdullatif Husseini",
     "R",
-    "12:00",
-    "13:50"
+    "13:00",
+    "14:50"
    ]
   ],
   "Khoury228": [
    [
-    "HLTH831",
+    "HLTH6340",
     "1",
     "Rula Abdul Karim Mustafa \"Ghandour Daoud\"",
     "S",
@@ -13372,9 +13560,9 @@
     "10:50"
    ],
    [
-    "MSAI6340",
+    "HLTH831",
     "1",
-    "Radi A. R. Jarrar",
+    "Rula Abdul Karim Mustafa \"Ghandour Daoud\"",
     "S",
     "11:00",
     "13:50"
@@ -13550,7 +13738,7 @@
    [
     "COMP233",
     "3",
-    null,
+    "Hisham W. Y. Ihshaish",
     "S",
     "08:00",
     "09:20"
@@ -13574,7 +13762,7 @@
    [
     "CSEC1320",
     "1",
-    null,
+    "Mohammad Y. M. Alkhanafseh",
     "S",
     "12:30",
     "13:50"
@@ -13582,7 +13770,7 @@
    [
     "COMP333",
     "4",
-    null,
+    "Ahmad So'Ud Salim Hamo",
     "S",
     "14:00",
     "15:20"
@@ -13590,7 +13778,7 @@
    [
     "COMP233",
     "3",
-    null,
+    "Hisham W. Y. Ihshaish",
     "M",
     "08:00",
     "09:20"
@@ -13614,7 +13802,7 @@
    [
     "CSEC1320",
     "1",
-    null,
+    "Mohammad Y. M. Alkhanafseh",
     "M",
     "12:30",
     "13:50"
@@ -13622,7 +13810,7 @@
    [
     "COMP333",
     "4",
-    null,
+    "Ahmad So'Ud Salim Hamo",
     "M",
     "14:00",
     "15:20"
@@ -13660,17 +13848,9 @@
     "13:50"
    ],
    [
-    "COMP2323",
-    "4",
-    "Radi A. R. Jarrar",
-    "T",
-    "14:00",
-    "15:20"
-   ],
-   [
     "COMP4381",
     "2",
-    null,
+    "Ahmad F. Y. Sabbah",
     "T",
     "15:30",
     "16:50"
@@ -13748,17 +13928,9 @@
     "13:50"
    ],
    [
-    "COMP2323",
-    "4",
-    "Radi A. R. Jarrar",
-    "R",
-    "14:00",
-    "15:20"
-   ],
-   [
     "COMP4381",
     "2",
-    null,
+    "Ahmad F. Y. Sabbah",
     "R",
     "15:30",
     "16:50"
@@ -13986,7 +14158,7 @@
    [
     "COMP233",
     "4",
-    null,
+    "Ahmad So'Ud Salim Hamo",
     "T",
     "12:30",
     "13:50"
@@ -14026,7 +14198,7 @@
    [
     "COMP233",
     "4",
-    null,
+    "Ahmad So'Ud Salim Hamo",
     "W",
     "12:30",
     "13:50"
@@ -14074,7 +14246,7 @@
    [
     "COMP4382",
     "1",
-    null,
+    "Ahmad So'Ud Salim Hamo",
     "R",
     "14:00",
     "15:20"
@@ -14172,7 +14344,7 @@
    [
     "COMP233",
     "8",
-    null,
+    "Ruba N. S. Awadallah",
     "T",
     "11:00",
     "12:20"
@@ -14226,14 +14398,6 @@
     "13:50"
    ],
    [
-    "CSEC1310",
-    "1",
-    "Ruba N. S. Awadallah",
-    "W",
-    "14:00",
-    "15:20"
-   ],
-   [
     "COMP333",
     "5",
     null,
@@ -14260,7 +14424,7 @@
    [
     "COMP233",
     "8",
-    null,
+    "Ruba N. S. Awadallah",
     "R",
     "11:00",
     "12:20"
@@ -14438,7 +14602,7 @@
    [
     "COMP333",
     "3",
-    "Ihab Basheer Mohammed Alshaer",
+    null,
     "W",
     "12:30",
     "13:50"
@@ -14454,7 +14618,7 @@
    [
     "COMP433",
     "4",
-    "Mohammed A. A. Husseinali",
+    null,
     "W",
     "15:30",
     "16:50"
@@ -14486,7 +14650,7 @@
    [
     "COMP333",
     "3",
-    "Ihab Basheer Mohammed Alshaer",
+    null,
     "R",
     "12:30",
     "13:50"
@@ -14502,7 +14666,7 @@
    [
     "COMP433",
     "4",
-    "Mohammed A. A. Husseinali",
+    null,
     "R",
     "15:30",
     "16:50"
@@ -14536,7 +14700,7 @@
    [
     "COMP433",
     "5",
-    "Hisham W. Y. Ihshaish",
+    "Mohammed A. A. Husseinali",
     "S",
     "12:30",
     "13:50"
@@ -14576,7 +14740,7 @@
    [
     "COMP433",
     "5",
-    "Hisham W. Y. Ihshaish",
+    "Mohammed A. A. Husseinali",
     "M",
     "12:30",
     "13:50"
@@ -14664,7 +14828,7 @@
    [
     "COMP4382",
     "1",
-    null,
+    "Ahmad So'Ud Salim Hamo",
     "W",
     "14:00",
     "15:20"
@@ -14802,14 +14966,6 @@
     "12:20"
    ],
    [
-    "CSEC1320",
-    "2",
-    null,
-    "S",
-    "12:30",
-    "13:50"
-   ],
-   [
     "COMP433",
     "3",
     "Mohammed A. A. Husseinali",
@@ -14850,14 +15006,6 @@
     "12:20"
    ],
    [
-    "CSEC1320",
-    "2",
-    null,
-    "M",
-    "12:30",
-    "13:50"
-   ],
-   [
     "COMP433",
     "3",
     "Mohammed A. A. Husseinali",
@@ -14898,14 +15046,6 @@
     "13:50"
    ],
    [
-    "COMP438",
-    "1",
-    "Samer Mas'Oud Ahmad Zein",
-    "T",
-    "14:00",
-    "15:20"
-   ],
-   [
     "ENEE2307",
     "1",
     null,
@@ -14938,14 +15078,6 @@
     "13:50"
    ],
    [
-    "COMP438",
-    "1",
-    "Samer Mas'Oud Ahmad Zein",
-    "W",
-    "14:00",
-    "15:20"
-   ],
-   [
     "COMP439",
     "2",
     "Refat T. A. Othman",
@@ -14976,14 +15108,6 @@
     "R",
     "12:30",
     "13:50"
-   ],
-   [
-    "CSEC1310",
-    "1",
-    "Ruba N. S. Awadallah",
-    "R",
-    "14:00",
-    "15:20"
    ]
   ],
   "Masri206": [
@@ -15994,7 +16118,7 @@
    [
     "COMP133",
     "12",
-    "Ihab Basheer Mohammed Alshaer",
+    null,
     "S",
     "12:00",
     "13:50"
@@ -16050,7 +16174,7 @@
    [
     "COMP133",
     "16",
-    null,
+    "Ihab Basheer Mohammed Alshaer",
     "T",
     "12:00",
     "13:50"
@@ -16138,14 +16262,6 @@
     "10:50"
    ],
    [
-    "COMP242",
-    "5",
-    null,
-    "T",
-    "08:00",
-    "10:50"
-   ],
-   [
     "COMP1310",
     "2",
     "Sobhi Ghassen Sobhi Ahmed",
@@ -16172,7 +16288,7 @@
    [
     "COMP133",
     "23",
-    "Ihab Basheer Mohammed Alshaer",
+    null,
     "R",
     "08:00",
     "10:50"
@@ -16184,21 +16300,13 @@
     "R",
     "11:00",
     "13:50"
-   ],
-   [
-    "COMP242",
-    "6",
-    null,
-    "R",
-    "14:00",
-    "16:50"
    ]
   ],
   "Masri406": [
    [
     "COMP233",
     "1",
-    null,
+    "Mohammad Y. M. Alkhanafseh",
     "S",
     "09:30",
     "10:50"
@@ -16230,7 +16338,7 @@
    [
     "COMP233",
     "1",
-    null,
+    "Mohammad Y. M. Alkhanafseh",
     "M",
     "09:30",
     "10:50"
@@ -16562,7 +16670,7 @@
    [
     "ENEE5307",
     "1",
-    null,
+    "Nasser Abdel Jaleel Muhammad Ismail",
     "W",
     "14:00",
     "15:20"
@@ -16598,14 +16706,6 @@
     "R",
     "12:30",
     "13:50"
-   ],
-   [
-    "ENEE5307",
-    "1",
-    null,
-    "R",
-    "14:00",
-    "15:20"
    ]
   ],
   "Masri503": [
@@ -16912,7 +17012,7 @@
    [
     "COMP133",
     "31",
-    null,
+    "Ihab Basheer Mohammed Alshaer",
     "T",
     "14:00",
     "16:50"
@@ -17516,12 +17616,20 @@
   ],
   "N.Shaheen307": [
    [
-    "MDAB6211",
+    "DPPS9360",
     "1",
-    "Najibeh Mohammad Saleh Morar",
+    "Moammal S. H. Qurt",
     "S",
-    "14:00",
-    "15:50"
+    "08:00",
+    "10:50"
+   ],
+   [
+    "MSAI6340",
+    "1",
+    "Radi A. R. Jarrar",
+    "S",
+    "11:00",
+    "13:50"
    ],
    [
     "DMHR6313",
@@ -17762,7 +17870,7 @@
    [
     "ECON132",
     "1",
-    "Tareq Mohummad Abdul_Rahim Sadeq",
+    null,
     "T",
     "14:00",
     "15:20"
@@ -17810,7 +17918,7 @@
    [
     "ECON132",
     "1",
-    "Tareq Mohummad Abdul_Rahim Sadeq",
+    null,
     "R",
     "14:00",
     "15:20"
@@ -17906,14 +18014,6 @@
     "12:20"
    ],
    [
-    "ACCT433",
-    "1",
-    "Karim Sani Nasib Al-Bitar",
-    "T",
-    "12:30",
-    "13:50"
-   ],
-   [
     "ACCT3331",
     "1",
     "Huthayfa N. I. Jabari",
@@ -17976,14 +18076,6 @@
     "R",
     "11:00",
     "12:20"
-   ],
-   [
-    "ACCT433",
-    "1",
-    "Karim Sani Nasib Al-Bitar",
-    "R",
-    "12:30",
-    "13:50"
    ]
   ],
   "O.Abdulhadi152": [
@@ -18402,14 +18494,6 @@
     "12:20"
    ],
    [
-    "ECON430",
-    "1",
-    "Mahmoud Othman Yousef Khaseeb",
-    "S",
-    "12:30",
-    "13:50"
-   ],
-   [
     "ECON3372",
     "2",
     "Sana' Jamil Abdallah Atari",
@@ -18432,14 +18516,6 @@
     "M",
     "11:00",
     "12:20"
-   ],
-   [
-    "ECON430",
-    "1",
-    "Mahmoud Othman Yousef Khaseeb",
-    "M",
-    "12:30",
-    "13:50"
    ],
    [
     "ECON3372",
@@ -18948,7 +19024,7 @@
    [
     "DSAI3110",
     "2",
-    null,
+    "Ruba N. S. Awadallah",
     "S",
     "10:00",
     "10:50"
@@ -18956,7 +19032,7 @@
    [
     "DSAI3110",
     "1",
-    null,
+    "Ruba N. S. Awadallah",
     "S",
     "11:00",
     "11:50"
@@ -19337,16 +19413,8 @@
    ],
    [
     "BCLS4190",
-    "1",
-    "Jaber Jamil Ibrahim Hajali",
-    "S",
-    "10:00",
-    "10:50"
-   ],
-   [
-    "BCLS4190",
     "2",
-    "Jaber Jamil Ibrahim Hajali",
+    "Firas A. M. Qunneis",
     "S",
     "11:00",
     "11:50"
@@ -19524,7 +19592,7 @@
    [
     "MONS7220",
     "1",
-    null,
+    "Imad Tawfiq Mohammad Asmar",
     "S",
     "08:00",
     "09:50"
@@ -19539,8 +19607,8 @@
    ],
    [
     "BCLS4190",
-    "4",
-    "Firas A. M. Qunneis",
+    "1",
+    "Jaber Jamil Ibrahim Hajali",
     "S",
     "11:00",
     "11:50"
@@ -19568,14 +19636,6 @@
     "M",
     "08:00",
     "09:50"
-   ],
-   [
-    "NUTD3290",
-    "1",
-    null,
-    "M",
-    "10:00",
-    "11:50"
    ],
    [
     "NURS1221",
@@ -19708,9 +19768,9 @@
   ],
   "PNH219": [
    [
-    "DPPS9360",
+    "WOHE8310",
     "1",
-    "Moammal S. H. Qurt",
+    "Sahar Jamal Abed El Aziz Hassan",
     "S",
     "08:00",
     "10:50"
@@ -19794,14 +19854,6 @@
     "R",
     "11:00",
     "13:50"
-   ],
-   [
-    "NURS4110",
-    "4",
-    "Khalid Samer Ahmad Yaseen",
-    "R",
-    "15:00",
-    "15:50"
    ]
   ],
   "PNH220": [
@@ -19948,20 +20000,20 @@
     "10:50"
    ],
    [
-    "BCLS4190",
-    "5",
-    "Ola Talal Abdallah Karmei",
-    "S",
-    "11:00",
-    "11:50"
-   ],
-   [
     "PHAR3210",
     "2",
     "Kamal A. K. Hamayel",
     "S",
     "12:00",
     "13:50"
+   ],
+   [
+    "PUBA135",
+    "4",
+    "Rola A. M. Alfatafta",
+    "S",
+    "14:00",
+    "15:20"
    ],
    [
     "NURS232",
@@ -19986,14 +20038,6 @@
     "M",
     "11:00",
     "11:50"
-   ],
-   [
-    "NURS3280",
-    "1",
-    "Khalid Samer Ahmad Yaseen",
-    "M",
-    "12:00",
-    "13:50"
    ],
    [
     "NURS2311",
@@ -20150,6 +20194,14 @@
     "13:50"
    ],
    [
+    "SWEN6303",
+    "1",
+    "Yousef Asad Fares Hassouneh",
+    "S",
+    "14:00",
+    "16:50"
+   ],
+   [
     "PHAR437",
     "1",
     "Abdullah Khalil Salem Rabba",
@@ -20230,14 +20282,6 @@
     "09:50"
    ],
    [
-    "NURS3221",
-    "1",
-    "Lina Yaser Jalal El_Khairy",
-    "W",
-    "10:00",
-    "11:50"
-   ],
-   [
     "PHAR333",
     "2",
     "Marwa Ahmed Mohammed Alimari",
@@ -20304,20 +20348,20 @@
     "16:50"
    ],
    [
-    "BCLS3210",
-    "2",
-    "Hamam A. H. Ali",
-    "M",
-    "11:00",
-    "13:50"
-   ],
-   [
     "BCLS3420",
     "1",
     null,
     "T",
     "14:00",
     "16:50"
+   ],
+   [
+    "BCLS3210",
+    "2",
+    "Hamam A. H. Ali",
+    "W",
+    "08:00",
+    "10:50"
    ],
    [
     "BCLS3210",
@@ -20508,9 +20552,9 @@
     "09:50"
    ],
    [
-    "NURS3251",
+    "NUTD3290",
     "1",
-    "Imad Tawfiq Mohammad Asmar",
+    null,
     "R",
     "10:00",
     "11:50"
@@ -20794,6 +20838,14 @@
     "16:50"
    ],
    [
+    "NURS3221",
+    "1",
+    "Lina Yaser Jalal El_Khairy",
+    "T",
+    "10:00",
+    "11:50"
+   ],
+   [
     "NURS4110",
     "3",
     "Imad Tawfiq Mohammad Asmar",
@@ -20814,7 +20866,7 @@
    [
     "ENGC1300",
     "40",
-    null,
+    "Suzan Musa Asad Shehada",
     "S",
     "09:30",
     "10:50"
@@ -20822,7 +20874,7 @@
    [
     "ENGC2300",
     "22",
-    null,
+    "Adnan Ibrahim Abdallah Abuayyash",
     "S",
     "11:00",
     "12:20"
@@ -20854,7 +20906,7 @@
    [
     "ENGC1300",
     "40",
-    null,
+    "Suzan Musa Asad Shehada",
     "M",
     "09:30",
     "10:50"
@@ -20862,7 +20914,7 @@
    [
     "ENGC2300",
     "22",
-    null,
+    "Adnan Ibrahim Abdallah Abuayyash",
     "M",
     "11:00",
     "12:20"
@@ -20900,12 +20952,12 @@
     "10:50"
    ],
    [
-    "CHEM426",
+    "STAT3321",
     "1",
-    "Saleh Mohammad Sulaiman Sulaiman",
+    "Hassan Mohmmed Odeh Abu Hassan",
     "T",
     "11:00",
-    "11:50"
+    "12:20"
    ],
    [
     "MATH631",
@@ -20918,7 +20970,7 @@
    [
     "ENGC2300",
     "8",
-    null,
+    "Fatima Yacoub Jum'Ah Qarash",
     "W",
     "09:30",
     "10:50"
@@ -20984,7 +21036,7 @@
    [
     "STAT2361",
     "3",
-    "Hassan Mohummad Odeh",
+    "Hassan Mohmmed Odeh Abu Hassan",
     "S",
     "11:00",
     "12:20"
@@ -21016,7 +21068,7 @@
    [
     "STAT2361",
     "3",
-    "Hassan Mohummad Odeh",
+    "Hassan Mohmmed Odeh Abu Hassan",
     "M",
     "11:00",
     "12:20"
@@ -21248,7 +21300,7 @@
    [
     "ENGC1300",
     "11",
-    null,
+    "Tagreed Bajes Butros Abed",
     "S",
     "08:00",
     "09:20"
@@ -21256,7 +21308,7 @@
    [
     "ENGC2300",
     "16",
-    null,
+    "Nariman Mohammad Hasan Morrar",
     "S",
     "09:30",
     "10:50"
@@ -21264,7 +21316,7 @@
    [
     "ENGC1300",
     "14",
-    null,
+    "Ahmad Shukri Ahmad Shayeb",
     "S",
     "11:00",
     "12:20"
@@ -21280,7 +21332,7 @@
    [
     "ENGC1300",
     "11",
-    null,
+    "Tagreed Bajes Butros Abed",
     "M",
     "08:00",
     "09:20"
@@ -21288,7 +21340,7 @@
    [
     "ENGC2300",
     "16",
-    null,
+    "Nariman Mohammad Hasan Morrar",
     "M",
     "09:30",
     "10:50"
@@ -21296,7 +21348,7 @@
    [
     "ENGC1300",
     "14",
-    null,
+    "Ahmad Shukri Ahmad Shayeb",
     "M",
     "11:00",
     "12:20"
@@ -21312,7 +21364,7 @@
    [
     "ENGC2300",
     "1",
-    null,
+    "Haya Abdulrahman Abdulrahman Abuhussein",
     "T",
     "08:00",
     "09:20"
@@ -21328,7 +21380,7 @@
    [
     "ENGC2300",
     "14",
-    null,
+    "Suzan Musa Asad Shehada",
     "T",
     "12:30",
     "13:50"
@@ -21336,7 +21388,7 @@
    [
     "ENGC2300",
     "1",
-    null,
+    "Haya Abdulrahman Abdulrahman Abuhussein",
     "W",
     "08:00",
     "09:20"
@@ -21352,7 +21404,7 @@
    [
     "ENGC2300",
     "23",
-    null,
+    "Mohamed Kamel Ahmad Ishnaiwer",
     "W",
     "11:00",
     "12:20"
@@ -21360,7 +21412,7 @@
    [
     "ENGC2300",
     "14",
-    null,
+    "Suzan Musa Asad Shehada",
     "W",
     "12:30",
     "13:50"
@@ -21368,7 +21420,7 @@
    [
     "ENGC1300",
     "41",
-    null,
+    "Tagreed Bajes Butros Abed",
     "R",
     "11:00",
     "12:20"
@@ -21396,7 +21448,7 @@
    [
     "ENGC1300",
     "37",
-    null,
+    "Faten Mohamad Abdoulah Khalaf",
     "S",
     "09:30",
     "10:50"
@@ -21404,7 +21456,7 @@
    [
     "ENGC2300",
     "20",
-    null,
+    "Ruba Abdul_Latif Mustafa Khalaf",
     "S",
     "11:00",
     "12:20"
@@ -21412,7 +21464,7 @@
    [
     "ENGC1300",
     "23",
-    null,
+    "Andira A. M. Abdallah",
     "S",
     "12:30",
     "13:50"
@@ -21428,7 +21480,7 @@
    [
     "ENGC1300",
     "37",
-    null,
+    "Faten Mohamad Abdoulah Khalaf",
     "M",
     "09:30",
     "10:50"
@@ -21436,7 +21488,7 @@
    [
     "ENGC2300",
     "20",
-    null,
+    "Ruba Abdul_Latif Mustafa Khalaf",
     "M",
     "11:00",
     "12:20"
@@ -21444,7 +21496,7 @@
    [
     "ENGC1300",
     "23",
-    null,
+    "Andira A. M. Abdallah",
     "M",
     "12:30",
     "13:50"
@@ -21460,7 +21512,7 @@
    [
     "ENGC1300",
     "19",
-    null,
+    "Rabah Fahed Ahmad 'A.Ahmad'",
     "T",
     "08:00",
     "09:20"
@@ -21468,7 +21520,7 @@
    [
     "ENGC2300",
     "10",
-    null,
+    "Rania Mohammad Nu'Man Qassrawi",
     "T",
     "09:30",
     "10:50"
@@ -21476,7 +21528,7 @@
    [
     "ENGC1300",
     "41",
-    null,
+    "Tagreed Bajes Butros Abed",
     "T",
     "11:00",
     "12:20"
@@ -21484,7 +21536,7 @@
    [
     "ENGC1300",
     "43",
-    null,
+    "Tina Yaser Kostandi Rafidi",
     "T",
     "12:30",
     "13:50"
@@ -21500,7 +21552,7 @@
    [
     "ENGC1300",
     "19",
-    null,
+    "Rabah Fahed Ahmad 'A.Ahmad'",
     "W",
     "08:00",
     "09:20"
@@ -21516,7 +21568,7 @@
    [
     "ENGC1300",
     "44",
-    null,
+    "Mohamad Ibrahim Khalil Abu Thaher",
     "W",
     "11:00",
     "12:20"
@@ -21540,7 +21592,7 @@
    [
     "ENGC1300",
     "44",
-    null,
+    "Mohamad Ibrahim Khalil Abu Thaher",
     "R",
     "11:00",
     "12:20"
@@ -21548,7 +21600,7 @@
    [
     "ENGC1300",
     "43",
-    null,
+    "Tina Yaser Kostandi Rafidi",
     "R",
     "12:30",
     "13:50"
@@ -21720,7 +21772,7 @@
    [
     "ENGC233",
     "1",
-    null,
+    "Fatima Yacoub Jum'Ah Qarash",
     "S",
     "12:30",
     "13:50"
@@ -21760,7 +21812,7 @@
    [
     "ENGC233",
     "1",
-    null,
+    "Fatima Yacoub Jum'Ah Qarash",
     "M",
     "12:30",
     "13:50"
@@ -21988,8 +22040,8 @@
     "1",
     "Waseem Wajih Said Abo Oun",
     "T",
-    "14:00",
-    "15:20"
+    "15:30",
+    "16:50"
    ],
    [
     "PHYS132",
@@ -22028,8 +22080,8 @@
     "1",
     "Waseem Wajih Said Abo Oun",
     "W",
-    "14:00",
-    "15:20"
+    "15:30",
+    "16:50"
    ],
    [
     "MATH1322",
@@ -22046,6 +22098,14 @@
     "R",
     "10:00",
     "10:50"
+   ],
+   [
+    "PHYS132",
+    "15",
+    "Zafer M. A. Hawash",
+    "R",
+    "11:00",
+    "11:50"
    ],
    [
     "PHYS430",
@@ -22388,12 +22448,12 @@
     "10:50"
    ],
    [
-    "STAT2311",
-    "1",
-    "Maher Mohammad Abdallah Abdallatif",
+    "MATH2351",
+    "6",
+    null,
     "W",
     "11:00",
-    "12:20"
+    "11:50"
    ],
    [
     "CHEM143",
@@ -22412,12 +22472,12 @@
     "10:50"
    ],
    [
-    "PHYS132",
-    "15",
-    "Zafer M. A. Hawash",
+    "STAT2311",
+    "1",
+    "Maher Mohammad Abdallah Abdallatif",
     "R",
     "11:00",
-    "11:50"
+    "12:20"
    ],
    [
     "MATH331",
@@ -22446,6 +22506,14 @@
     "09:50"
    ],
    [
+    "CHEM426",
+    "1",
+    "Saleh Mohammad Sulaiman Sulaiman",
+    "S",
+    "10:00",
+    "10:50"
+   ],
+   [
     "PHYS232",
     "1",
     "Wael Ishaq Hasan Karain",
@@ -22467,7 +22535,7 @@
     "Riham W. M. Qawasma",
     "S",
     "14:00",
-    "15:20"
+    "15:50"
    ],
    [
     "MATH1322",
@@ -22507,15 +22575,7 @@
     "Riham W. M. Qawasma",
     "M",
     "14:00",
-    "15:20"
-   ],
-   [
-    "MATH234",
-    "2",
-    null,
-    "T",
-    "08:00",
-    "09:20"
+    "15:50"
    ],
    [
     "MATH234",
@@ -22558,14 +22618,6 @@
     "09:50"
    ],
    [
-    "MATH2351",
-    "6",
-    null,
-    "W",
-    "10:00",
-    "10:50"
-   ],
-   [
     "BIOC331",
     "2",
     "Abdallah Taha Suleiman Abu Taha",
@@ -22580,22 +22632,6 @@
     "W",
     "13:00",
     "13:50"
-   ],
-   [
-    "CHEM242",
-    "3",
-    "Riham W. M. Qawasma",
-    "W",
-    "14:00",
-    "14:50"
-   ],
-   [
-    "MATH234",
-    "2",
-    null,
-    "R",
-    "08:00",
-    "09:20"
    ],
    [
     "MATH234",
@@ -22634,7 +22670,7 @@
    [
     "ENGC1300",
     "17",
-    null,
+    "Majdi Jehad Ahmad Abu_Zahra",
     "S",
     "08:00",
     "09:20"
@@ -22642,7 +22678,7 @@
    [
     "ENGC1300",
     "12",
-    null,
+    "Rania Mohammad Nu'Man Qassrawi",
     "S",
     "09:30",
     "10:50"
@@ -22650,7 +22686,7 @@
    [
     "ENGC1300",
     "32",
-    null,
+    "Faten Mohamad Abdoulah Khalaf",
     "S",
     "12:30",
     "13:50"
@@ -22666,7 +22702,7 @@
    [
     "ENGC1300",
     "17",
-    null,
+    "Majdi Jehad Ahmad Abu_Zahra",
     "M",
     "08:00",
     "09:20"
@@ -22674,7 +22710,7 @@
    [
     "ENGC1300",
     "12",
-    null,
+    "Rania Mohammad Nu'Man Qassrawi",
     "M",
     "09:30",
     "10:50"
@@ -22682,7 +22718,7 @@
    [
     "ENGC1300",
     "32",
-    null,
+    "Faten Mohamad Abdoulah Khalaf",
     "M",
     "12:30",
     "13:50"
@@ -22698,7 +22734,7 @@
    [
     "ENGC1300",
     "26",
-    null,
+    "Mohamad Ibrahim Khalil Abu Thaher",
     "T",
     "08:00",
     "09:20"
@@ -22706,7 +22742,7 @@
    [
     "ENGC1300",
     "31",
-    null,
+    "Rabah Fahed Ahmad 'A.Ahmad'",
     "T",
     "09:30",
     "10:50"
@@ -22714,7 +22750,7 @@
    [
     "ENGC1300",
     "28",
-    null,
+    "Amira Mohammad Awad Abu Zeed",
     "T",
     "11:00",
     "12:20"
@@ -22722,7 +22758,7 @@
    [
     "ENGC1300",
     "29",
-    null,
+    "Mohamed Kamel Ahmad Ishnaiwer",
     "T",
     "12:30",
     "13:50"
@@ -22730,7 +22766,7 @@
    [
     "ENGC1300",
     "26",
-    null,
+    "Mohamad Ibrahim Khalil Abu Thaher",
     "W",
     "08:00",
     "09:20"
@@ -22738,7 +22774,7 @@
    [
     "ENGC1300",
     "31",
-    null,
+    "Rabah Fahed Ahmad 'A.Ahmad'",
     "W",
     "09:30",
     "10:50"
@@ -22746,7 +22782,7 @@
    [
     "ENGC1300",
     "45",
-    null,
+    "Rula Tony Jabra Yousef",
     "W",
     "11:00",
     "12:20"
@@ -22762,7 +22798,7 @@
    [
     "ENGC1300",
     "4",
-    null,
+    "Nariman Mohammad Hasan Morrar",
     "R",
     "09:30",
     "10:50"
@@ -22770,7 +22806,7 @@
    [
     "ENGC1300",
     "28",
-    null,
+    "Amira Mohammad Awad Abu Zeed",
     "R",
     "11:00",
     "12:20"
@@ -22778,7 +22814,7 @@
    [
     "ENGC1300",
     "29",
-    null,
+    "Mohamed Kamel Ahmad Ishnaiwer",
     "R",
     "12:30",
     "13:50"
@@ -22796,7 +22832,7 @@
    [
     "ENGC1300",
     "5",
-    null,
+    "Salam A. A. Affoneh",
     "S",
     "09:30",
     "10:50"
@@ -22804,7 +22840,7 @@
    [
     "ENGC2300",
     "13",
-    null,
+    "Nariman Mohammad Hasan Morrar",
     "S",
     "11:00",
     "12:20"
@@ -22812,7 +22848,7 @@
    [
     "ENGC2300",
     "15",
-    null,
+    "Suzan Musa Asad Shehada",
     "S",
     "12:30",
     "13:50"
@@ -22828,7 +22864,7 @@
    [
     "ENGC1300",
     "5",
-    null,
+    "Salam A. A. Affoneh",
     "M",
     "09:30",
     "10:50"
@@ -22836,7 +22872,7 @@
    [
     "ENGC2300",
     "13",
-    null,
+    "Nariman Mohammad Hasan Morrar",
     "M",
     "11:00",
     "12:20"
@@ -22844,7 +22880,7 @@
    [
     "ENGC2300",
     "15",
-    null,
+    "Suzan Musa Asad Shehada",
     "M",
     "12:30",
     "13:50"
@@ -22852,7 +22888,7 @@
    [
     "ENGC1300",
     "4",
-    null,
+    "Nariman Mohammad Hasan Morrar",
     "T",
     "09:30",
     "10:50"
@@ -22868,7 +22904,7 @@
    [
     "ENGC1300",
     "15",
-    null,
+    "Mohamad Ibrahim Khalil Abu Thaher",
     "T",
     "12:30",
     "13:50"
@@ -22876,7 +22912,7 @@
    [
     "ENGC1300",
     "27",
-    null,
+    "Mohamad Ibrahim Khalil Abu Thaher",
     "W",
     "09:30",
     "10:50"
@@ -22892,7 +22928,7 @@
    [
     "ENGC2300",
     "12",
-    null,
+    "Fatima Yacoub Jum'Ah Qarash",
     "W",
     "12:30",
     "13:50"
@@ -22908,7 +22944,7 @@
    [
     "ENGC1300",
     "27",
-    null,
+    "Mohamad Ibrahim Khalil Abu Thaher",
     "R",
     "09:30",
     "10:50"
@@ -22924,7 +22960,7 @@
    [
     "ENGC1300",
     "15",
-    null,
+    "Mohamad Ibrahim Khalil Abu Thaher",
     "R",
     "12:30",
     "13:50"
@@ -22932,7 +22968,7 @@
    [
     "ENGC2300",
     "12",
-    null,
+    "Fatima Yacoub Jum'Ah Qarash",
     "R",
     "12:30",
     "13:50"
@@ -23754,14 +23790,6 @@
     "10:50"
    ],
    [
-    "STAT3321",
-    "1",
-    "Hassan Mohmmed Odeh Abu Hassan",
-    "W",
-    "11:00",
-    "12:20"
-   ],
-   [
     "BIOL243",
     "2",
     null,
@@ -23876,14 +23904,6 @@
     "13:50"
    ],
    [
-    "STAT2200",
-    "1",
-    "Maher Mohammad Abdallah Abdallatif",
-    "W",
-    "08:00",
-    "09:50"
-   ],
-   [
     "MATH2360",
     "1",
     "Muna Khaled Khaleel Abu Alhalawa",
@@ -23928,7 +23948,7 @@
    [
     "ENGC2300",
     "21",
-    null,
+    "Rula Tony Jabra Yousef",
     "S",
     "08:00",
     "09:20"
@@ -23936,7 +23956,7 @@
    [
     "ENGC2300",
     "4",
-    null,
+    "Amira Mohammad Awad Abu Zeed",
     "S",
     "09:30",
     "10:50"
@@ -23944,7 +23964,7 @@
    [
     "ENGC1300",
     "8",
-    null,
+    "Andira A. M. Abdallah",
     "S",
     "11:00",
     "12:20"
@@ -23952,7 +23972,7 @@
    [
     "ENGC1300",
     "33",
-    null,
+    "Ahmad Shukri Ahmad Shayeb",
     "S",
     "12:30",
     "13:50"
@@ -23960,7 +23980,7 @@
    [
     "ENGC2300",
     "18",
-    null,
+    "Adnan Ibrahim Abdallah Abuayyash",
     "S",
     "14:00",
     "15:20"
@@ -23968,7 +23988,7 @@
    [
     "ENGC2300",
     "21",
-    null,
+    "Rula Tony Jabra Yousef",
     "M",
     "08:00",
     "09:20"
@@ -23976,7 +23996,7 @@
    [
     "ENGC2300",
     "4",
-    null,
+    "Amira Mohammad Awad Abu Zeed",
     "M",
     "09:30",
     "10:50"
@@ -23984,7 +24004,7 @@
    [
     "ENGC1300",
     "8",
-    null,
+    "Andira A. M. Abdallah",
     "M",
     "11:00",
     "12:20"
@@ -23992,7 +24012,7 @@
    [
     "ENGC1300",
     "33",
-    null,
+    "Ahmad Shukri Ahmad Shayeb",
     "M",
     "12:30",
     "13:50"
@@ -24000,7 +24020,7 @@
    [
     "ENGC2300",
     "18",
-    null,
+    "Adnan Ibrahim Abdallah Abuayyash",
     "M",
     "14:00",
     "15:20"
@@ -24008,7 +24028,7 @@
    [
     "ENGC1300",
     "18",
-    null,
+    "Suzan Musa Asad Shehada",
     "T",
     "09:30",
     "10:50"
@@ -24016,7 +24036,7 @@
    [
     "ENGC1300",
     "45",
-    null,
+    "Rula Tony Jabra Yousef",
     "T",
     "11:00",
     "12:20"
@@ -24024,7 +24044,7 @@
    [
     "ENGC1300",
     "30",
-    null,
+    "Rabah Fahed Ahmad 'A.Ahmad'",
     "T",
     "12:30",
     "13:50"
@@ -24040,7 +24060,7 @@
    [
     "ENGC1300",
     "20",
-    null,
+    "Ahmad Shukri Ahmad Shayeb",
     "W",
     "08:00",
     "09:20"
@@ -24048,7 +24068,7 @@
    [
     "ENGC1300",
     "18",
-    null,
+    "Suzan Musa Asad Shehada",
     "W",
     "09:30",
     "10:50"
@@ -24056,7 +24076,7 @@
    [
     "ENGC1300",
     "21",
-    null,
+    "Ahmad Shukri Ahmad Shayeb",
     "W",
     "11:00",
     "12:20"
@@ -24064,7 +24084,7 @@
    [
     "ENGC1300",
     "30",
-    null,
+    "Rabah Fahed Ahmad 'A.Ahmad'",
     "W",
     "12:30",
     "13:50"
@@ -24080,7 +24100,7 @@
    [
     "ENGC1300",
     "20",
-    null,
+    "Ahmad Shukri Ahmad Shayeb",
     "R",
     "08:00",
     "09:20"
@@ -24088,7 +24108,7 @@
    [
     "ENGC2300",
     "8",
-    null,
+    "Fatima Yacoub Jum'Ah Qarash",
     "R",
     "09:30",
     "10:50"
@@ -24096,7 +24116,7 @@
    [
     "ENGC1300",
     "21",
-    null,
+    "Ahmad Shukri Ahmad Shayeb",
     "R",
     "11:00",
     "12:20"
@@ -24114,7 +24134,7 @@
    [
     "ENGC2300",
     "9",
-    null,
+    "Faten Mohamad Abdoulah Khalaf",
     "S",
     "08:00",
     "09:20"
@@ -24122,7 +24142,7 @@
    [
     "ENGC1300",
     "36",
-    null,
+    "Amira Mohammad Awad Abu Zeed",
     "S",
     "09:30",
     "10:50"
@@ -24130,7 +24150,7 @@
    [
     "ENGC2300",
     "6",
-    null,
+    "Haya Abdulrahman Abdulrahman Abuhussein",
     "S",
     "11:00",
     "12:20"
@@ -24138,7 +24158,7 @@
    [
     "ENGC1300",
     "7",
-    null,
+    "Haya Abdulrahman Abdulrahman Abuhussein",
     "S",
     "12:30",
     "13:50"
@@ -24154,7 +24174,7 @@
    [
     "ENGC2300",
     "9",
-    null,
+    "Faten Mohamad Abdoulah Khalaf",
     "M",
     "08:00",
     "09:20"
@@ -24162,7 +24182,7 @@
    [
     "ENGC1300",
     "36",
-    null,
+    "Amira Mohammad Awad Abu Zeed",
     "M",
     "09:30",
     "10:50"
@@ -24170,7 +24190,7 @@
    [
     "ENGC2300",
     "6",
-    null,
+    "Haya Abdulrahman Abdulrahman Abuhussein",
     "M",
     "11:00",
     "12:20"
@@ -24178,7 +24198,7 @@
    [
     "ENGC1300",
     "7",
-    null,
+    "Haya Abdulrahman Abdulrahman Abuhussein",
     "M",
     "12:30",
     "13:50"
@@ -24194,7 +24214,7 @@
    [
     "ENGC2300",
     "25",
-    null,
+    "Rula Tony Jabra Yousef",
     "T",
     "08:00",
     "09:20"
@@ -24202,7 +24222,7 @@
    [
     "ENGC1300",
     "1",
-    null,
+    "Haya Abdulrahman Abdulrahman Abuhussein",
     "T",
     "09:30",
     "10:50"
@@ -24210,7 +24230,7 @@
    [
     "ENGC1300",
     "35",
-    null,
+    "Salam A. A. Affoneh",
     "T",
     "11:00",
     "12:20"
@@ -24218,7 +24238,7 @@
    [
     "ENGC2300",
     "17",
-    null,
+    "Amira Mohammad Awad Abu Zeed",
     "T",
     "12:30",
     "13:50"
@@ -24234,7 +24254,7 @@
    [
     "ENGC1300",
     "1",
-    null,
+    "Haya Abdulrahman Abdulrahman Abuhussein",
     "W",
     "09:30",
     "10:50"
@@ -24242,7 +24262,7 @@
    [
     "ENGC1300",
     "35",
-    null,
+    "Salam A. A. Affoneh",
     "W",
     "11:00",
     "12:20"
@@ -24258,7 +24278,7 @@
    [
     "ENGC2300",
     "25",
-    null,
+    "Rula Tony Jabra Yousef",
     "R",
     "08:00",
     "09:20"
@@ -24266,7 +24286,7 @@
    [
     "ENGC2300",
     "10",
-    null,
+    "Rania Mohammad Nu'Man Qassrawi",
     "R",
     "09:30",
     "10:50"
@@ -24282,7 +24302,7 @@
    [
     "ENGC2300",
     "17",
-    null,
+    "Amira Mohammad Awad Abu Zeed",
     "R",
     "12:30",
     "13:50"
@@ -24585,6 +24605,14 @@
    ]
   ],
   "SCI355": [
+   [
+    "CHEM426",
+    "1",
+    "Saleh Mohammad Sulaiman Sulaiman",
+    "T",
+    "13:00",
+    "16:50"
+   ],
    [
     "CHEM223",
     "1",

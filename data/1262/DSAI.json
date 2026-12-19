@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-18T16:20:10+00:00",
+ "updated_at": "2026-12-19T19:57:50+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -15,7 +15,7 @@
  "counts": {
   "courses": 2,
   "sections": 3,
-  "instructors": 1,
+  "instructors": 2,
   "rooms": 2
  },
  "courses": [
@@ -31,7 +31,7 @@
      "instructors": [
       "Tasnim M. A. Zayet"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -60,9 +60,11 @@
     {
      "type": "Lecture",
      "number": "1",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
+     "instructor": "Ruba N. S. Awadallah",
+     "instructors": [
+      "Ruba N. S. Awadallah"
+     ],
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -77,9 +79,11 @@
     {
      "type": "Lecture",
      "number": "2",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
+     "instructor": "Ruba N. S. Awadallah",
+     "instructors": [
+      "Ruba N. S. Awadallah"
+     ],
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {

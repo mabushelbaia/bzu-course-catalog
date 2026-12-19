@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-18T16:20:10+00:00",
+ "updated_at": "2026-12-19T19:57:50+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Ibrahim Mohammad Othman Hammad"
      ],
-     "enrolled": 0,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -57,7 +57,7 @@
      "instructors": [
       "Sameh Nabil Abdel Jabbar Abu Awad"
      ],
-     "enrolled": 0,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -76,7 +76,7 @@
      "instructors": [
       "Ahmed Mohammed Ahmed Abu Hanieh"
      ],
-     "enrolled": 0,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -102,7 +102,7 @@
      "instructors": [
       "Mamon Mohammad Abedalqader Horoub"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -128,7 +128,7 @@
      "instructors": [
       "Ihab Mohammad Said Abu Ajamieh"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -161,7 +161,7 @@
      "instructors": [
       "Adel Abd Elkader Atef Dweik"
      ],
-     "enrolled": 0,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -187,7 +187,7 @@
      "instructors": [
       "Ihab Mohammad Said Abu Ajamieh"
      ],
-     "enrolled": 0,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -220,7 +220,7 @@
      "instructors": [
       "Sameh Nabil Abdel Jabbar Abu Awad"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -260,7 +260,7 @@
      "instructors": [
       "Mamon Mohammad Abedalqader Horoub"
      ],
-     "enrolled": 0,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -286,7 +286,7 @@
      "instructors": [
       "Ahmad Ismael Abd Al-Hafith Balasie"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -310,7 +310,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": []
     },
@@ -355,7 +355,7 @@
      "instructors": [
       "Ahmad Ismael Abd Al-Hafith Balasie"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     },
@@ -366,7 +366,7 @@
      "instructors": [
       "Mamon Mohammad Abedalqader Horoub"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     },
@@ -377,7 +377,7 @@
      "instructors": [
       "Sameh Nabil Abdel Jabbar Abu Awad"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": []
     },
@@ -388,7 +388,7 @@
      "instructors": [
       "Shadi Abd Al-Aleim Younis Daana"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": []
     },
@@ -399,7 +399,7 @@
      "instructors": [
       "Ahmad Ismael Abd Al-Hafith Balasie"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     },
@@ -410,7 +410,7 @@
      "instructors": [
       "Shadi Abd Al-Aleim Younis Daana"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     },
@@ -421,7 +421,7 @@
      "instructors": [
       "Ihab Mohammad Said Abu Ajamieh"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": []
     }
@@ -439,7 +439,7 @@
      "instructors": [
       "Ahmad Ismael Abd Al-Hafith Balasie"
      ],
-     "enrolled": 0,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -472,7 +472,7 @@
      "instructors": [
       "Ahmad Ismael Abd Al-Hafith Balasie"
      ],
-     "enrolled": 0,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {

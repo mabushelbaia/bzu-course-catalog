@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-18T16:20:10+00:00",
+ "updated_at": "2026-12-19T19:57:50+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -15,7 +15,7 @@
  "counts": {
   "courses": 10,
   "sections": 12,
-  "instructors": 5,
+  "instructors": 4,
   "rooms": 11
  },
  "courses": [
@@ -27,11 +27,11 @@
     {
      "type": "Lecture",
      "number": "1",
-     "instructor": "Isma'El Issa Issma'El Najar",
+     "instructor": "Amer Najeeb Mousa Barakat",
      "instructors": [
-      "Isma'El Issa Issma'El Najar"
+      "Amer Najeeb Mousa Barakat"
      ],
-     "enrolled": 61,
+     "enrolled": 78,
      "capacity": null,
      "meetings": [
       {
@@ -97,7 +97,7 @@
      "instructors": [
       "Musa Abdelmuti Isaa Sroor"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -145,11 +145,11 @@
     {
      "type": "Lecture",
      "number": "3",
-     "instructor": "Musa Abdelmuti Isaa Sroor",
+     "instructor": "Issam K. H. Halayqa",
      "instructors": [
-      "Musa Abdelmuti Isaa Sroor"
+      "Issam K. H. Halayqa"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -281,7 +281,7 @@
      "instructors": [
       "Raed Taleb Bader Bader"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -347,7 +347,7 @@
      "instructors": [
       "Raed Taleb Bader Bader"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {

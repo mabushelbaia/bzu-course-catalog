@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-18T16:20:10+00:00",
+ "updated_at": "2026-12-19T19:57:50+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -13,10 +13,10 @@
  },
  "prefix": "ENGC",
  "counts": {
-  "courses": 7,
-  "sections": 87,
-  "instructors": 4,
-  "rooms": 23
+  "courses": 8,
+  "sections": 88,
+  "instructors": 19,
+  "rooms": 25
  },
  "courses": [
   {
@@ -51,8 +51,10 @@
     {
      "type": "Lecture",
      "number": "2",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Mohamad Ibrahim Khalil Abu Thaher",
+     "instructors": [
+      "Mohamad Ibrahim Khalil Abu Thaher"
+     ],
      "enrolled": 0,
      "capacity": null,
      "meetings": [
@@ -75,8 +77,10 @@
     {
      "type": "Lecture",
      "number": "3",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Salam A. A. Affoneh",
+     "instructors": [
+      "Salam A. A. Affoneh"
+     ],
      "enrolled": 0,
      "capacity": null,
      "meetings": [
@@ -106,9 +110,11 @@
     {
      "type": "Lecture",
      "number": "1",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 26,
+     "instructor": "Haya Abdulrahman Abdulrahman Abuhussein",
+     "instructors": [
+      "Haya Abdulrahman Abdulrahman Abuhussein"
+     ],
+     "enrolled": 32,
      "capacity": null,
      "meetings": [
       {
@@ -130,9 +136,11 @@
     {
      "type": "Lecture",
      "number": "2",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 13,
+     "instructor": "Tagreed Bajes Butros Abed",
+     "instructors": [
+      "Tagreed Bajes Butros Abed"
+     ],
+     "enrolled": 33,
      "capacity": null,
      "meetings": [
       {
@@ -156,7 +164,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 5,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -178,9 +186,11 @@
     {
      "type": "Lecture",
      "number": "4",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
+     "instructor": "Nariman Mohammad Hasan Morrar",
+     "instructors": [
+      "Nariman Mohammad Hasan Morrar"
+     ],
+     "enrolled": 32,
      "capacity": null,
      "meetings": [
       {
@@ -202,9 +212,11 @@
     {
      "type": "Lecture",
      "number": "5",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 28,
+     "instructor": "Salam A. A. Affoneh",
+     "instructors": [
+      "Salam A. A. Affoneh"
+     ],
+     "enrolled": 31,
      "capacity": null,
      "meetings": [
       {
@@ -226,9 +238,11 @@
     {
      "type": "Lecture",
      "number": "6",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 28,
+     "instructor": "Amira Mohammad Awad Abu Zeed",
+     "instructors": [
+      "Amira Mohammad Awad Abu Zeed"
+     ],
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -250,9 +264,11 @@
     {
      "type": "Lecture",
      "number": "7",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 21,
+     "instructor": "Haya Abdulrahman Abdulrahman Abuhussein",
+     "instructors": [
+      "Haya Abdulrahman Abdulrahman Abuhussein"
+     ],
+     "enrolled": 31,
      "capacity": null,
      "meetings": [
       {
@@ -274,9 +290,11 @@
     {
      "type": "Lecture",
      "number": "8",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
+     "instructor": "Andira A. M. Abdallah",
+     "instructors": [
+      "Andira A. M. Abdallah"
+     ],
+     "enrolled": 31,
      "capacity": null,
      "meetings": [
       {
@@ -300,7 +318,7 @@
      "number": "9",
      "instructor": null,
      "instructors": [],
-     "enrolled": 16,
+     "enrolled": 26,
      "capacity": null,
      "meetings": [
       {
@@ -324,7 +342,7 @@
      "number": "10",
      "instructor": null,
      "instructors": [],
-     "enrolled": 6,
+     "enrolled": 33,
      "capacity": null,
      "meetings": [
       {
@@ -346,9 +364,11 @@
     {
      "type": "Lecture",
      "number": "11",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
+     "instructor": "Tagreed Bajes Butros Abed",
+     "instructors": [
+      "Tagreed Bajes Butros Abed"
+     ],
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -370,9 +390,11 @@
     {
      "type": "Lecture",
      "number": "12",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 10,
+     "instructor": "Rania Mohammad Nu'Man Qassrawi",
+     "instructors": [
+      "Rania Mohammad Nu'Man Qassrawi"
+     ],
+     "enrolled": 31,
      "capacity": null,
      "meetings": [
       {
@@ -394,9 +416,11 @@
     {
      "type": "Lecture",
      "number": "13",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 12,
+     "instructor": "Salam A. A. Affoneh",
+     "instructors": [
+      "Salam A. A. Affoneh"
+     ],
+     "enrolled": 28,
      "capacity": null,
      "meetings": [
       {
@@ -418,9 +442,11 @@
     {
      "type": "Lecture",
      "number": "14",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 26,
+     "instructor": "Ahmad Shukri Ahmad Shayeb",
+     "instructors": [
+      "Ahmad Shukri Ahmad Shayeb"
+     ],
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -442,9 +468,11 @@
     {
      "type": "Lecture",
      "number": "15",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 12,
+     "instructor": "Mohamad Ibrahim Khalil Abu Thaher",
+     "instructors": [
+      "Mohamad Ibrahim Khalil Abu Thaher"
+     ],
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -468,7 +496,7 @@
      "number": "16",
      "instructor": null,
      "instructors": [],
-     "enrolled": 27,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -490,9 +518,11 @@
     {
      "type": "Lecture",
      "number": "17",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 25,
+     "instructor": "Majdi Jehad Ahmad Abu_Zahra",
+     "instructors": [
+      "Majdi Jehad Ahmad Abu_Zahra"
+     ],
+     "enrolled": 26,
      "capacity": null,
      "meetings": [
       {
@@ -514,9 +544,11 @@
     {
      "type": "Lecture",
      "number": "18",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 12,
+     "instructor": "Suzan Musa Asad Shehada",
+     "instructors": [
+      "Suzan Musa Asad Shehada"
+     ],
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -538,9 +570,11 @@
     {
      "type": "Lecture",
      "number": "19",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 1,
+     "instructor": "Rabah Fahed Ahmad 'A.Ahmad'",
+     "instructors": [
+      "Rabah Fahed Ahmad 'A.Ahmad'"
+     ],
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -562,9 +596,11 @@
     {
      "type": "Lecture",
      "number": "20",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 12,
+     "instructor": "Ahmad Shukri Ahmad Shayeb",
+     "instructors": [
+      "Ahmad Shukri Ahmad Shayeb"
+     ],
+     "enrolled": 34,
      "capacity": null,
      "meetings": [
       {
@@ -586,9 +622,11 @@
     {
      "type": "Lecture",
      "number": "21",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 11,
+     "instructor": "Ahmad Shukri Ahmad Shayeb",
+     "instructors": [
+      "Ahmad Shukri Ahmad Shayeb"
+     ],
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -634,9 +672,11 @@
     {
      "type": "Lecture",
      "number": "23",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 2,
+     "instructor": "Andira A. M. Abdallah",
+     "instructors": [
+      "Andira A. M. Abdallah"
+     ],
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -660,7 +700,7 @@
      "number": "24",
      "instructor": null,
      "instructors": [],
-     "enrolled": 8,
+     "enrolled": 33,
      "capacity": null,
      "meetings": [
       {
@@ -684,7 +724,7 @@
      "number": "25",
      "instructor": null,
      "instructors": [],
-     "enrolled": 21,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -706,8 +746,10 @@
     {
      "type": "Lecture",
      "number": "26",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Mohamad Ibrahim Khalil Abu Thaher",
+     "instructors": [
+      "Mohamad Ibrahim Khalil Abu Thaher"
+     ],
      "enrolled": 30,
      "capacity": null,
      "meetings": [
@@ -730,9 +772,11 @@
     {
      "type": "Lecture",
      "number": "27",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 26,
+     "instructor": "Mohamad Ibrahim Khalil Abu Thaher",
+     "instructors": [
+      "Mohamad Ibrahim Khalil Abu Thaher"
+     ],
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -754,9 +798,11 @@
     {
      "type": "Lecture",
      "number": "28",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 28,
+     "instructor": "Amira Mohammad Awad Abu Zeed",
+     "instructors": [
+      "Amira Mohammad Awad Abu Zeed"
+     ],
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -778,9 +824,11 @@
     {
      "type": "Lecture",
      "number": "29",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 11,
+     "instructor": "Mohamed Kamel Ahmad Ishnaiwer",
+     "instructors": [
+      "Mohamed Kamel Ahmad Ishnaiwer"
+     ],
+     "enrolled": 32,
      "capacity": null,
      "meetings": [
       {
@@ -802,8 +850,10 @@
     {
      "type": "Lecture",
      "number": "30",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Rabah Fahed Ahmad 'A.Ahmad'",
+     "instructors": [
+      "Rabah Fahed Ahmad 'A.Ahmad'"
+     ],
      "enrolled": 29,
      "capacity": null,
      "meetings": [
@@ -826,9 +876,11 @@
     {
      "type": "Lecture",
      "number": "31",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 20,
+     "instructor": "Rabah Fahed Ahmad 'A.Ahmad'",
+     "instructors": [
+      "Rabah Fahed Ahmad 'A.Ahmad'"
+     ],
+     "enrolled": 29,
      "capacity": null,
      "meetings": [
       {
@@ -850,9 +902,11 @@
     {
      "type": "Lecture",
      "number": "32",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 16,
+     "instructor": "Faten Mohamad Abdoulah Khalaf",
+     "instructors": [
+      "Faten Mohamad Abdoulah Khalaf"
+     ],
+     "enrolled": 27,
      "capacity": null,
      "meetings": [
       {
@@ -874,9 +928,11 @@
     {
      "type": "Lecture",
      "number": "33",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 16,
+     "instructor": "Ahmad Shukri Ahmad Shayeb",
+     "instructors": [
+      "Ahmad Shukri Ahmad Shayeb"
+     ],
+     "enrolled": 31,
      "capacity": null,
      "meetings": [
       {
@@ -900,7 +956,7 @@
      "number": "34",
      "instructor": null,
      "instructors": [],
-     "enrolled": 4,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -922,9 +978,11 @@
     {
      "type": "Lecture",
      "number": "35",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 20,
+     "instructor": "Salam A. A. Affoneh",
+     "instructors": [
+      "Salam A. A. Affoneh"
+     ],
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -946,9 +1004,11 @@
     {
      "type": "Lecture",
      "number": "36",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 16,
+     "instructor": "Amira Mohammad Awad Abu Zeed",
+     "instructors": [
+      "Amira Mohammad Awad Abu Zeed"
+     ],
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -970,9 +1030,11 @@
     {
      "type": "Lecture",
      "number": "37",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 15,
+     "instructor": "Faten Mohamad Abdoulah Khalaf",
+     "instructors": [
+      "Faten Mohamad Abdoulah Khalaf"
+     ],
+     "enrolled": 38,
      "capacity": null,
      "meetings": [
       {
@@ -996,7 +1058,7 @@
      "number": "38",
      "instructor": null,
      "instructors": [],
-     "enrolled": 10,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -1020,7 +1082,7 @@
      "number": "39",
      "instructor": null,
      "instructors": [],
-     "enrolled": 7,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -1042,9 +1104,11 @@
     {
      "type": "Lecture",
      "number": "40",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 4,
+     "instructor": "Suzan Musa Asad Shehada",
+     "instructors": [
+      "Suzan Musa Asad Shehada"
+     ],
+     "enrolled": 33,
      "capacity": null,
      "meetings": [
       {
@@ -1066,9 +1130,11 @@
     {
      "type": "Lecture",
      "number": "41",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 18,
+     "instructor": "Tagreed Bajes Butros Abed",
+     "instructors": [
+      "Tagreed Bajes Butros Abed"
+     ],
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -1092,7 +1158,7 @@
      "number": "42",
      "instructor": null,
      "instructors": [],
-     "enrolled": 10,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -1114,9 +1180,11 @@
     {
      "type": "Lecture",
      "number": "43",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 24,
+     "instructor": "Tina Yaser Kostandi Rafidi",
+     "instructors": [
+      "Tina Yaser Kostandi Rafidi"
+     ],
+     "enrolled": 32,
      "capacity": null,
      "meetings": [
       {
@@ -1138,9 +1206,11 @@
     {
      "type": "Lecture",
      "number": "44",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 28,
+     "instructor": "Mohamad Ibrahim Khalil Abu Thaher",
+     "instructors": [
+      "Mohamad Ibrahim Khalil Abu Thaher"
+     ],
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -1162,9 +1232,11 @@
     {
      "type": "Lecture",
      "number": "45",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 15,
+     "instructor": "Rula Tony Jabra Yousef",
+     "instructors": [
+      "Rula Tony Jabra Yousef"
+     ],
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -1188,7 +1260,7 @@
      "number": "46",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 35,
      "capacity": null,
      "meetings": [
       {
@@ -1210,9 +1282,11 @@
     {
      "type": "Lecture",
      "number": "47",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 14,
+     "instructor": "Rania Mohammad Nu'Man Qassrawi",
+     "instructors": [
+      "Rania Mohammad Nu'Man Qassrawi"
+     ],
+     "enrolled": 33,
      "capacity": null,
      "meetings": [
       {
@@ -1236,7 +1310,7 @@
      "number": "48",
      "instructor": null,
      "instructors": [],
-     "enrolled": 23,
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -1260,7 +1334,7 @@
      "number": "49",
      "instructor": null,
      "instructors": [],
-     "enrolled": 21,
+     "enrolled": 33,
      "capacity": null,
      "meetings": [
       {
@@ -1289,9 +1363,11 @@
     {
      "type": "Lecture",
      "number": "1",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
+     "instructor": "Haya Abdulrahman Abdulrahman Abuhussein",
+     "instructors": [
+      "Haya Abdulrahman Abdulrahman Abuhussein"
+     ],
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -1315,7 +1391,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 8,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -1337,9 +1413,11 @@
     {
      "type": "Lecture",
      "number": "3",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 8,
+     "instructor": "Fatima Yacoub Jum'Ah Qarash",
+     "instructors": [
+      "Fatima Yacoub Jum'Ah Qarash"
+     ],
+     "enrolled": 25,
      "capacity": null,
      "meetings": [
       {
@@ -1361,8 +1439,10 @@
     {
      "type": "Lecture",
      "number": "4",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Amira Mohammad Awad Abu Zeed",
+     "instructors": [
+      "Amira Mohammad Awad Abu Zeed"
+     ],
      "enrolled": 35,
      "capacity": null,
      "meetings": [
@@ -1385,9 +1465,11 @@
     {
      "type": "Lecture",
      "number": "5",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 15,
+     "instructor": "Nariman Mohammad Hasan Morrar",
+     "instructors": [
+      "Nariman Mohammad Hasan Morrar"
+     ],
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -1409,9 +1491,11 @@
     {
      "type": "Lecture",
      "number": "6",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 23,
+     "instructor": "Haya Abdulrahman Abdulrahman Abuhussein",
+     "instructors": [
+      "Haya Abdulrahman Abdulrahman Abuhussein"
+     ],
+     "enrolled": 33,
      "capacity": null,
      "meetings": [
       {
@@ -1435,7 +1519,7 @@
      "number": "7",
      "instructor": null,
      "instructors": [],
-     "enrolled": 16,
+     "enrolled": 33,
      "capacity": null,
      "meetings": [
       {
@@ -1457,9 +1541,11 @@
     {
      "type": "Lecture",
      "number": "8",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 10,
+     "instructor": "Fatima Yacoub Jum'Ah Qarash",
+     "instructors": [
+      "Fatima Yacoub Jum'Ah Qarash"
+     ],
+     "enrolled": 27,
      "capacity": null,
      "meetings": [
       {
@@ -1481,9 +1567,11 @@
     {
      "type": "Lecture",
      "number": "9",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
+     "instructor": "Faten Mohamad Abdoulah Khalaf",
+     "instructors": [
+      "Faten Mohamad Abdoulah Khalaf"
+     ],
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -1505,9 +1593,11 @@
     {
      "type": "Lecture",
      "number": "10",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 20,
+     "instructor": "Rania Mohammad Nu'Man Qassrawi",
+     "instructors": [
+      "Rania Mohammad Nu'Man Qassrawi"
+     ],
+     "enrolled": 29,
      "capacity": null,
      "meetings": [
       {
@@ -1529,9 +1619,11 @@
     {
      "type": "Lecture",
      "number": "11",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 18,
+     "instructor": "Andira A. M. Abdallah",
+     "instructors": [
+      "Andira A. M. Abdallah"
+     ],
+     "enrolled": 35,
      "capacity": null,
      "meetings": [
       {
@@ -1553,9 +1645,11 @@
     {
      "type": "Lecture",
      "number": "12",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 15,
+     "instructor": "Fatima Yacoub Jum'Ah Qarash",
+     "instructors": [
+      "Fatima Yacoub Jum'Ah Qarash"
+     ],
+     "enrolled": 27,
      "capacity": null,
      "meetings": [
       {
@@ -1577,9 +1671,11 @@
     {
      "type": "Lecture",
      "number": "13",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 33,
+     "instructor": "Nariman Mohammad Hasan Morrar",
+     "instructors": [
+      "Nariman Mohammad Hasan Morrar"
+     ],
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -1601,9 +1697,11 @@
     {
      "type": "Lecture",
      "number": "14",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
+     "instructor": "Suzan Musa Asad Shehada",
+     "instructors": [
+      "Suzan Musa Asad Shehada"
+     ],
+     "enrolled": 29,
      "capacity": null,
      "meetings": [
       {
@@ -1625,9 +1723,11 @@
     {
      "type": "Lecture",
      "number": "15",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 5,
+     "instructor": "Suzan Musa Asad Shehada",
+     "instructors": [
+      "Suzan Musa Asad Shehada"
+     ],
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -1649,9 +1749,11 @@
     {
      "type": "Lecture",
      "number": "16",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 28,
+     "instructor": "Nariman Mohammad Hasan Morrar",
+     "instructors": [
+      "Nariman Mohammad Hasan Morrar"
+     ],
+     "enrolled": 31,
      "capacity": null,
      "meetings": [
       {
@@ -1673,9 +1775,11 @@
     {
      "type": "Lecture",
      "number": "17",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 36,
+     "instructor": "Amira Mohammad Awad Abu Zeed",
+     "instructors": [
+      "Amira Mohammad Awad Abu Zeed"
+     ],
+     "enrolled": 46,
      "capacity": null,
      "meetings": [
       {
@@ -1697,9 +1801,11 @@
     {
      "type": "Lecture",
      "number": "18",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 8,
+     "instructor": "Adnan Ibrahim Abdallah Abuayyash",
+     "instructors": [
+      "Adnan Ibrahim Abdallah Abuayyash"
+     ],
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -1721,9 +1827,11 @@
     {
      "type": "Lecture",
      "number": "19",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 28,
+     "instructor": "Tagreed Bajes Butros Abed",
+     "instructors": [
+      "Tagreed Bajes Butros Abed"
+     ],
+     "enrolled": 35,
      "capacity": null,
      "meetings": [
       {
@@ -1745,9 +1853,11 @@
     {
      "type": "Lecture",
      "number": "20",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 12,
+     "instructor": "Ruba Abdul_Latif Mustafa Khalaf",
+     "instructors": [
+      "Ruba Abdul_Latif Mustafa Khalaf"
+     ],
+     "enrolled": 29,
      "capacity": null,
      "meetings": [
       {
@@ -1769,9 +1879,11 @@
     {
      "type": "Lecture",
      "number": "21",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 3,
+     "instructor": "Rula Tony Jabra Yousef",
+     "instructors": [
+      "Rula Tony Jabra Yousef"
+     ],
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -1793,9 +1905,11 @@
     {
      "type": "Lecture",
      "number": "22",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 15,
+     "instructor": "Adnan Ibrahim Abdallah Abuayyash",
+     "instructors": [
+      "Adnan Ibrahim Abdallah Abuayyash"
+     ],
+     "enrolled": 32,
      "capacity": null,
      "meetings": [
       {
@@ -1817,9 +1931,11 @@
     {
      "type": "Lecture",
      "number": "23",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 30,
+     "instructor": "Mohamed Kamel Ahmad Ishnaiwer",
+     "instructors": [
+      "Mohamed Kamel Ahmad Ishnaiwer"
+     ],
+     "enrolled": 29,
      "capacity": null,
      "meetings": [
       {
@@ -1843,7 +1959,7 @@
      "number": "24",
      "instructor": null,
      "instructors": [],
-     "enrolled": 10,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -1865,9 +1981,11 @@
     {
      "type": "Lecture",
      "number": "25",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 17,
+     "instructor": "Rula Tony Jabra Yousef",
+     "instructors": [
+      "Rula Tony Jabra Yousef"
+     ],
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -1889,9 +2007,11 @@
     {
      "type": "Lecture",
      "number": "26",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 7,
+     "instructor": "Rula Tony Jabra Yousef",
+     "instructors": [
+      "Rula Tony Jabra Yousef"
+     ],
+     "enrolled": 32,
      "capacity": null,
      "meetings": [
       {
@@ -1913,9 +2033,9 @@
    ]
   },
   {
-   "code": "ENGC233",
+   "code": "ENGC2323",
    "prefix": "ENGC",
-   "name": "ENGLISH THROUGH CURRENT ISSUES",
+   "name": "ENGLISH CONVERSATION SKILLS",
    "sections": [
     {
      "type": "Lecture",
@@ -1923,6 +2043,39 @@
      "instructor": null,
      "instructors": [],
      "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "14:00",
+       "end": "15:20",
+       "room": "A.Shaheen112",
+       "building": "A.Shaheen"
+      },
+      {
+       "day": "W",
+       "start": "14:00",
+       "end": "15:20",
+       "room": "ALSADIK406",
+       "building": "ALSADIK"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "ENGC233",
+   "prefix": "ENGC",
+   "name": "ENGLISH THROUGH CURRENT ISSUES",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Fatima Yacoub Jum'Ah Qarash",
+     "instructors": [
+      "Fatima Yacoub Jum'Ah Qarash"
+     ],
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -1944,9 +2097,11 @@
     {
      "type": "Lecture",
      "number": "2",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 8,
+     "instructor": "Tina Yaser Kostandi Rafidi",
+     "instructors": [
+      "Tina Yaser Kostandi Rafidi"
+     ],
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -1968,11 +2123,11 @@
     {
      "type": "Lecture",
      "number": "3",
-     "instructor": "Tina Yaser Kostandi Rafidi",
+     "instructor": "Rula Tony Jabra Yousef",
      "instructors": [
-      "Tina Yaser Kostandi Rafidi"
+      "Rula Tony Jabra Yousef"
      ],
-     "enrolled": 1,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -2001,11 +2156,11 @@
     {
      "type": "Lecture",
      "number": "1",
-     "instructor": "Rania Mohammad Nu'Man Qassrawi",
+     "instructor": "Adnan Ibrahim Abdallah Abuayyash",
      "instructors": [
-      "Rania Mohammad Nu'Man Qassrawi"
+      "Adnan Ibrahim Abdallah Abuayyash"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -2036,7 +2191,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 26,
+     "enrolled": 36,
      "capacity": null,
      "meetings": [
       {
@@ -2067,7 +2222,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 28,
+     "enrolled": 32,
      "capacity": null,
      "meetings": [
       {
@@ -2096,9 +2251,11 @@
     {
      "type": "Lecture",
      "number": "3",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 23,
+     "instructor": "Ahmad Shukri Ahmad Shayeb",
+     "instructors": [
+      "Ahmad Shukri Ahmad Shayeb"
+     ],
+     "enrolled": 32,
      "capacity": null,
      "meetings": [
       {
@@ -2138,7 +2295,7 @@
      "instructors": [
       "Ruba Abdul_Latif Mustafa Khalaf"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -2160,11 +2317,11 @@
     {
      "type": "Lecture",
      "number": "2",
-     "instructor": "Adnan Ibrahim Abdallah Abuayyash",
+     "instructor": "Rania Mohammad Nu'Man Qassrawi",
      "instructors": [
-      "Adnan Ibrahim Abdallah Abuayyash"
+      "Rania Mohammad Nu'Man Qassrawi"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {

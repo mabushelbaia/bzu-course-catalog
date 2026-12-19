@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-18T16:20:10+00:00",
+ "updated_at": "2026-12-19T19:57:50+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Thair Mohammad Mahmoud Odeh"
      ],
-     "enrolled": 0,
+     "enrolled": 27,
      "capacity": null,
      "meetings": [
       {
@@ -64,7 +64,7 @@
      "instructors": [
       "Rania Daoud Abdel Latif Abu Hamdah"
      ],
-     "enrolled": 0,
+     "enrolled": 27,
      "capacity": null,
      "meetings": [
       {
@@ -97,7 +97,7 @@
      "instructors": [
       "Nasralla Mohammad Ahmad Alshaier"
      ],
-     "enrolled": 0,
+     "enrolled": 27,
      "capacity": null,
      "meetings": [
       {
@@ -130,7 +130,7 @@
      "instructors": [
       "Mu'Tasem Shareef Khalaf Khalaf"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -163,7 +163,7 @@
      "instructors": [
       "Majed Ahmad Saleh Abu Hassan"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -196,7 +196,7 @@
      "instructors": [
       "Majed Ahmad Saleh Abu Hassan"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -229,7 +229,7 @@
      "instructors": [
       "Amal Mahmoud Ismail Abu Kteish"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -428,7 +428,7 @@
      "instructors": [
       "Adnan Monther Shehadeh Shihabi"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -461,7 +461,7 @@
      "instructors": [
       "Mu'Tasem Shareef Khalaf Khalaf"
      ],
-     "enrolled": 0,
+     "enrolled": 23,
      "capacity": null,
      "meetings": [
       {
@@ -553,7 +553,7 @@
      "instructors": [
       "Thair Mohammad Mahmoud Odeh"
      ],
-     "enrolled": 0,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -572,7 +572,7 @@
      "instructors": [
       "Adnan Monther Shehadeh Shihabi"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -598,7 +598,7 @@
      "instructors": [
       "Thair Mohammad Mahmoud Odeh"
      ],
-     "enrolled": 0,
+     "enrolled": 13,
      "capacity": null,
      "meetings": []
     },
@@ -609,7 +609,7 @@
      "instructors": [
       "Thair Mohammad Mahmoud Odeh"
      ],
-     "enrolled": 0,
+     "enrolled": 14,
      "capacity": null,
      "meetings": []
     }
@@ -627,7 +627,7 @@
      "instructors": [
       "Amal Mahmoud Ismail Abu Kteish"
      ],
-     "enrolled": 0,
+     "enrolled": 13,
      "capacity": null,
      "meetings": []
     },
@@ -638,7 +638,7 @@
      "instructors": [
       "Amal Mahmoud Ismail Abu Kteish"
      ],
-     "enrolled": 0,
+     "enrolled": 14,
      "capacity": null,
      "meetings": []
     }

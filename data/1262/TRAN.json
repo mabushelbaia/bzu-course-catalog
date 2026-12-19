@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-18T16:20:10+00:00",
+ "updated_at": "2026-12-19T19:57:50+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -13,12 +13,28 @@
  },
  "prefix": "TRAN",
  "counts": {
-  "courses": 13,
-  "sections": 21,
-  "instructors": 7,
-  "rooms": 21
+  "courses": 17,
+  "sections": 25,
+  "instructors": 8,
+  "rooms": 22
  },
  "courses": [
+  {
+   "code": "TRAN3100",
+   "prefix": "TRAN",
+   "name": "PRACTICAL TRAINING 1",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": []
+    }
+   ]
+  },
   {
    "code": "TRAN3340",
    "prefix": "TRAN",
@@ -31,7 +47,7 @@
      "instructors": [
       "Mahmoud Ahmad Mohammad Abdel Fattah - Ismail"
      ],
-     "enrolled": 0,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -57,7 +73,7 @@
      "instructors": [
       "Yasser Mohawesh Hussein Amro"
      ],
-     "enrolled": 0,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -79,6 +95,70 @@
    ]
   },
   {
+   "code": "TRAN3350",
+   "prefix": "TRAN",
+   "name": "TERMINOLOGY AND LEXICOGRAPHY IN TRANSLATION",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Samir Mohammad Nimer Mouqada",
+     "instructors": [
+      "Samir Mohammad Nimer Mouqada"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "09:30",
+       "end": "10:50",
+       "room": "A.Shaheen016",
+       "building": "A.Shaheen"
+      },
+      {
+       "day": "M",
+       "start": "09:30",
+       "end": "10:50",
+       "room": "A.Shaheen016",
+       "building": "A.Shaheen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "TRAN3360",
+   "prefix": "TRAN",
+   "name": "USING TECHNOLOGY IN TRANSLATION",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 3,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "08:00",
+       "end": "09:20",
+       "room": "A.Shaheen116",
+       "building": "A.Shaheen"
+      },
+      {
+       "day": "M",
+       "start": "08:00",
+       "end": "09:20",
+       "room": "A.Shaheen116",
+       "building": "A.Shaheen"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "code": "TRAN3370",
    "prefix": "TRAN",
    "name": "CONTRASTIVE TEXT ANALYSIS",
@@ -90,7 +170,7 @@
      "instructors": [
       "Mahmoud Ahmad Mohammad Abdel Fattah - Ismail"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -123,7 +203,7 @@
      "instructors": [
       "Tamara Mohammad Salah Barakat"
      ],
-     "enrolled": 0,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -149,7 +229,7 @@
      "instructors": [
       "Afaf R. A. Said"
      ],
-     "enrolled": 0,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -182,7 +262,7 @@
      "instructors": [
       "Mohammed S. K. Zaid"
      ],
-     "enrolled": 0,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -248,7 +328,7 @@
      "instructors": [
       "Majdi Jehad Ahmad Abu_Zahra"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -281,7 +361,7 @@
      "instructors": [
       "Majdi Jehad Ahmad Abu_Zahra"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -310,6 +390,22 @@
    ]
   },
   {
+   "code": "TRAN4101",
+   "prefix": "TRAN",
+   "name": "PRACTICAL TRAINING",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 10,
+     "capacity": null,
+     "meetings": []
+    }
+   ]
+  },
+  {
    "code": "TRAN431",
    "prefix": "TRAN",
    "name": "TRANSLATION OF TEXTS IN SCIENCES AND TECHNOLOGY",
@@ -321,7 +417,7 @@
      "instructors": [
       "Nadim M. Y. Ihshaish"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -354,7 +450,7 @@
      "instructors": [
       "Mahmoud Ahmad Mohammad Abdel Fattah - Ismail"
      ],
-     "enrolled": 0,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -380,7 +476,7 @@
      "instructors": [
       "Mahmoud Ahmad Mohammad Abdel Fattah - Ismail"
      ],
-     "enrolled": 0,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -413,7 +509,7 @@
      "instructors": [
       "Afaf R. A. Said"
      ],
-     "enrolled": 0,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -439,7 +535,7 @@
      "instructors": [
       "Tamara Mohammad Salah Barakat"
      ],
-     "enrolled": 0,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -472,7 +568,7 @@
      "instructors": [
       "Mohammed S. K. Zaid"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -505,7 +601,7 @@
      "instructors": [
       "Majdi Jehad Ahmad Abu_Zahra"
      ],
-     "enrolled": 0,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -538,7 +634,7 @@
      "instructors": [
       "Yasser Mohawesh Hussein Amro"
      ],
-     "enrolled": 0,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -571,7 +667,7 @@
      "instructors": [
       "Yasser Mohawesh Hussein Amro"
      ],
-     "enrolled": 0,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -604,7 +700,7 @@
      "instructors": [
       "Tamara Mohammad Salah Barakat"
      ],
-     "enrolled": 0,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -630,7 +726,7 @@
      "instructors": [
       "Afaf R. A. Said"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -656,7 +752,7 @@
      "instructors": [
       "Mohammed S. K. Zaid"
      ],
-     "enrolled": 0,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {

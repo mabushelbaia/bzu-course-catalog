@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-18T16:20:10+00:00",
+ "updated_at": "2026-12-19T19:57:50+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Monia Omar Izat Kittana"
      ],
-     "enrolled": 29,
+     "enrolled": 35,
      "capacity": null,
      "meetings": [
       {
@@ -64,7 +64,7 @@
      "instructors": [
       "Thekra B. M. Hweih"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -97,7 +97,7 @@
      "instructors": [
       "Safaa M. A. Muhanna"
      ],
-     "enrolled": 0,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -130,7 +130,7 @@
      "instructors": [
       "Safaa M. A. Muhanna"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -165,10 +165,10 @@
      "capacity": null,
      "meetings": [
       {
-       "day": "M",
+       "day": "R",
        "start": "10:00",
        "end": "11:50",
-       "room": "PNH203",
+       "room": "PNH401",
        "building": "PNH"
       }
      ]
@@ -187,7 +187,7 @@
      "instructors": [
       "Monia Omar Izat Kittana"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -220,7 +220,7 @@
      "instructors": [
       "Ayah M. H. Alfar"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -253,7 +253,7 @@
      "instructors": [
       "Thekra B. M. Hweih"
      ],
-     "enrolled": 0,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -284,7 +284,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -317,7 +317,7 @@
      "instructors": [
       "Safaa M. A. Muhanna"
      ],
-     "enrolled": 0,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -336,7 +336,7 @@
      "instructors": [
       "Lina Yaser Jalal El_Khairy"
      ],
-     "enrolled": 0,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -360,7 +360,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 6,
      "capacity": null,
      "meetings": []
     },
@@ -369,7 +369,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 5,
      "capacity": null,
      "meetings": []
     },
@@ -378,7 +378,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     },
@@ -421,7 +421,7 @@
      "instructors": [
       "Safaa M. A. Muhanna"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -447,7 +447,7 @@
      "instructors": [
       "Safaa M. A. Muhanna"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -480,7 +480,7 @@
      "instructors": [
       "Hadeel Mousa Metri Khoury"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -506,7 +506,7 @@
      "instructors": [
       "Hadeel Mousa Metri Khoury"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {

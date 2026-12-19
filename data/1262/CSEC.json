@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-18T16:20:10+00:00",
+ "updated_at": "2026-12-19T19:57:50+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -14,9 +14,9 @@
  "prefix": "CSEC",
  "counts": {
   "courses": 12,
-  "sections": 32,
+  "sections": 31,
   "instructors": 6,
-  "rooms": 13
+  "rooms": 12
  },
  "courses": [
   {
@@ -36,17 +36,17 @@
      "meetings": [
       {
        "day": "W",
-       "start": "14:00",
-       "end": "15:20",
-       "room": "Masri109",
-       "building": "Masri"
+       "start": "09:30",
+       "end": "10:50",
+       "room": "Khoury105",
+       "building": "Khoury"
       },
       {
        "day": "R",
-       "start": "14:00",
-       "end": "15:20",
-       "room": "Masri204",
-       "building": "Masri"
+       "start": "09:30",
+       "end": "10:50",
+       "room": "Khoury105",
+       "building": "Khoury"
       }
      ]
     }
@@ -60,9 +60,11 @@
     {
      "type": "Lecture",
      "number": "1",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
+     "instructor": "Mohammad Y. M. Alkhanafseh",
+     "instructors": [
+      "Mohammad Y. M. Alkhanafseh"
+     ],
+     "enrolled": 51,
      "capacity": null,
      "meetings": [
       {
@@ -77,30 +79,6 @@
        "start": "12:30",
        "end": "13:50",
        "room": "Masri106",
-       "building": "Masri"
-      }
-     ]
-    },
-    {
-     "type": "Lecture",
-     "number": "2",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
-     "capacity": null,
-     "meetings": [
-      {
-       "day": "S",
-       "start": "12:30",
-       "end": "13:50",
-       "room": "Masri204",
-       "building": "Masri"
-      },
-      {
-       "day": "M",
-       "start": "12:30",
-       "end": "13:50",
-       "room": "Masri204",
        "building": "Masri"
       }
      ]
@@ -119,7 +97,7 @@
      "instructors": [
       "Murad Subhi Abdelkareem Njoum"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -152,7 +130,7 @@
      "instructors": [
       "Abdallah Haidar Mohammad Karakra"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -190,7 +168,7 @@
      "instructors": [
       "Abdallah Haidar Mohammad Karakra"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -216,7 +194,7 @@
      "instructors": [
       "Abdallah Haidar Mohammad Karakra"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -247,7 +225,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 12,
      "capacity": null,
      "meetings": []
     }
@@ -265,7 +243,7 @@
      "instructors": [
       "Ruba N. S. Awadallah"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -321,7 +299,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     },
@@ -330,7 +308,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": []
     },
@@ -339,7 +317,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": []
     },
@@ -348,7 +326,7 @@
      "number": "4",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     },
@@ -357,7 +335,7 @@
      "number": "5",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     },
@@ -366,7 +344,7 @@
      "number": "6",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": []
     },
@@ -375,7 +353,7 @@
      "number": "7",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     },
@@ -384,7 +362,7 @@
      "number": "8",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     },
@@ -393,7 +371,7 @@
      "number": "9",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": []
     },
@@ -429,7 +407,7 @@
      "number": "13",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     },
@@ -438,7 +416,7 @@
      "number": "14",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     },
@@ -447,7 +425,7 @@
      "number": "15",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     }
@@ -465,7 +443,7 @@
      "instructors": [
       "Mohammed H. S. Helal"
      ],
-     "enrolled": 0,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -484,7 +462,7 @@
      "instructors": [
       "Mohammed H. S. Helal"
      ],
-     "enrolled": 0,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -503,7 +481,7 @@
      "instructors": [
       "Mohammed H. S. Helal"
      ],
-     "enrolled": 0,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -529,7 +507,7 @@
      "instructors": [
       "Ihab Basheer Mohammed Alshaer"
      ],
-     "enrolled": 0,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -562,7 +540,7 @@
      "instructors": [
       "Mohammad Y. M. Alkhanafseh"
      ],
-     "enrolled": 0,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {

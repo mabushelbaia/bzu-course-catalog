@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-18T16:20:10+00:00",
+ "updated_at": "2026-12-19T19:57:50+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Maurice F. B. Backleh"
      ],
-     "enrolled": 21,
+     "enrolled": 44,
      "capacity": null,
      "meetings": [
       {
@@ -62,7 +62,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 32,
      "capacity": null,
      "meetings": [
       {
@@ -95,7 +95,7 @@
      "instructors": [
       "Maurice F. B. Backleh"
      ],
-     "enrolled": 29,
+     "enrolled": 41,
      "capacity": null,
      "meetings": [
       {
@@ -121,7 +121,7 @@
      "instructors": [
       "Maurice F. B. Backleh"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -211,7 +211,7 @@
      "instructors": [
       "Fardous Mohammad Hussien Salameh"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -244,7 +244,7 @@
      "instructors": [
       "Khader Mahmoud Ahmad Rasras"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -329,7 +329,7 @@
      "instructors": [
       "Hasan Ahmad Soliman Ladadweh"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -362,7 +362,7 @@
      "instructors": [
       "Lena Mohammad Abdel-Hamid Meari"
      ],
-     "enrolled": 0,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -395,7 +395,7 @@
      "instructors": [
       "Sama Suheil Salman Dawani"
      ],
-     "enrolled": 0,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -421,7 +421,7 @@
      "instructors": [
       "Sama Suheil Salman Dawani"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -513,7 +513,7 @@
      "instructors": [
       "\"Tareqyoseef\" N. Y. Abumattar"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -546,7 +546,7 @@
      "instructors": [
       "\"Tareqyoseef\" N. Y. Abumattar"
      ],
-     "enrolled": 0,
+     "enrolled": 28,
      "capacity": null,
      "meetings": [
       {
@@ -579,7 +579,7 @@
      "instructors": [
       "Maurice F. B. Backleh"
      ],
-     "enrolled": 0,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -598,7 +598,7 @@
      "instructors": [
       "Maurice F. B. Backleh"
      ],
-     "enrolled": 0,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -624,7 +624,7 @@
      "instructors": [
       "Nedaa M. I. Awad"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -657,7 +657,7 @@
      "instructors": [
       "Nedaa M. I. Awad"
      ],
-     "enrolled": 0,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {

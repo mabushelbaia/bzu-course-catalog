@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-18T16:20:10+00:00",
+ "updated_at": "2026-12-19T19:57:50+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -223,7 +223,7 @@
      "instructors": [
       "Mohammad Tayseer Ahmad Kittaneh"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -242,7 +242,7 @@
      "instructors": [
       "Mohammad Tayseer Ahmad Kittaneh"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -287,7 +287,7 @@
      "instructors": [
       "Khalil Abdullah Mutawe' Amro"
      ],
-     "enrolled": 0,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -306,7 +306,7 @@
      "instructors": [
       "Khalil Abdullah Mutawe' Amro"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -325,7 +325,7 @@
      "instructors": [
       "Khalil Abdullah Mutawe' Amro"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -351,7 +351,7 @@
      "instructors": [
       "Ahmad Refa'T Mohammad Alnoubani"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -370,7 +370,7 @@
      "instructors": [
       "Ahmad Refa'T Mohammad Alnoubani"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -389,7 +389,7 @@
      "instructors": [
       "Ahmad Refa'T Mohammad Alnoubani"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -415,7 +415,7 @@
      "instructors": [
       "Ahmad Refa'T Mohammad Alnoubani"
      ],
-     "enrolled": 0,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -434,7 +434,7 @@
      "instructors": [
       "Ahmad Refa'T Mohammad Alnoubani"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -453,7 +453,7 @@
      "instructors": [
       "Ahmad Refa'T Mohammad Alnoubani"
      ],
-     "enrolled": 0,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -479,7 +479,7 @@
      "instructors": [
       "Mohammad Tayseer Ahmad Kittaneh"
      ],
-     "enrolled": 0,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -498,7 +498,7 @@
      "instructors": [
       "Mohammad Tayseer Ahmad Kittaneh"
      ],
-     "enrolled": 0,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -524,7 +524,7 @@
      "instructors": [
       "Mohammad Tayseer Ahmad Kittaneh"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     },
@@ -535,7 +535,7 @@
      "instructors": [
       "Ahmad Refa'T Mohammad Alnoubani"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     },
@@ -557,7 +557,7 @@
      "instructors": [
       "Mohammad Tayseer Ahmad Kittaneh"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     },
@@ -568,7 +568,7 @@
      "instructors": [
       "Mohammad Tayseer Ahmad Kittaneh"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     },
@@ -579,7 +579,7 @@
      "instructors": [
       "Abdullah Said Naji Herzallah"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     },
@@ -590,7 +590,7 @@
      "instructors": [
       "Ahmad Refa'T Mohammad Alnoubani"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     }
