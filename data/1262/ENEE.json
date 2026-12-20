@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-19T19:57:50+00:00",
+ "updated_at": "2026-12-20T09:25:09+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -48,7 +48,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 8,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -67,7 +67,7 @@
      "instructors": [
       "Nasser Abdel Jaleel Muhammad Ismail"
      ],
-     "enrolled": 4,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -105,7 +105,7 @@
      "instructors": [
       "Mohammad Jehad Mohammad A'Ta Husni Al Ju'Beh"
      ],
-     "enrolled": 17,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -124,7 +124,7 @@
      "instructors": [
       "Nasser Abdel Jaleel Muhammad Ismail"
      ],
-     "enrolled": 3,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -248,7 +248,7 @@
      "instructors": [
       "Bilal Jafar Hamed Karaki"
      ],
-     "enrolled": 5,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -274,7 +274,7 @@
      "instructors": [
       "Wasel Tahsin Ahmad Ghanem"
      ],
-     "enrolled": 2,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -300,7 +300,7 @@
      "instructors": [
       "Muhammad Sharif Mustafa Abu-Khaizaran"
      ],
-     "enrolled": 11,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -471,7 +471,7 @@
      "instructors": [
       "Jamal Othman Hosen Seyam"
      ],
-     "enrolled": 1,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -523,7 +523,7 @@
      "instructors": [
       "Qadri A. A. Mayyala"
      ],
-     "enrolled": 11,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -620,7 +620,7 @@
      "instructors": [
       "Mohammad Jehad Mohammad A'Ta Husni Al Ju'Beh"
      ],
-     "enrolled": 10,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -672,7 +672,7 @@
      "instructors": [
       "Nasser Abdel Jaleel Muhammad Ismail"
      ],
-     "enrolled": 5,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -821,7 +821,7 @@
      "instructors": [
       "Ashraf Sulieman Awad Al-Rimawi"
      ],
-     "enrolled": 16,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -972,7 +972,7 @@
      "instructors": [
       "Ali Hasan Moath Abdo"
      ],
-     "enrolled": 6,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -1103,7 +1103,7 @@
      "instructors": [
       "Bilal Nasser Abd Aljalil Ismail"
      ],
-     "enrolled": 14,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -1122,7 +1122,7 @@
      "instructors": [
       "Ashraf Sulieman Awad Al-Rimawi"
      ],
-     "enrolled": 5,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -1141,7 +1141,7 @@
      "instructors": [
       "Qadri A. A. Mayyala"
      ],
-     "enrolled": 13,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -1215,7 +1215,7 @@
      "instructors": [
       "Ashraf Sulieman Awad Al-Rimawi"
      ],
-     "enrolled": 10,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -1241,7 +1241,7 @@
      "instructors": [
       "Muhammad Sharif Mustafa Abu-Khaizaran"
      ],
-     "enrolled": 11,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -1260,7 +1260,7 @@
      "instructors": [
       "Muhammad Sharif Mustafa Abu-Khaizaran"
      ],
-     "enrolled": 11,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -1442,7 +1442,7 @@
      "instructors": [
       "Ali Hasan Moath Abdo"
      ],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -1628,7 +1628,7 @@
      "instructors": [
       "Wael A. M. Hashlamoun"
      ],
-     "enrolled": 44,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
