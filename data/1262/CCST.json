@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-20T09:25:09+00:00",
+ "updated_at": "2026-12-21T10:37:12+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -13,10 +13,10 @@
  },
  "prefix": "CCST",
  "counts": {
-  "courses": 1,
-  "sections": 1,
-  "instructors": 1,
-  "rooms": 1
+  "courses": 2,
+  "sections": 2,
+  "instructors": 2,
+  "rooms": 2
  },
  "courses": [
   {
@@ -39,6 +39,32 @@
        "start": "14:00",
        "end": "16:50",
        "room": "A.Shaheen212",
+       "building": "A.Shaheen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "CCST7360",
+   "prefix": "CCST",
+   "name": "NATIONALISM, STATE, AND IDENTITY POLITICS",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Abdulrahim M. A. Al Shaikh",
+     "instructors": [
+      "Abdulrahim M. A. Al Shaikh"
+     ],
+     "enrolled": 1,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "R",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "A.Shaheen062",
        "building": "A.Shaheen"
       }
      ]

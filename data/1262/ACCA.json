@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-19T19:57:50+00:00",
+ "updated_at": "2026-12-21T10:37:12+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Zeyad Fawaz Fouzi Munawer"
      ],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -83,7 +83,7 @@
      "instructors": [
       "Hind Mohammad Bashir Helmi Almohtasib"
      ],
-     "enrolled": 4,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -109,7 +109,7 @@
      "instructors": [
       "Saher Mohammad Abdallah Aqel"
      ],
-     "enrolled": 7,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {

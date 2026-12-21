@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-20T09:25:09+00:00",
+ "updated_at": "2026-12-21T10:37:12+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Fairouz Sa'Eed Mouhamed Darwish"
      ],
-     "enrolled": 80,
+     "enrolled": 81,
      "capacity": null,
      "meetings": [
       {
@@ -83,7 +83,7 @@
      "instructors": [
       "Seri Mohammad Jamil Khalil Ghanem"
      ],
-     "enrolled": 81,
+     "enrolled": 83,
      "capacity": null,
      "meetings": [
       {
@@ -142,7 +142,7 @@
      "instructors": [
       "Osama M. Y. Sanadaah"
      ],
-     "enrolled": 11,
+     "enrolled": 37,
      "capacity": null,
      "meetings": [
       {
@@ -208,7 +208,7 @@
      "instructors": [
       "Sajed Y. M. Sharif"
      ],
-     "enrolled": 4,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -234,7 +234,7 @@
      "instructors": [
       "Sajed Y. M. Sharif"
      ],
-     "enrolled": 2,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -267,7 +267,7 @@
      "instructors": [
       "Seri Mohammad Jamil Khalil Ghanem"
      ],
-     "enrolled": 25,
+     "enrolled": 38,
      "capacity": null,
      "meetings": [
       {
@@ -293,7 +293,7 @@
      "instructors": [
       "Seri Mohammad Jamil Khalil Ghanem"
      ],
-     "enrolled": 15,
+     "enrolled": 28,
      "capacity": null,
      "meetings": [
       {
@@ -326,7 +326,7 @@
      "instructors": [
       "Alaa Mohammad Fares Hamad"
      ],
-     "enrolled": 1,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -352,7 +352,7 @@
      "instructors": [
       "Alaa Mohammad Fares Hamad"
      ],
-     "enrolled": 3,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -385,7 +385,7 @@
      "instructors": [
       "Osama M. Y. Sanadaah"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -444,7 +444,7 @@
      "instructors": [
       "Bayan M. M. Arqawi"
      ],
-     "enrolled": 7,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -470,7 +470,7 @@
      "instructors": [
       "Bayan M. M. Arqawi"
      ],
-     "enrolled": 2,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -503,7 +503,7 @@
      "instructors": [
       "Katya N. M. Hussary"
      ],
-     "enrolled": 3,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -529,7 +529,7 @@
      "instructors": [
       "Katya N. M. Hussary"
      ],
-     "enrolled": 2,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -588,7 +588,7 @@
      "instructors": [
       "Diyama Khaled Khamees Abu Laban"
      ],
-     "enrolled": 5,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -621,7 +621,7 @@
      "instructors": [
       "Seri Mohammad Jamil Khalil Ghanem"
      ],
-     "enrolled": 10,
+     "enrolled": 23,
      "capacity": null,
      "meetings": [
       {
@@ -654,7 +654,7 @@
      "instructors": [
       "Katya N. M. Hussary"
      ],
-     "enrolled": 3,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -680,7 +680,7 @@
      "instructors": [
       "Katya N. M. Hussary"
      ],
-     "enrolled": 1,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -713,7 +713,7 @@
      "instructors": [
       "Jawana Abed Al-Hadi Odeh Awwad"
      ],
-     "enrolled": 2,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -739,7 +739,7 @@
      "instructors": [
       "Jawana Abed Al-Hadi Odeh Awwad"
      ],
-     "enrolled": 2,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -772,7 +772,7 @@
      "instructors": [
       "Bayan M. M. Arqawi"
      ],
-     "enrolled": 12,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -798,7 +798,7 @@
      "instructors": [
       "Fairouz Sa'Eed Mouhamed Darwish"
      ],
-     "enrolled": 3,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -831,7 +831,7 @@
      "instructors": [
       "Seri Mohammad Jamil Khalil Ghanem"
      ],
-     "enrolled": 15,
+     "enrolled": 37,
      "capacity": null,
      "meetings": [
       {
@@ -864,7 +864,7 @@
      "instructors": [
       "Bayan M. M. Arqawi"
      ],
-     "enrolled": 1,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -897,7 +897,7 @@
      "instructors": [
       "Fairouz Sa'Eed Mouhamed Darwish"
      ],
-     "enrolled": 3,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -930,7 +930,7 @@
      "instructors": [
       "Habib I. H. Hinn"
      ],
-     "enrolled": 11,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -949,7 +949,7 @@
      "instructors": [
       "Habib I. H. Hinn"
      ],
-     "enrolled": 13,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -968,7 +968,7 @@
      "instructors": [
       "Monther Mohammad Mifleh Nijim"
      ],
-     "enrolled": 6,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -1001,7 +1001,7 @@
      "instructors": [
       "Habib I. H. Hinn"
      ],
-     "enrolled": 10,
+     "enrolled": 13,
      "capacity": null,
      "meetings": []
     }

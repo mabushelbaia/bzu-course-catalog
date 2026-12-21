@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-20T09:25:09+00:00",
+ "updated_at": "2026-12-21T10:37:12+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Mohammed Aqel Mohammed Halsa"
      ],
-     "enrolled": 9,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -57,7 +57,7 @@
      "instructors": [
       "Jalal Abed Alruhman Musa Rommaneh"
      ],
-     "enrolled": 15,
+     "enrolled": 25,
      "capacity": null,
      "meetings": [
       {
@@ -83,7 +83,7 @@
      "instructors": [
       "Mohammed Aqel Mohammed Halsa"
      ],
-     "enrolled": 7,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -109,7 +109,7 @@
      "instructors": [
       "Jalal Abed Alruhman Musa Rommaneh"
      ],
-     "enrolled": 6,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -142,7 +142,7 @@
      "instructors": [
       "Mohammed Aqel Mohammed Halsa"
      ],
-     "enrolled": 3,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {

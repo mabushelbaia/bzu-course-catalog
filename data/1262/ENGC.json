@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-20T09:25:09+00:00",
+ "updated_at": "2026-12-21T10:37:12+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -15,7 +15,7 @@
  "counts": {
   "courses": 8,
   "sections": 88,
-  "instructors": 19,
+  "instructors": 20,
   "rooms": 25
  },
  "courses": [
@@ -162,8 +162,10 @@
     {
      "type": "Lecture",
      "number": "3",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Mohamed Kamel Ahmad Ishnaiwer",
+     "instructors": [
+      "Mohamed Kamel Ahmad Ishnaiwer"
+     ],
      "enrolled": 30,
      "capacity": null,
      "meetings": [
@@ -268,7 +270,7 @@
      "instructors": [
       "Haya Abdulrahman Abdulrahman Abuhussein"
      ],
-     "enrolled": 31,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -368,7 +370,7 @@
      "instructors": [
       "Tagreed Bajes Butros Abed"
      ],
-     "enrolled": 24,
+     "enrolled": 25,
      "capacity": null,
      "meetings": [
       {
@@ -468,10 +470,8 @@
     {
      "type": "Lecture",
      "number": "15",
-     "instructor": "Mohamad Ibrahim Khalil Abu Thaher",
-     "instructors": [
-      "Mohamad Ibrahim Khalil Abu Thaher"
-     ],
+     "instructor": null,
+     "instructors": [],
      "enrolled": 30,
      "capacity": null,
      "meetings": [
@@ -496,7 +496,7 @@
      "number": "16",
      "instructor": null,
      "instructors": [],
-     "enrolled": 16,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -854,7 +854,7 @@
      "instructors": [
       "Rabah Fahed Ahmad 'A.Ahmad'"
      ],
-     "enrolled": 29,
+     "enrolled": 28,
      "capacity": null,
      "meetings": [
       {
@@ -906,7 +906,7 @@
      "instructors": [
       "Faten Mohamad Abdoulah Khalaf"
      ],
-     "enrolled": 27,
+     "enrolled": 28,
      "capacity": null,
      "meetings": [
       {
@@ -928,9 +928,9 @@
     {
      "type": "Lecture",
      "number": "33",
-     "instructor": "Ahmad Shukri Ahmad Shayeb",
+     "instructor": "Nariman Mohammad Hasan Morrar",
      "instructors": [
-      "Ahmad Shukri Ahmad Shayeb"
+      "Nariman Mohammad Hasan Morrar"
      ],
      "enrolled": 31,
      "capacity": null,
@@ -1080,8 +1080,10 @@
     {
      "type": "Lecture",
      "number": "39",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Mohamed Kamel Ahmad Ishnaiwer",
+     "instructors": [
+      "Mohamed Kamel Ahmad Ishnaiwer"
+     ],
      "enrolled": 30,
      "capacity": null,
      "meetings": [
@@ -1232,10 +1234,8 @@
     {
      "type": "Lecture",
      "number": "45",
-     "instructor": "Rula Tony Jabra Yousef",
-     "instructors": [
-      "Rula Tony Jabra Yousef"
-     ],
+     "instructor": null,
+     "instructors": [],
      "enrolled": 30,
      "capacity": null,
      "meetings": [
@@ -1258,8 +1258,10 @@
     {
      "type": "Lecture",
      "number": "46",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Ahmad Shukri Ahmad Shayeb",
+     "instructors": [
+      "Ahmad Shukri Ahmad Shayeb"
+     ],
      "enrolled": 35,
      "capacity": null,
      "meetings": [
@@ -1389,8 +1391,10 @@
     {
      "type": "Lecture",
      "number": "2",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Nadim M. Y. Ihshaish",
+     "instructors": [
+      "Nadim M. Y. Ihshaish"
+     ],
      "enrolled": 30,
      "capacity": null,
      "meetings": [
@@ -1413,11 +1417,11 @@
     {
      "type": "Lecture",
      "number": "3",
-     "instructor": "Fatima Yacoub Jum'Ah Qarash",
+     "instructor": "Nariman Mohammad Hasan Morrar",
      "instructors": [
-      "Fatima Yacoub Jum'Ah Qarash"
+      "Nariman Mohammad Hasan Morrar"
      ],
-     "enrolled": 25,
+     "enrolled": 27,
      "capacity": null,
      "meetings": [
       {
@@ -1545,7 +1549,7 @@
      "instructors": [
       "Fatima Yacoub Jum'Ah Qarash"
      ],
-     "enrolled": 27,
+     "enrolled": 29,
      "capacity": null,
      "meetings": [
       {
@@ -1571,7 +1575,7 @@
      "instructors": [
       "Faten Mohamad Abdoulah Khalaf"
      ],
-     "enrolled": 19,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -1597,7 +1601,7 @@
      "instructors": [
       "Rania Mohammad Nu'Man Qassrawi"
      ],
-     "enrolled": 29,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -1671,9 +1675,9 @@
     {
      "type": "Lecture",
      "number": "13",
-     "instructor": "Nariman Mohammad Hasan Morrar",
+     "instructor": "Fatima Yacoub Jum'Ah Qarash",
      "instructors": [
-      "Nariman Mohammad Hasan Morrar"
+      "Fatima Yacoub Jum'Ah Qarash"
      ],
      "enrolled": 30,
      "capacity": null,
@@ -1701,7 +1705,7 @@
      "instructors": [
       "Suzan Musa Asad Shehada"
      ],
-     "enrolled": 29,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -1749,9 +1753,9 @@
     {
      "type": "Lecture",
      "number": "16",
-     "instructor": "Nariman Mohammad Hasan Morrar",
+     "instructor": "Tagreed Bajes Butros Abed",
      "instructors": [
-      "Nariman Mohammad Hasan Morrar"
+      "Tagreed Bajes Butros Abed"
      ],
      "enrolled": 31,
      "capacity": null,
@@ -1827,9 +1831,9 @@
     {
      "type": "Lecture",
      "number": "19",
-     "instructor": "Tagreed Bajes Butros Abed",
+     "instructor": "Nariman Mohammad Hasan Morrar",
      "instructors": [
-      "Tagreed Bajes Butros Abed"
+      "Nariman Mohammad Hasan Morrar"
      ],
      "enrolled": 35,
      "capacity": null,
@@ -1857,7 +1861,7 @@
      "instructors": [
       "Ruba Abdul_Latif Mustafa Khalaf"
      ],
-     "enrolled": 29,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -1959,7 +1963,7 @@
      "number": "24",
      "instructor": null,
      "instructors": [],
-     "enrolled": 17,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -2160,7 +2164,7 @@
      "instructors": [
       "Adnan Ibrahim Abdallah Abuayyash"
      ],
-     "enrolled": 2,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -2295,7 +2299,7 @@
      "instructors": [
       "Ruba Abdul_Latif Mustafa Khalaf"
      ],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -2321,7 +2325,7 @@
      "instructors": [
       "Rania Mohammad Nu'Man Qassrawi"
      ],
-     "enrolled": 3,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {

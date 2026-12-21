@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-20T09:25:09+00:00",
+ "updated_at": "2026-12-21T10:37:12+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -77,7 +77,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 10,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -127,7 +127,7 @@
      "instructors": [
       "Muna Mohammad Ahmad Ibayyeh"
      ],
-     "enrolled": 3,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -177,7 +177,7 @@
      "number": "9",
      "instructor": null,
      "instructors": [],
-     "enrolled": 1,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -201,7 +201,7 @@
      "number": "10",
      "instructor": null,
      "instructors": [],
-     "enrolled": 16,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -249,7 +249,7 @@
      "number": "12",
      "instructor": null,
      "instructors": [],
-     "enrolled": 3,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -282,7 +282,7 @@
      "instructors": [
       "Bissan Mohammed Ahmed Abu-Zaid"
      ],
-     "enrolled": 12,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -320,7 +320,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 3,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -353,7 +353,7 @@
      "instructors": [
       "Dalia M. A. Afifi"
      ],
-     "enrolled": 3,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -386,7 +386,7 @@
      "instructors": [
       "Basma Fawzi Ali El Omari"
      ],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -426,7 +426,7 @@
      "instructors": [
       "Muna Mohammad Ahmad Ibayyeh"
      ],
-     "enrolled": 2,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -452,7 +452,7 @@
      "instructors": [
       "Bissan Mohammed Ahmed Abu-Zaid"
      ],
-     "enrolled": 3,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -485,7 +485,7 @@
      "instructors": [
       "Dalia M. A. Afifi"
      ],
-     "enrolled": 2,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -518,7 +518,7 @@
      "instructors": [
       "Basma Fawzi Ali El Omari"
      ],
-     "enrolled": 3,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -570,7 +570,7 @@
      "instructors": [
       "Bissan Mohammed Ahmed Abu-Zaid"
      ],
-     "enrolled": 4,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {

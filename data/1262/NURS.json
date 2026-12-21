@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-20T09:25:09+00:00",
+ "updated_at": "2026-12-21T10:37:12+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -50,7 +50,7 @@
      "instructors": [
       "Sahar Jamal Abed El Aziz Hassan"
      ],
-     "enrolled": 36,
+     "enrolled": 37,
      "capacity": null,
      "meetings": [
       {
@@ -76,7 +76,7 @@
      "instructors": [
       "Hatem Khalaf Mohammed Idais Manasrah"
      ],
-     "enrolled": 36,
+     "enrolled": 37,
      "capacity": null,
      "meetings": [
       {
@@ -121,7 +121,7 @@
      "instructors": [
       "Areefa Afif Musbah Abukaresh"
      ],
-     "enrolled": 16,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -232,7 +232,7 @@
      "instructors": [
       "Ahmed A. R. Twam"
      ],
-     "enrolled": 37,
+     "enrolled": 38,
      "capacity": null,
      "meetings": [
       {
@@ -310,7 +310,7 @@
      "instructors": [
       "Ahmed A. R. Twam"
      ],
-     "enrolled": 38,
+     "enrolled": 39,
      "capacity": null,
      "meetings": [
       {
@@ -399,7 +399,7 @@
      "number": "4",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     },
@@ -498,7 +498,7 @@
      "instructors": [
       "Hatem Khalaf Mohammed Idais Manasrah"
      ],
-     "enrolled": 15,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -517,7 +517,7 @@
      "instructors": [
       "Hatem Khalaf Mohammed Idais Manasrah"
      ],
-     "enrolled": 13,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -536,7 +536,7 @@
      "instructors": [
       "Khalid Samer Ahmad Yaseen"
      ],
-     "enrolled": 31,
+     "enrolled": 39,
      "capacity": null,
      "meetings": [
       {
@@ -555,7 +555,7 @@
      "instructors": [
       "Ahmed A. R. Twam"
      ],
-     "enrolled": 19,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -581,7 +581,7 @@
      "instructors": [
       "Lina Yaser Jalal El_Khairy"
      ],
-     "enrolled": 7,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -600,7 +600,7 @@
      "instructors": [
       "Lina Yaser Jalal El_Khairy"
      ],
-     "enrolled": 1,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -624,7 +624,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -641,7 +641,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 5,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -667,7 +667,7 @@
      "instructors": [
       "Mutaz Mohammed Mohammed Jamil Dredei"
      ],
-     "enrolled": 5,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -726,7 +726,7 @@
      "instructors": [
       "Lina Yaser Jalal El_Khairy"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -752,7 +752,7 @@
      "instructors": [
       "Lina Yaser Jalal El_Khairy"
      ],
-     "enrolled": 3,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -778,7 +778,7 @@
      "instructors": [
       "Lina Yaser Jalal El_Khairy"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -811,7 +811,7 @@
      "instructors": [
       "Omar Hasan Abdulghani Almahmoud"
      ],
-     "enrolled": 0,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -837,7 +837,7 @@
      "instructors": [
       "Lina Yaser Jalal El_Khairy"
      ],
-     "enrolled": 2,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -861,7 +861,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 6,
      "capacity": null,
      "meetings": []
     },
@@ -870,7 +870,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": []
     },
@@ -915,7 +915,7 @@
      "instructors": [
       "Imad Tawfiq Mohammad Asmar"
      ],
-     "enrolled": 0,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -939,7 +939,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 6,
      "capacity": null,
      "meetings": []
     },
@@ -948,7 +948,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 5,
      "capacity": null,
      "meetings": []
     },
@@ -991,7 +991,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 3,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -1010,7 +1010,7 @@
      "instructors": [
       "Khalid Samer Ahmad Yaseen"
      ],
-     "enrolled": 31,
+     "enrolled": 32,
      "capacity": null,
      "meetings": [
       {
@@ -1036,7 +1036,7 @@
      "instructors": [
       "Omar Hasan Abdulghani Almahmoud"
      ],
-     "enrolled": 0,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -1144,7 +1144,7 @@
      "instructors": [
       "Khalid Samer Ahmad Yaseen"
      ],
-     "enrolled": 3,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -1186,7 +1186,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     },
@@ -1195,7 +1195,7 @@
      "number": "4",
      "instructor": null,
      "instructors": [],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     }
@@ -1233,7 +1233,7 @@
      "instructors": [
       "Khalid Samer Ahmad Yaseen"
      ],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     },
@@ -1273,7 +1273,7 @@
      "instructors": [
       "Mutaz Mohammed Mohammed Jamil Dredei"
      ],
-     "enrolled": 18,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -1306,7 +1306,7 @@
      "instructors": [
       "Khalid Samer Ahmad Yaseen"
      ],
-     "enrolled": 20,
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -1339,7 +1339,7 @@
      "instructors": [
       "Mutaz Mohammed Mohammed Jamil Dredei"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {

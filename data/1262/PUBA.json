@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-19T19:57:50+00:00",
+ "updated_at": "2026-12-21T10:37:12+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -363,7 +363,7 @@
      "instructors": [
       "Abdelrahman Naser Ali Hamarsha"
      ],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -382,7 +382,7 @@
      "instructors": [
       "Ahmad So'Ud Salim Hamo"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -401,7 +401,7 @@
      "instructors": [
       "Abdelrahman Naser Ali Hamarsha"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -427,7 +427,7 @@
      "instructors": [
       "Mayyada Ismae'L Hasan Badawi"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -453,7 +453,7 @@
      "instructors": [
       "Mayyada Ismae'L Hasan Badawi"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -543,7 +543,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 5,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -576,7 +576,7 @@
      "instructors": [
       "Ayman Elias Yousef Zaru"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -602,7 +602,7 @@
      "instructors": [
       "Omar Mohammad As'Ad Rahal"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -635,7 +635,7 @@
      "instructors": [
       "Mohammad Wajeeh Mohammad Hanini"
      ],
-     "enrolled": 3,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -661,7 +661,7 @@
      "instructors": [
       "Mohammad Wajeeh Mohammad Hanini"
      ],
-     "enrolled": 4,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -692,7 +692,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 4,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -725,7 +725,7 @@
      "instructors": [
       "Jehad Yousif Abd-Alrahman Alayasa"
      ],
-     "enrolled": 2,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -758,7 +758,7 @@
      "instructors": [
       "Farid Mohammad Farid Irshaid"
      ],
-     "enrolled": 4,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -791,7 +791,7 @@
      "instructors": [
       "Ayman Elias Yousef Zaru"
      ],
-     "enrolled": 4,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -824,7 +824,7 @@
      "instructors": [
       "Nour Hatem Ahmad Mattour"
      ],
-     "enrolled": 4,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -850,7 +850,7 @@
      "instructors": [
       "Nour Hatem Ahmad Mattour"
      ],
-     "enrolled": 3,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -883,7 +883,7 @@
      "instructors": [
       "Nour Hatem Ahmad Mattour"
      ],
-     "enrolled": 0,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -916,7 +916,7 @@
      "instructors": [
       "Ayman Elias Yousef Zaru"
      ],
-     "enrolled": 1,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -942,7 +942,7 @@
      "instructors": [
       "Mohammed Abdel-Qader Mohammed Abu Zayed/Qoud"
      ],
-     "enrolled": 1,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -975,7 +975,7 @@
      "instructors": [
       "Mohammed Abdel-Qader Mohammed Abu Zayed/Qoud"
      ],
-     "enrolled": 3,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -1001,7 +1001,7 @@
      "instructors": [
       "Nasser M. R. Shaikhali"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -1034,7 +1034,7 @@
      "instructors": [
       "Nour Hatem Ahmad Mattour"
      ],
-     "enrolled": 18,
+     "enrolled": 39,
      "capacity": null,
      "meetings": [
       {
@@ -1067,7 +1067,7 @@
      "instructors": [
       "Abeer Sufyan Abdeqader Musleh"
      ],
-     "enrolled": 6,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -1093,7 +1093,7 @@
      "instructors": [
       "Abeer Sufyan Abdeqader Musleh"
      ],
-     "enrolled": 1,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -1126,7 +1126,7 @@
      "instructors": [
       "Mohammad Wajeeh Mohammad Hanini"
      ],
-     "enrolled": 12,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -1157,7 +1157,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 20,
+     "enrolled": 34,
      "capacity": null,
      "meetings": [
       {
@@ -1190,7 +1190,7 @@
      "instructors": [
       "Farid Mohammad Farid Irshaid"
      ],
-     "enrolled": 3,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -1216,7 +1216,7 @@
      "instructors": [
       "Farid Mohammad Farid Irshaid"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -1249,7 +1249,7 @@
      "instructors": [
       "Ayman Elias Yousef Zaru"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -1282,7 +1282,7 @@
      "instructors": [
       "Mohammed Abdel-Qader Mohammed Abu Zayed/Qoud"
      ],
-     "enrolled": 10,
+     "enrolled": 31,
      "capacity": null,
      "meetings": [
       {
@@ -1334,7 +1334,7 @@
      "instructors": [
       "Ismail Salama Ismail Iriqat"
      ],
-     "enrolled": 17,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -1353,7 +1353,7 @@
      "instructors": [
       "Jehad Yousif Abd-Alrahman Alayasa"
      ],
-     "enrolled": 6,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -1372,7 +1372,7 @@
      "instructors": [
       "Mohammed Abdel-Qader Mohammed Abu Zayed/Qoud"
      ],
-     "enrolled": 4,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {

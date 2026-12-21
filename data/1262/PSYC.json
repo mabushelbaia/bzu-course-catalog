@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-20T09:25:09+00:00",
+ "updated_at": "2026-12-21T10:37:12+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -16,7 +16,7 @@
   "courses": 16,
   "sections": 22,
   "instructors": 9,
-  "rooms": 15
+  "rooms": 17
  },
  "courses": [
   {
@@ -62,7 +62,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 32,
+     "enrolled": 33,
      "capacity": null,
      "meetings": [
       {
@@ -95,7 +95,7 @@
      "instructors": [
       "Maurice F. B. Backleh"
      ],
-     "enrolled": 42,
+     "enrolled": 43,
      "capacity": null,
      "meetings": [
       {
@@ -121,7 +121,7 @@
      "instructors": [
       "Maurice F. B. Backleh"
      ],
-     "enrolled": 1,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -185,7 +185,7 @@
      "instructors": [
       "Fardous Mohammad Hussien Salameh"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -211,7 +211,7 @@
      "instructors": [
       "Fardous Mohammad Hussien Salameh"
      ],
-     "enrolled": 1,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -244,7 +244,7 @@
      "instructors": [
       "Khader Mahmoud Ahmad Rasras"
      ],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -270,7 +270,7 @@
      "instructors": [
       "Khader Mahmoud Ahmad Rasras"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -310,15 +310,15 @@
        "day": "S",
        "start": "09:30",
        "end": "10:50",
-       "room": "Bahrain321",
-       "building": "Bahrain"
+       "room": "Bamieh201",
+       "building": "Bamieh"
       },
       {
        "day": "M",
        "start": "09:30",
        "end": "10:50",
-       "room": "Bahrain321",
-       "building": "Bahrain"
+       "room": "Bamieh201",
+       "building": "Bamieh"
       }
      ]
     },
@@ -329,7 +329,7 @@
      "instructors": [
       "Hasan Ahmad Soliman Ladadweh"
      ],
-     "enrolled": 1,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -362,7 +362,7 @@
      "instructors": [
       "Lena Mohammad Abdel-Hamid Meari"
      ],
-     "enrolled": 9,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -395,7 +395,7 @@
      "instructors": [
       "Sama Suheil Salman Dawani"
      ],
-     "enrolled": 9,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -421,22 +421,22 @@
      "instructors": [
       "Sama Suheil Salman Dawani"
      ],
-     "enrolled": 2,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
        "day": "T",
        "start": "14:00",
        "end": "15:20",
-       "room": "Khoury010",
-       "building": "Khoury"
+       "room": "Bahrain221",
+       "building": "Bahrain"
       },
       {
        "day": "R",
        "start": "14:00",
        "end": "15:20",
-       "room": "Khoury010",
-       "building": "Khoury"
+       "room": "Bahrain221",
+       "building": "Bahrain"
       }
      ]
     }
@@ -454,22 +454,22 @@
      "instructors": [
       "Nedaa M. I. Awad"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
-      {
-       "day": "T",
-       "start": "11:00",
-       "end": "12:20",
-       "room": "Khoury005",
-       "building": "Khoury"
-      },
       {
        "day": "W",
        "start": "11:00",
        "end": "12:20",
-       "room": "Khoury005",
-       "building": "Khoury"
+       "room": "Al-Juraysi021",
+       "building": null
+      },
+      {
+       "day": "R",
+       "start": "11:00",
+       "end": "12:20",
+       "room": "Al-Juraysi021",
+       "building": null
       }
      ]
     }
@@ -487,7 +487,7 @@
      "instructors": [
       "Najla A. I. Atamnah"
      ],
-     "enrolled": 0,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -513,7 +513,7 @@
      "instructors": [
       "\"Tareqyoseef\" N. Y. Abumattar"
      ],
-     "enrolled": 4,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -546,7 +546,7 @@
      "instructors": [
       "\"Tareqyoseef\" N. Y. Abumattar"
      ],
-     "enrolled": 29,
+     "enrolled": 44,
      "capacity": null,
      "meetings": [
       {
@@ -598,15 +598,15 @@
      "instructors": [
       "Maurice F. B. Backleh"
      ],
-     "enrolled": 13,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
        "day": "S",
        "start": "14:00",
        "end": "16:50",
-       "room": "Khoury005",
-       "building": "Khoury"
+       "room": "A.Shaheen116",
+       "building": "A.Shaheen"
       }
      ]
     }
@@ -624,7 +624,7 @@
      "instructors": [
       "Nedaa M. I. Awad"
      ],
-     "enrolled": 2,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -657,22 +657,22 @@
      "instructors": [
       "Nedaa M. I. Awad"
      ],
-     "enrolled": 9,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
-       "day": "T",
-       "start": "08:00",
-       "end": "09:20",
-       "room": "Bahrain221",
-       "building": "Bahrain"
+       "day": "W",
+       "start": "09:30",
+       "end": "10:50",
+       "room": "ALSADIK304",
+       "building": "ALSADIK"
       },
       {
        "day": "R",
-       "start": "08:00",
-       "end": "09:20",
-       "room": "Bahrain221",
-       "building": "Bahrain"
+       "start": "09:30",
+       "end": "10:50",
+       "room": "ALSADIK304",
+       "building": "ALSADIK"
       }
      ]
     }

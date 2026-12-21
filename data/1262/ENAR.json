@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-20T09:25:09+00:00",
+ "updated_at": "2026-12-21T10:37:12+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -50,7 +50,7 @@
      "instructors": [
       "Ibrahim Mohammad Sa'Id Ibrahim Al-Hindi"
      ],
-     "enrolled": 42,
+     "enrolled": 44,
      "capacity": null,
      "meetings": [
       {
@@ -225,7 +225,7 @@
      "instructors": [
       "Omar A. O. Qawasma"
      ],
-     "enrolled": 7,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -251,7 +251,7 @@
      "instructors": [
       "Omar A. O. Qawasma"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -277,7 +277,7 @@
      "instructors": [
       "Amir Z. J. Abu Aisheh"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -301,7 +301,7 @@
      "number": "4",
      "instructor": null,
      "instructors": [],
-     "enrolled": 1,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -327,7 +327,7 @@
      "instructors": [
       "Hala Najeeb Ahmad Thalji"
      ],
-     "enrolled": 2,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -379,7 +379,7 @@
      "instructors": [
       "Ibrahim Mohammad Sa'Id Ibrahim Al-Hindi"
      ],
-     "enrolled": 6,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -405,7 +405,7 @@
      "instructors": [
       "Mohammed N. A. Abualrob"
      ],
-     "enrolled": 11,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -443,7 +443,7 @@
      "instructors": [
       "Mohammed N. A. Abualrob"
      ],
-     "enrolled": 10,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -469,7 +469,7 @@
      "instructors": [
       "Bailasan Walid Masoud Abualsoud"
      ],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -495,7 +495,7 @@
      "instructors": [
       "Lara-Marian Rizek Naji Makhoul"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -521,7 +521,7 @@
      "instructors": [
       "Meral G. K. Abuaita"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -580,7 +580,7 @@
      "instructors": [
       "Mohammad R. M. Jawabreh"
      ],
-     "enrolled": 8,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -599,13 +599,13 @@
      "instructors": [
       "Mohammad R. M. Jawabreh"
      ],
-     "enrolled": 1,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
        "day": "S",
-       "start": "10:00",
-       "end": "11:50",
+       "start": "14:00",
+       "end": "15:50",
        "room": "Aggad411",
        "building": "Aggad"
       }
@@ -637,7 +637,7 @@
      "instructors": [
       "Shireen B. A. Alqade"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -656,15 +656,15 @@
      "instructors": [
       "Rula M. S. Elkhalili"
      ],
-     "enrolled": 1,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
        "day": "W",
        "start": "08:00",
        "end": "10:50",
-       "room": null,
-       "building": null
+       "room": "Aggad245",
+       "building": "Aggad"
       }
      ]
     },
@@ -673,7 +673,7 @@
      "number": "4",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -718,7 +718,7 @@
      "instructors": [
       "Bailasan Walid Masoud Abualsoud"
      ],
-     "enrolled": 17,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -737,7 +737,7 @@
      "instructors": [
       "Sara O. I. Khasib"
      ],
-     "enrolled": 3,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -763,7 +763,7 @@
      "instructors": [
       "Mohammed N. A. Abualrob"
      ],
-     "enrolled": 9,
+     "enrolled": 25,
      "capacity": null,
      "meetings": [
       {
@@ -789,7 +789,7 @@
      "instructors": [
       "Rula M. S. Elkhalili"
      ],
-     "enrolled": 2,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -815,7 +815,7 @@
      "instructors": [
       "Muain Abedl Aziz Qasem Jawabrah"
      ],
-     "enrolled": 2,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -841,7 +841,7 @@
      "instructors": [
       "Sara O. I. Khasib"
      ],
-     "enrolled": 2,
+     "enrolled": 25,
      "capacity": null,
      "meetings": [
       {
@@ -874,7 +874,7 @@
      "instructors": [
       "Samer R. H. Wanan"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -900,7 +900,7 @@
      "instructors": [
       "Lara-Marian Rizek Naji Makhoul"
      ],
-     "enrolled": 2,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -926,7 +926,7 @@
      "instructors": [
       "Samer R. H. Wanan"
      ],
-     "enrolled": 1,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -952,7 +952,7 @@
      "instructors": [
       "Meral G. K. Abuaita"
      ],
-     "enrolled": 1,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -985,7 +985,7 @@
      "instructors": [
       "Manal Ahmad Mohammad Al Bishawi"
      ],
-     "enrolled": 8,
+     "enrolled": 25,
      "capacity": null,
      "meetings": [
       {
@@ -1004,7 +1004,7 @@
      "instructors": [
       "Manal Ahmad Mohammad Al Bishawi"
      ],
-     "enrolled": 12,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -1023,7 +1023,7 @@
      "instructors": [
       "Mohammad R. M. Jawabreh"
      ],
-     "enrolled": 4,
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -1049,7 +1049,7 @@
      "instructors": [
       "Muain Abedl Aziz Qasem Jawabrah"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -1075,7 +1075,7 @@
      "instructors": [
       "Sara O. I. Khasib"
      ],
-     "enrolled": 6,
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -1101,7 +1101,7 @@
      "instructors": [
       "Manal Ahmad Mohammad Al Bishawi"
      ],
-     "enrolled": 10,
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -1134,7 +1134,7 @@
      "instructors": [
       "May Sami Ahmad Sayrafi"
      ],
-     "enrolled": 13,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -1191,8 +1191,8 @@
      "meetings": [
       {
        "day": "S",
-       "start": "13:00",
-       "end": "13:50",
+       "start": "12:00",
+       "end": "12:50",
        "room": "Aggad425",
        "building": "Aggad"
       }
@@ -1453,7 +1453,7 @@
        "day": "W",
        "start": "08:00",
        "end": "10:50",
-       "room": "Aggad245",
+       "room": "Aggad515",
        "building": "Aggad"
       }
      ]

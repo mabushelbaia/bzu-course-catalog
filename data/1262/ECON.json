@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-20T09:25:09+00:00",
+ "updated_at": "2026-12-21T10:37:12+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -13,10 +13,10 @@
  },
  "prefix": "ECON",
  "counts": {
-  "courses": 19,
-  "sections": 40,
-  "instructors": 11,
-  "rooms": 23
+  "courses": 20,
+  "sections": 41,
+  "instructors": 12,
+  "rooms": 21
  },
  "courses": [
   {
@@ -31,7 +31,7 @@
      "instructors": [
       "Shireen Mustafa Kamel Al Basha"
      ],
-     "enrolled": 100,
+     "enrolled": 101,
      "capacity": null,
      "meetings": [
       {
@@ -83,7 +83,7 @@
      "instructors": [
       "Sana' Jamil Abdallah Atari"
      ],
-     "enrolled": 89,
+     "enrolled": 90,
      "capacity": null,
      "meetings": [
       {
@@ -109,7 +109,7 @@
      "instructors": [
       "Mohammad Nassar Ahmad Amreyeh"
      ],
-     "enrolled": 1,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -140,7 +140,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 60,
+     "enrolled": 64,
      "capacity": null,
      "meetings": [
       {
@@ -166,7 +166,7 @@
      "instructors": [
       "Samia Mahmoud Ahmad Al-Botmeh"
      ],
-     "enrolled": 51,
+     "enrolled": 61,
      "capacity": null,
      "meetings": [
       {
@@ -192,7 +192,7 @@
      "instructors": [
       "Yasser Mahmoud Abdul Rahim Abu Hijleh"
      ],
-     "enrolled": 5,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -225,7 +225,7 @@
      "instructors": [
       "Yasser Mahmoud Abdul Rahim Abu Hijleh"
      ],
-     "enrolled": 23,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -258,7 +258,7 @@
      "instructors": [
       "Shireen Mustafa Kamel Al Basha"
      ],
-     "enrolled": 3,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -291,7 +291,7 @@
      "instructors": [
       "Najibeh Mohammad Saleh Morar"
      ],
-     "enrolled": 24,
+     "enrolled": 25,
      "capacity": null,
      "meetings": [
       {
@@ -315,7 +315,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -341,21 +341,21 @@
      "instructors": [
       "Samia Mahmoud Ahmad Al-Botmeh"
      ],
-     "enrolled": 0,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
        "day": "T",
        "start": "12:30",
        "end": "13:50",
-       "room": "Al-Juraysi023",
+       "room": "Al-Juraysi123",
        "building": null
       },
       {
        "day": "R",
        "start": "12:30",
        "end": "13:50",
-       "room": "Al-Juraysi023",
+       "room": "Al-Juraysi123",
        "building": null
       }
      ]
@@ -367,7 +367,7 @@
      "instructors": [
       "Mahmoud Othman Yousef Khaseeb"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -393,7 +393,7 @@
      "instructors": [
       "Mahmoud Othman Yousef Khaseeb"
      ],
-     "enrolled": 1,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -419,7 +419,7 @@
      "instructors": [
       "Ijtiead A. H. Abu Thabet"
      ],
-     "enrolled": 3,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -445,7 +445,7 @@
      "instructors": [
       "Ijtiead A. H. Abu Thabet"
      ],
-     "enrolled": 2,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -471,7 +471,7 @@
      "instructors": [
       "Sana' Jamil Abdallah Atari"
      ],
-     "enrolled": 3,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -497,21 +497,21 @@
      "instructors": [
       "Samia Mahmoud Ahmad Al-Botmeh"
      ],
-     "enrolled": 2,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
        "day": "T",
        "start": "09:30",
        "end": "10:50",
-       "room": "Al-Juraysi021",
+       "room": "Al-Juraysi121",
        "building": null
       },
       {
        "day": "R",
        "start": "09:30",
        "end": "10:50",
-       "room": "Al-Juraysi021",
+       "room": "Al-Juraysi121",
        "building": null
       }
      ]
@@ -578,7 +578,7 @@
      "instructors": [
       "Mohammad Nassar Ahmad Amreyeh"
      ],
-     "enrolled": 10,
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -604,7 +604,7 @@
      "instructors": [
       "Mohammad Nassar Ahmad Amreyeh"
      ],
-     "enrolled": 11,
+     "enrolled": 23,
      "capacity": null,
      "meetings": [
       {
@@ -630,7 +630,7 @@
      "instructors": [
       "Sana' Jamil Abdallah Atari"
      ],
-     "enrolled": 3,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -689,7 +689,7 @@
      "instructors": [
       "Yasser Mahmoud Abdul Rahim Abu Hijleh"
      ],
-     "enrolled": 3,
+     "enrolled": 25,
      "capacity": null,
      "meetings": [
       {
@@ -722,7 +722,7 @@
      "instructors": [
       "Shireen Mustafa Kamel Al Basha"
      ],
-     "enrolled": 2,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -755,7 +755,7 @@
      "instructors": [
       "Tareq Mohammad Tallat Abdulfatah Ashour"
      ],
-     "enrolled": 1,
+     "enrolled": 0,
      "capacity": null,
      "meetings": [
       {
@@ -788,7 +788,7 @@
      "instructors": [
       "Sana' Jamil Abdallah Atari"
      ],
-     "enrolled": 31,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -840,7 +840,7 @@
      "instructors": [
       "Tareq Mohammad Tallat Abdulfatah Ashour"
      ],
-     "enrolled": 31,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -866,7 +866,7 @@
      "instructors": [
       "Tareq Mohammad Tallat Abdulfatah Ashour"
      ],
-     "enrolled": 19,
+     "enrolled": 34,
      "capacity": null,
      "meetings": [
       {
@@ -965,7 +965,7 @@
      "instructors": [
       "Mohammad Nassar Ahmad Amreyeh"
      ],
-     "enrolled": 3,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -998,7 +998,7 @@
      "instructors": [
       "Shireen Mustafa Kamel Al Basha"
      ],
-     "enrolled": 4,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -1031,7 +1031,7 @@
      "instructors": [
       "Tareq Mohummad Abdul_Rahim Sadeq"
      ],
-     "enrolled": 1,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -1057,14 +1057,14 @@
      "instructors": [
       "Tareq Mohummad Abdul_Rahim Sadeq"
      ],
-     "enrolled": 4,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
        "day": "W",
        "start": "14:00",
        "end": "16:50",
-       "room": "Al-Juraysi323",
+       "room": "Al-Juraysi321",
        "building": null
       }
      ]
@@ -1091,6 +1091,32 @@
        "start": "14:00",
        "end": "16:50",
        "room": "Al-Juraysi322",
+       "building": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "ECON6380",
+   "prefix": "ECON",
+   "name": "SP.TOP: CONSUMER BEHAVIOR ANALYSIS",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Ahmad A. M. Jarrar",
+     "instructors": [
+      "Ahmad A. M. Jarrar"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "08:00",
+       "end": "10:50",
+       "room": "Al-Juraysi122",
        "building": null
       }
      ]
