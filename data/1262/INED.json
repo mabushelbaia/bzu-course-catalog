@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T09:24:57+00:00",
+ "updated_at": "2026-12-23T11:04:30+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -62,7 +62,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 20,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -117,7 +117,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 14,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -150,7 +150,7 @@
      "instructors": [
       "Amal Kaleel Abdelrazeq Deheidel"
      ],
-     "enrolled": 19,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -233,7 +233,7 @@
      "instructors": [
       "Ayman Abdelmajeed Saleem Rezeqallah"
      ],
-     "enrolled": 13,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -266,7 +266,7 @@
      "instructors": [
       "Abdallah Ibrahim Atiyeh Bsharat"
      ],
-     "enrolled": 4,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -321,7 +321,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 13,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -347,7 +347,7 @@
      "instructors": [
       "Ayman Abdelmajeed Saleem Rezeqallah"
      ],
-     "enrolled": 29,
+     "enrolled": 28,
      "capacity": null,
      "meetings": [
       {
@@ -380,7 +380,7 @@
      "instructors": [
       "Ahmad M. A. Aljanazrah"
      ],
-     "enrolled": 27,
+     "enrolled": 29,
      "capacity": null,
      "meetings": [
       {
@@ -406,7 +406,7 @@
      "instructors": [
       "Nihal Adel Ibrahim Zurbah"
      ],
-     "enrolled": 14,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {

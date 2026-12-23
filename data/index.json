@@ -3,12 +3,12 @@
  "terms": {
   "1262": {
    "name": "Second Semester 2026/2027",
-   "updated_at": "2026-12-23T09:24:57+00:00",
-   "hash": "ff16b8f75c732d08f540c5523a4484642ced5fe2e1b731742b62228e65b92458",
+   "updated_at": "2026-12-23T11:04:30+00:00",
+   "hash": "3b7e845888ba54ea9ef21493541064747b3ee17676152d4b0173bf83b01aec0d",
    "counts": {
-    "courses": 1135,
-    "sections": 2538,
-    "instructors": 518,
+    "courses": 1140,
+    "sections": 2544,
+    "instructors": 521,
     "rooms": 246
    },
    "prefixes": [
@@ -92,6 +92,7 @@
     "PAEP",
     "PHAR",
     "PHED",
+    "PHIL",
     "PHRB",
     "PHYS",
     "POLS",
@@ -742,7 +743,7 @@
   "1261",
   "1253"
  ],
- "checked_at": "2026-12-23T09:26:06+00:00",
+ "checked_at": "2026-12-23T11:05:41+00:00",
  "current": {
   "term": "1261",
   "name": "First Semester 2026/2027",

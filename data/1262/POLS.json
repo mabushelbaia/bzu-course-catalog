@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T09:24:57+00:00",
+ "updated_at": "2026-12-23T11:04:30+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -16,7 +16,7 @@
   "courses": 18,
   "sections": 27,
   "instructors": 8,
-  "rooms": 14
+  "rooms": 15
  },
  "courses": [
   {
@@ -276,7 +276,7 @@
      "instructors": [
       "Basem M. T. Ezbidi"
      ],
-     "enrolled": 8,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -403,7 +403,7 @@
      "instructors": [
       "Lourdes B. A. Habash"
      ],
-     "enrolled": 16,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -473,17 +473,17 @@
      "capacity": null,
      "meetings": [
       {
-       "day": "T",
-       "start": "12:30",
-       "end": "13:50",
-       "room": "ALSADIK409",
+       "day": "W",
+       "start": "11:00",
+       "end": "12:20",
+       "room": "ALSADIK408",
        "building": "ALSADIK"
       },
       {
        "day": "R",
-       "start": "12:30",
-       "end": "13:50",
-       "room": "ALSADIK305",
+       "start": "11:00",
+       "end": "12:20",
+       "room": "ALSADIK103",
        "building": "ALSADIK"
       }
      ]

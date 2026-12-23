@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T09:24:57+00:00",
+ "updated_at": "2026-12-23T11:04:30+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -880,7 +880,7 @@
      "instructors": [
       "Rabah Fahed Ahmad 'A.Ahmad'"
      ],
-     "enrolled": 29,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -1234,8 +1234,10 @@
     {
      "type": "Lecture",
      "number": "45",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Adnan Ibrahim Abdallah Abuayyash",
+     "instructors": [
+      "Adnan Ibrahim Abdallah Abuayyash"
+     ],
      "enrolled": 30,
      "capacity": null,
      "meetings": [
@@ -1549,7 +1551,7 @@
      "instructors": [
       "Fatima Yacoub Jum'Ah Qarash"
      ],
-     "enrolled": 30,
+     "enrolled": 29,
      "capacity": null,
      "meetings": [
       {
@@ -1653,7 +1655,7 @@
      "instructors": [
       "Fatima Yacoub Jum'Ah Qarash"
      ],
-     "enrolled": 29,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -1861,7 +1863,7 @@
      "instructors": [
       "Ruba Abdul_Latif Mustafa Khalaf"
      ],
-     "enrolled": 33,
+     "enrolled": 32,
      "capacity": null,
      "meetings": [
       {
@@ -1887,7 +1889,7 @@
      "instructors": [
       "Rula Tony Jabra Yousef"
      ],
-     "enrolled": 20,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -1961,9 +1963,11 @@
     {
      "type": "Lecture",
      "number": "24",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 22,
+     "instructor": "Nadim M. Y. Ihshaish",
+     "instructors": [
+      "Nadim M. Y. Ihshaish"
+     ],
+     "enrolled": 27,
      "capacity": null,
      "meetings": [
       {
@@ -2131,7 +2135,7 @@
      "instructors": [
       "Rula Tony Jabra Yousef"
      ],
-     "enrolled": 4,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {

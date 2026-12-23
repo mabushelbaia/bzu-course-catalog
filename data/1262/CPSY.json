@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T09:24:57+00:00",
+ "updated_at": "2026-12-23T11:04:30+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -15,7 +15,7 @@
  "counts": {
   "courses": 6,
   "sections": 6,
-  "instructors": 3,
+  "instructors": 4,
   "rooms": 3
  },
  "courses": [
@@ -27,9 +27,9 @@
     {
      "type": "Lecture",
      "number": "1",
-     "instructor": "Razzan H. A. Quran",
+     "instructor": "Sama Suheil Salman Dawani",
      "instructors": [
-      "Razzan H. A. Quran"
+      "Sama Suheil Salman Dawani"
      ],
      "enrolled": 2,
      "capacity": null,

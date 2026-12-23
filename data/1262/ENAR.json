@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T09:24:57+00:00",
+ "updated_at": "2026-12-23T11:04:30+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -16,7 +16,7 @@
   "courses": 18,
   "sections": 79,
   "instructors": 23,
-  "rooms": 20
+  "rooms": 19
  },
  "courses": [
   {
@@ -789,7 +789,7 @@
      "instructors": [
       "Rula M. S. Elkhalili"
      ],
-     "enrolled": 19,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -841,7 +841,7 @@
      "instructors": [
       "Sara O. I. Khasib"
      ],
-     "enrolled": 19,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -874,7 +874,7 @@
      "instructors": [
       "Samer R. H. Wanan"
      ],
-     "enrolled": 13,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -1257,7 +1257,7 @@
      "instructors": [
       "Malak Fadel A. Albatran"
      ],
-     "enrolled": 13,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -1283,7 +1283,7 @@
      "instructors": [
       "Bailasan Walid Masoud Abualsoud"
      ],
-     "enrolled": 12,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -1342,14 +1342,14 @@
      "instructors": [
       "Shaden S. O. Awad"
      ],
-     "enrolled": 45,
+     "enrolled": 48,
      "capacity": null,
      "meetings": [
       {
        "day": "M",
        "start": "13:00",
        "end": "13:50",
-       "room": "Aggad307",
+       "room": "Aggad421",
        "building": "Aggad"
       }
      ]
@@ -1361,7 +1361,7 @@
      "instructors": [
       "Shireen B. A. Alqade"
      ],
-     "enrolled": 12,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -1413,7 +1413,7 @@
      "instructors": [
       "Salem Abdul Latif Abdul Karim Thawaba"
      ],
-     "enrolled": 21,
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -1587,7 +1587,7 @@
      "instructors": [
       "Manal Ahmad Mohammad Al Bishawi"
      ],
-     "enrolled": 1,
+     "enrolled": 2,
      "capacity": null,
      "meetings": []
     },

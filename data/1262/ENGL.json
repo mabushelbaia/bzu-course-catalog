@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T09:24:57+00:00",
+ "updated_at": "2026-12-23T11:04:30+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -138,7 +138,7 @@
      "instructors": [
       "Rania Basil Sadik Jawad"
      ],
-     "enrolled": 11,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -280,7 +280,7 @@
      "instructors": [
       "Mohammad Fadel Ahmad Al-Alem"
      ],
-     "enrolled": 11,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -372,7 +372,7 @@
      "instructors": [
       "Lubna \"Muhammad Ahed Diab Dikeidek"
      ],
-     "enrolled": 10,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -455,7 +455,7 @@
      "instructors": [
       "Laila K. I Shikaki"
      ],
-     "enrolled": 10,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -514,7 +514,7 @@
      "instructors": [
       "Sumaia Mohammad Ahmad Haj Mohammad"
      ],
-     "enrolled": 8,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -573,7 +573,7 @@
      "instructors": [
       "Maen Hussam Abdlatife Saa"
      ],
-     "enrolled": 8,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -606,7 +606,7 @@
      "instructors": [
       "Laila K. I Shikaki"
      ],
-     "enrolled": 35,
+     "enrolled": 34,
      "capacity": null,
      "meetings": [
       {
@@ -665,7 +665,7 @@
      "instructors": [
       "Rania Basil Sadik Jawad"
      ],
-     "enrolled": 11,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -698,7 +698,7 @@
      "instructors": [
       "Mohammad Fadel Ahmad Al-Alem"
      ],
-     "enrolled": 23,
+     "enrolled": 26,
      "capacity": null,
      "meetings": [
       {
@@ -816,7 +816,7 @@
      "instructors": [
       "Ahmad Mahmoud Abdulhafez Abu Awad"
      ],
-     "enrolled": 22,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -849,7 +849,7 @@
      "instructors": [
       "Dolly Wadi' Farah Nammour"
      ],
-     "enrolled": 6,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -932,7 +932,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 16,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -1090,7 +1090,7 @@
      "instructors": [
       "Lubna \"Muhammad Ahed Diab Dikeidek"
      ],
-     "enrolled": 8,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -1123,7 +1123,7 @@
      "instructors": [
       "Maen Hussam Abdlatife Saa"
      ],
-     "enrolled": 8,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -1156,7 +1156,7 @@
      "instructors": [
       "Dolly Wadi' Farah Nammour"
      ],
-     "enrolled": 18,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {

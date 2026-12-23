@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T09:24:57+00:00",
+ "updated_at": "2026-12-23T11:04:30+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -167,7 +167,7 @@
      "instructors": [
       "Jaser Abdel Mon'En Fayiz Sa'Ed"
      ],
-     "enrolled": 15,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -205,7 +205,7 @@
      "instructors": [
       "Jaser Abdel Mon'En Fayiz Sa'Ed"
      ],
-     "enrolled": 17,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -222,7 +222,7 @@
      "number": "4",
      "instructor": null,
      "instructors": [],
-     "enrolled": 14,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -248,7 +248,7 @@
      "instructors": [
       "Bilal Jafar Hamed Karaki"
      ],
-     "enrolled": 33,
+     "enrolled": 34,
      "capacity": null,
      "meetings": [
       {
@@ -274,7 +274,7 @@
      "instructors": [
       "Wasel Tahsin Ahmad Ghanem"
      ],
-     "enrolled": 12,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -357,7 +357,7 @@
      "instructors": [
       "Bilal Nasser Abd Aljalil Ismail"
      ],
-     "enrolled": 27,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -383,7 +383,7 @@
      "instructors": [
       "Jaser Abdel Mon'En Fayiz Sa'Ed"
      ],
-     "enrolled": 27,
+     "enrolled": 28,
      "capacity": null,
      "meetings": [
       {
@@ -414,7 +414,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 45,
+     "enrolled": 35,
      "capacity": null,
      "meetings": [
       {
@@ -438,7 +438,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 45,
+     "enrolled": 38,
      "capacity": null,
      "meetings": [
       {
@@ -471,7 +471,7 @@
      "instructors": [
       "Jamal Othman Hosen Seyam"
      ],
-     "enrolled": 29,
+     "enrolled": 31,
      "capacity": null,
      "meetings": [
       {
@@ -497,7 +497,7 @@
      "instructors": [
       "Jamal Othman Hosen Seyam"
      ],
-     "enrolled": 10,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -554,7 +554,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 14,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -587,7 +587,7 @@
      "instructors": [
       "Jaser Abdel Mon'En Fayiz Sa'Ed"
      ],
-     "enrolled": 28,
+     "enrolled": 31,
      "capacity": null,
      "meetings": [
       {
@@ -620,7 +620,7 @@
      "instructors": [
       "Mohammad Jehad Mohammad A'Ta Husni Al Ju'Beh"
      ],
-     "enrolled": 41,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -646,7 +646,7 @@
      "instructors": [
       "Nasser Abdel Jaleel Muhammad Ismail"
      ],
-     "enrolled": 19,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -672,7 +672,7 @@
      "instructors": [
       "Nasser Abdel Jaleel Muhammad Ismail"
      ],
-     "enrolled": 22,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -847,7 +847,7 @@
      "instructors": [
       "Ashraf Sulieman Awad Al-Rimawi"
      ],
-     "enrolled": 44,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -1015,7 +1015,7 @@
      "instructors": [
       "Jamal Othman Hosen Seyam"
      ],
-     "enrolled": 19,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -1343,7 +1343,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 5,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -1442,7 +1442,7 @@
      "instructors": [
       "Ali Hasan Moath Abdo"
      ],
-     "enrolled": 20,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {

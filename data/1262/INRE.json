@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T09:24:57+00:00",
+ "updated_at": "2026-12-23T11:04:30+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -13,10 +13,10 @@
  },
  "prefix": "INRE",
  "counts": {
-  "courses": 7,
-  "sections": 8,
+  "courses": 8,
+  "sections": 9,
   "instructors": 5,
-  "rooms": 7
+  "rooms": 8
  },
  "courses": [
   {
@@ -31,7 +31,7 @@
      "instructors": [
       "Murad Abdel-Majid Abdel-Qader Shaheen"
      ],
-     "enrolled": 12,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -68,17 +68,17 @@
      "capacity": null,
      "meetings": [
       {
-       "day": "W",
-       "start": "11:00",
-       "end": "12:20",
-       "room": "ALSADIK408",
+       "day": "T",
+       "start": "12:30",
+       "end": "13:50",
+       "room": "ALSADIK409",
        "building": "ALSADIK"
       },
       {
        "day": "R",
-       "start": "11:00",
-       "end": "12:20",
-       "room": "ALSADIK103",
+       "start": "12:30",
+       "end": "13:50",
+       "room": "ALSADIK305",
        "building": "ALSADIK"
       }
      ]
@@ -130,7 +130,7 @@
      "instructors": [
       "Ibrahim Sameeh Ibrahim Rabai'Ah"
      ],
-     "enrolled": 28,
+     "enrolled": 29,
      "capacity": null,
      "meetings": [
       {
@@ -146,6 +146,39 @@
        "end": "15:20",
        "room": "ALSADIK409",
        "building": "ALSADIK"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "INRE3360",
+   "prefix": "INRE",
+   "name": "TECHNOLOGY AND INTERNATIONAL POLITICS",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Ibrahim Sameeh Ibrahim Rabai'Ah",
+     "instructors": [
+      "Ibrahim Sameeh Ibrahim Rabai'Ah"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "12:30",
+       "end": "13:50",
+       "room": "Aggad332",
+       "building": "Aggad"
+      },
+      {
+       "day": "W",
+       "start": "12:30",
+       "end": "13:50",
+       "room": "Aggad403",
+       "building": "Aggad"
       }
      ]
     }
@@ -229,7 +262,7 @@
      "instructors": [
       "Lourdes B. A. Habash"
      ],
-     "enrolled": 4,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -248,7 +281,7 @@
      "instructors": [
       "Murad Abdel-Majid Abdel-Qader Shaheen"
      ],
-     "enrolled": 20,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {

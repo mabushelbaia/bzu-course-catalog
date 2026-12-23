@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T09:24:57+00:00",
+ "updated_at": "2026-12-23T11:04:30+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -57,7 +57,7 @@
      "instructors": [
       "Mohanad Oudah Mohammed Ismael"
      ],
-     "enrolled": 63,
+     "enrolled": 62,
      "capacity": null,
      "meetings": [
       {
@@ -83,7 +83,7 @@
      "instructors": [
       "Sana' Jamil Abdallah Atari"
      ],
-     "enrolled": 95,
+     "enrolled": 96,
      "capacity": null,
      "meetings": [
       {
@@ -109,7 +109,7 @@
      "instructors": [
       "Mohammad Nassar Ahmad Amreyeh"
      ],
-     "enrolled": 64,
+     "enrolled": 69,
      "capacity": null,
      "meetings": [
       {
@@ -140,7 +140,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 80,
+     "enrolled": 81,
      "capacity": null,
      "meetings": [
       {
@@ -166,7 +166,7 @@
      "instructors": [
       "Samia Mahmoud Ahmad Al-Botmeh"
      ],
-     "enrolled": 112,
+     "enrolled": 118,
      "capacity": null,
      "meetings": [
       {
@@ -192,7 +192,7 @@
      "instructors": [
       "Yasser Mahmoud Abdul Rahim Abu Hijleh"
      ],
-     "enrolled": 27,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -225,7 +225,7 @@
      "instructors": [
       "Yasser Mahmoud Abdul Rahim Abu Hijleh"
      ],
-     "enrolled": 36,
+     "enrolled": 38,
      "capacity": null,
      "meetings": [
       {
@@ -341,7 +341,7 @@
      "instructors": [
       "Samia Mahmoud Ahmad Al-Botmeh"
      ],
-     "enrolled": 24,
+     "enrolled": 25,
      "capacity": null,
      "meetings": [
       {
@@ -367,7 +367,7 @@
      "instructors": [
       "Mahmoud Othman Yousef Khaseeb"
      ],
-     "enrolled": 5,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -419,7 +419,7 @@
      "instructors": [
       "Ijtiead A. H. Abu Thabet"
      ],
-     "enrolled": 16,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -578,7 +578,7 @@
      "instructors": [
       "Mohammad Nassar Ahmad Amreyeh"
      ],
-     "enrolled": 40,
+     "enrolled": 39,
      "capacity": null,
      "meetings": [
       {
@@ -689,7 +689,7 @@
      "instructors": [
       "Yasser Mahmoud Abdul Rahim Abu Hijleh"
      ],
-     "enrolled": 43,
+     "enrolled": 44,
      "capacity": null,
      "meetings": [
       {
@@ -840,7 +840,7 @@
      "instructors": [
       "Tareq Mohammad Tallat Abdulfatah Ashour"
      ],
-     "enrolled": 44,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {

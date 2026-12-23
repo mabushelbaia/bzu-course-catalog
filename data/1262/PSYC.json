@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T09:24:57+00:00",
+ "updated_at": "2026-12-23T11:04:30+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Maurice F. B. Backleh"
      ],
-     "enrolled": 53,
+     "enrolled": 54,
      "capacity": null,
      "meetings": [
       {
@@ -123,7 +123,7 @@
      "instructors": [
       "Maurice F. B. Backleh"
      ],
-     "enrolled": 21,
+     "enrolled": 23,
      "capacity": null,
      "meetings": [
       {
@@ -182,7 +182,7 @@
      "instructors": [
       "Fardous Mohammad Hussien Salameh"
      ],
-     "enrolled": 18,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -241,7 +241,7 @@
      "instructors": [
       "Khader Mahmoud Ahmad Rasras"
      ],
-     "enrolled": 14,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -333,7 +333,7 @@
      "instructors": [
       "Lena Mohammad Abdel-Hamid Meari"
      ],
-     "enrolled": 17,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -392,7 +392,7 @@
      "instructors": [
       "Sama Suheil Salman Dawani"
      ],
-     "enrolled": 5,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -425,22 +425,22 @@
      "instructors": [
       "Nedaa M. I. Awad"
      ],
-     "enrolled": 10,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
        "day": "W",
        "start": "11:00",
        "end": "12:20",
-       "room": "Al-Juraysi021",
-       "building": null
+       "room": "Khoury005",
+       "building": "Khoury"
       },
       {
        "day": "R",
        "start": "11:00",
        "end": "12:20",
-       "room": "Al-Juraysi021",
-       "building": null
+       "room": "Khoury005",
+       "building": "Khoury"
       }
      ]
     }
@@ -458,7 +458,7 @@
      "instructors": [
       "Najla A. I. Atamnah"
      ],
-     "enrolled": 15,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -543,7 +543,7 @@
      "instructors": [
       "\"Tareqyoseef\" N. Y. Abumattar"
      ],
-     "enrolled": 3,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -621,7 +621,7 @@
      "instructors": [
       "Nedaa M. I. Awad"
      ],
-     "enrolled": 7,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {

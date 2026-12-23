@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-18T16:20:10+00:00",
+ "updated_at": "2026-12-23T11:04:30+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -34,8 +34,8 @@
      "meetings": [
       {
        "day": "R",
-       "start": "14:00",
-       "end": "16:50",
+       "start": "10:00",
+       "end": "12:50",
        "room": "N.Shaheen204",
        "building": "N.Shaheen"
       }

@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T09:24:57+00:00",
+ "updated_at": "2026-12-23T11:04:30+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Ala Mahmoud Younis Alazzeh"
      ],
-     "enrolled": 37,
+     "enrolled": 39,
      "capacity": null,
      "meetings": [
       {
@@ -69,17 +69,17 @@
      "meetings": [
       {
        "day": "T",
-       "start": "14:00",
-       "end": "15:20",
-       "room": "Khoury112",
-       "building": "Khoury"
+       "start": "12:30",
+       "end": "13:50",
+       "room": "O.Abdulhadi151",
+       "building": "O.Abdulhadi"
       },
       {
        "day": "R",
-       "start": "14:00",
-       "end": "15:20",
-       "room": "Khoury112",
-       "building": "Khoury"
+       "start": "12:30",
+       "end": "13:50",
+       "room": "O.Abdulhadi151",
+       "building": "O.Abdulhadi"
       }
      ]
     }

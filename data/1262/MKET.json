@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T09:24:57+00:00",
+ "updated_at": "2026-12-23T11:04:30+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -13,8 +13,8 @@
  },
  "prefix": "MKET",
  "counts": {
-  "courses": 17,
-  "sections": 22,
+  "courses": 18,
+  "sections": 23,
   "instructors": 11,
   "rooms": 14
  },
@@ -29,7 +29,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 15,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -55,7 +55,7 @@
      "instructors": [
       "Dana Khaled Kamal Qaimary Siaj"
      ],
-     "enrolled": 44,
+     "enrolled": 48,
      "capacity": null,
      "meetings": [
       {
@@ -81,7 +81,7 @@
      "instructors": [
       "Dana Khaled Kamal Qaimary Siaj"
      ],
-     "enrolled": 21,
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -138,7 +138,7 @@
      "instructors": [
       "Suzan Jamal Mousa Shkukani"
      ],
-     "enrolled": 104,
+     "enrolled": 108,
      "capacity": null,
      "meetings": [
       {
@@ -171,7 +171,7 @@
      "instructors": [
       "Samah Ahmad Hamed Abu Assab"
      ],
-     "enrolled": 27,
+     "enrolled": 28,
      "capacity": null,
      "meetings": [
       {
@@ -237,7 +237,7 @@
      "instructors": [
       "Rania Yaser Qostande Jaber"
      ],
-     "enrolled": 31,
+     "enrolled": 32,
      "capacity": null,
      "meetings": [
       {
@@ -435,7 +435,7 @@
      "instructors": [
       "Nojoud Subhi Shukri Habash"
      ],
-     "enrolled": 41,
+     "enrolled": 42,
      "capacity": null,
      "meetings": [
       {
@@ -468,7 +468,7 @@
      "instructors": [
       "Nadine Asa'D Said Sinokrot"
      ],
-     "enrolled": 36,
+     "enrolled": 39,
      "capacity": null,
      "meetings": [
       {
@@ -534,7 +534,7 @@
      "instructors": [
       "Amal Wasef Mousa Nazzal"
      ],
-     "enrolled": 16,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -578,6 +578,22 @@
        "building": null
       }
      ]
+    }
+   ]
+  },
+  {
+   "code": "MKET4370",
+   "prefix": "MKET",
+   "name": "SP.TOP: CONTENT MARKETING",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": []
     }
    ]
   },

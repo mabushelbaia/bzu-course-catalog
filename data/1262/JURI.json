@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T09:24:57+00:00",
+ "updated_at": "2026-12-23T11:04:30+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -13,8 +13,8 @@
  },
  "prefix": "JURI",
  "counts": {
-  "courses": 55,
-  "sections": 102,
+  "courses": 54,
+  "sections": 101,
   "instructors": 27,
   "rooms": 28
  },
@@ -31,7 +31,7 @@
      "instructors": [
       "Mohammed Ibrahim Mohammed Alqaisi"
      ],
-     "enrolled": 2,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -50,7 +50,7 @@
      "instructors": [
       "Rola Khaled Ahmad Aisa"
      ],
-     "enrolled": 1,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -107,7 +107,7 @@
      "instructors": [
       "Rola Khaled Ahmad Aisa"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -192,7 +192,7 @@
      "instructors": [
       "Rinad Kamal Al-Deen Hasan Abdallah"
      ],
-     "enrolled": 75,
+     "enrolled": 79,
      "capacity": null,
      "meetings": [
       {
@@ -211,7 +211,7 @@
      "instructors": [
       "Rinad Kamal Al-Deen Hasan Abdallah"
      ],
-     "enrolled": 57,
+     "enrolled": 60,
      "capacity": null,
      "meetings": [
       {
@@ -230,7 +230,7 @@
      "instructors": [
       "Sarah Waled Ibrahim Alhajabed"
      ],
-     "enrolled": 13,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -266,7 +266,7 @@
      "instructors": [
       "Sarah Waled Ibrahim Alhajabed"
      ],
-     "enrolled": 31,
+     "enrolled": 32,
      "capacity": null,
      "meetings": [
       {
@@ -304,7 +304,7 @@
      "instructors": [
       "Sawsan Shaker Kayid Aljawadeh"
      ],
-     "enrolled": 18,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -323,7 +323,7 @@
      "instructors": [
       "Tala Isam Wadi Nasir"
      ],
-     "enrolled": 19,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -408,7 +408,7 @@
      "instructors": [
       "Ahmad Saleem Fareez Nasra"
      ],
-     "enrolled": 18,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -434,7 +434,7 @@
      "instructors": [
       "Rinad Kamal Al-Deen Hasan Abdallah"
      ],
-     "enrolled": 54,
+     "enrolled": 56,
      "capacity": null,
      "meetings": [
       {
@@ -453,7 +453,7 @@
      "instructors": [
       "Reenad Ahmed Ismail Battash"
      ],
-     "enrolled": 40,
+     "enrolled": 42,
      "capacity": null,
      "meetings": [
       {
@@ -543,7 +543,7 @@
      "instructors": [
       "Amir M. M. Khalil"
      ],
-     "enrolled": 9,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -628,7 +628,7 @@
      "instructors": [
       "Ahmad Ali Hussain Khaled"
      ],
-     "enrolled": 5,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -803,7 +803,7 @@
      "instructors": [
       "Mustafa Hussein Mahmoud Abdelbaqi"
      ],
-     "enrolled": 17,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -1048,7 +1048,7 @@
      "instructors": [
       "Tammam Kamal Mousa Shair"
      ],
-     "enrolled": 14,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -1081,7 +1081,7 @@
      "instructors": [
       "Diab Mohammad Diab Alshikh"
      ],
-     "enrolled": 9,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -1100,7 +1100,7 @@
      "instructors": [
       "Diab Mohammad Diab Alshikh"
      ],
-     "enrolled": 10,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -1126,7 +1126,7 @@
      "instructors": [
       "Jamal Abduljalil Yousif Abu Salem"
      ],
-     "enrolled": 14,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -1211,7 +1211,7 @@
      "instructors": [
       "Hussein Ahed Hussein Ayaseh"
      ],
-     "enrolled": 23,
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -1244,7 +1244,7 @@
      "instructors": [
       "Ahmad Ali Hussain Khaled"
      ],
-     "enrolled": 18,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -1303,7 +1303,7 @@
      "instructors": [
       "Mahmoud Tayseer Mahmoud Alawna"
      ],
-     "enrolled": 15,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -1421,7 +1421,7 @@
      "instructors": [
       "Hala Ezzat Saleh Shoaibi"
      ],
-     "enrolled": 36,
+     "enrolled": 39,
      "capacity": null,
      "meetings": [
       {
@@ -1537,7 +1537,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 17,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -1775,7 +1775,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 22,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -1891,7 +1891,7 @@
      "instructors": [
       "Mohammed Ibrahim Mohammed Alqaisi"
      ],
-     "enrolled": 38,
+     "enrolled": 39,
      "capacity": null,
      "meetings": [
       {
@@ -2083,7 +2083,7 @@
      "instructors": [
       "Ashraf Azmi Abdel Jabar Siam"
      ],
-     "enrolled": 12,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -2134,7 +2134,7 @@
      "number": "6",
      "instructor": null,
      "instructors": [],
-     "enrolled": 14,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -2193,7 +2193,7 @@
      "instructors": [
       "Hadba Rasem Kheiri Askar"
      ],
-     "enrolled": 21,
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -2537,30 +2537,6 @@
        "start": "14:00",
        "end": "16:50",
        "room": "ALSADIK204",
-       "building": "ALSADIK"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "code": "JURI9373",
-   "prefix": "JURI",
-   "name": "IN-DEPTH STUDIES IN REAL ESTATE OWNERSHIP",
-   "sections": [
-    {
-     "type": "Lecture",
-     "number": "1",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
-     "capacity": null,
-     "meetings": [
-      {
-       "day": "M",
-       "start": "14:00",
-       "end": "16:50",
-       "room": "ALSADIK407",
        "building": "ALSADIK"
       }
      ]

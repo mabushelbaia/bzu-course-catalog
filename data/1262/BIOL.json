@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T09:24:57+00:00",
+ "updated_at": "2026-12-23T11:04:30+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -13,8 +13,8 @@
  },
  "prefix": "BIOL",
  "counts": {
-  "courses": 18,
-  "sections": 39,
+  "courses": 17,
+  "sections": 38,
   "instructors": 12,
   "rooms": 14
  },
@@ -126,7 +126,7 @@
      "instructors": [
       "Jamil Younis Mohammad Harb"
      ],
-     "enrolled": 39,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -218,13 +218,13 @@
      "instructors": [
       "Khalid Mustafa Saleh Swaileh"
      ],
-     "enrolled": 6,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
-       "day": "T",
-       "start": "08:00",
-       "end": "10:50",
+       "day": "S",
+       "start": "14:00",
+       "end": "16:50",
        "room": "SCI160",
        "building": "SCI"
       }
@@ -244,7 +244,7 @@
      "instructors": [
       "Abdallah Taha Suleiman Abu Taha"
      ],
-     "enrolled": 11,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -270,7 +270,7 @@
      "instructors": [
       "Khalid Mustafa Saleh Swaileh"
      ],
-     "enrolled": 7,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -322,7 +322,7 @@
      "instructors": [
       "Emilia Joseph Antonio Rappocciolo"
      ],
-     "enrolled": 3,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -341,7 +341,7 @@
      "instructors": [
       "Emilia Joseph Antonio Rappocciolo"
      ],
-     "enrolled": 3,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -398,7 +398,7 @@
      "instructors": [
       "Shadi Khalil Mohummad Hasan"
      ],
-     "enrolled": 19,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -450,7 +450,7 @@
      "instructors": [
       "Abdallah Taha Suleiman Abu Taha"
      ],
-     "enrolled": 30,
+     "enrolled": 33,
      "capacity": null,
      "meetings": [
       {
@@ -505,7 +505,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 11,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -529,7 +529,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 19,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -601,7 +601,7 @@
      "instructors": [
       "Mahmoud N. A. Rawajbeh"
      ],
-     "enrolled": 2,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -609,32 +609,6 @@
        "start": "14:00",
        "end": "16:50",
        "room": "SCI161",
-       "building": "SCI"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "code": "BIOL312",
-   "prefix": "BIOL",
-   "name": "ECOLOGY LAB",
-   "sections": [
-    {
-     "type": "Lecture",
-     "number": "1",
-     "instructor": "Khalid Mustafa Saleh Swaileh",
-     "instructors": [
-      "Khalid Mustafa Saleh Swaileh"
-     ],
-     "enrolled": 0,
-     "capacity": null,
-     "meetings": [
-      {
-       "day": "S",
-       "start": "14:00",
-       "end": "16:50",
-       "room": "SCI160",
        "building": "SCI"
       }
      ]
@@ -672,7 +646,7 @@
      "instructors": [
       "Mahmoud Abdul-Rahman Husein Srour"
      ],
-     "enrolled": 16,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -814,7 +788,7 @@
      "instructors": [
       "Mohammed Majed Abdallatif Milhim"
      ],
-     "enrolled": 26,
+     "enrolled": 27,
      "capacity": null,
      "meetings": [
       {
@@ -951,7 +925,7 @@
      "instructors": [
       "Jamil Younis Mohammad Harb"
      ],
-     "enrolled": 4,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
