@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-21T10:37:12+00:00",
+ "updated_at": "2026-12-23T09:24:57+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -13,10 +13,10 @@
  },
  "prefix": "PSYC",
  "counts": {
-  "courses": 16,
+  "courses": 15,
   "sections": 22,
-  "instructors": 9,
-  "rooms": 17
+  "instructors": 10,
+  "rooms": 15
  },
  "courses": [
   {
@@ -31,7 +31,7 @@
      "instructors": [
       "Maurice F. B. Backleh"
      ],
-     "enrolled": 43,
+     "enrolled": 53,
      "capacity": null,
      "meetings": [
       {
@@ -60,9 +60,11 @@
     {
      "type": "Lecture",
      "number": "1",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 33,
+     "instructor": "Suhair Awdah Nade Najjar",
+     "instructors": [
+      "Suhair Awdah Nade Najjar"
+     ],
+     "enrolled": 36,
      "capacity": null,
      "meetings": [
       {
@@ -95,7 +97,7 @@
      "instructors": [
       "Maurice F. B. Backleh"
      ],
-     "enrolled": 43,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -121,53 +123,22 @@
      "instructors": [
       "Maurice F. B. Backleh"
      ],
-     "enrolled": 2,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
        "day": "T",
        "start": "14:00",
        "end": "15:20",
-       "room": "Bamieh204",
+       "room": "Bamieh106",
        "building": "Bamieh"
       },
       {
-       "day": "W",
+       "day": "R",
        "start": "14:00",
        "end": "15:20",
-       "room": "Bamieh204",
+       "room": "Bamieh106",
        "building": "Bamieh"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "code": "PSYC331",
-   "prefix": "PSYC",
-   "name": "HISTORY AND SYSTEMS OF PSYCHOLOGY",
-   "sections": [
-    {
-     "type": "Lecture",
-     "number": "1",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
-     "capacity": null,
-     "meetings": [
-      {
-       "day": "T",
-       "start": "11:00",
-       "end": "12:20",
-       "room": "A.Shaheen112",
-       "building": "A.Shaheen"
-      },
-      {
-       "day": "W",
-       "start": "11:00",
-       "end": "12:20",
-       "room": "A.Shaheen112",
-       "building": "A.Shaheen"
       }
      ]
     }
@@ -185,22 +156,22 @@
      "instructors": [
       "Fardous Mohammad Hussien Salameh"
      ],
-     "enrolled": 2,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
        "day": "T",
        "start": "09:30",
        "end": "10:50",
-       "room": "Khoury112",
-       "building": "Khoury"
+       "room": "Bahrain321",
+       "building": "Bahrain"
       },
       {
        "day": "W",
        "start": "09:30",
        "end": "10:50",
-       "room": "Khoury112",
-       "building": "Khoury"
+       "room": "Bahrain221",
+       "building": "Bahrain"
       }
      ]
     },
@@ -211,22 +182,22 @@
      "instructors": [
       "Fardous Mohammad Hussien Salameh"
      ],
-     "enrolled": 2,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
        "day": "T",
        "start": "11:00",
        "end": "12:20",
-       "room": "Khoury112",
-       "building": "Khoury"
+       "room": "Bahrain321",
+       "building": "Bahrain"
       },
       {
        "day": "R",
        "start": "11:00",
        "end": "12:20",
-       "room": "Khoury112",
-       "building": "Khoury"
+       "room": "Bahrain321",
+       "building": "Bahrain"
       }
      ]
     }
@@ -244,7 +215,7 @@
      "instructors": [
       "Khader Mahmoud Ahmad Rasras"
      ],
-     "enrolled": 3,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -270,7 +241,7 @@
      "instructors": [
       "Khader Mahmoud Ahmad Rasras"
      ],
-     "enrolled": 1,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -329,7 +300,7 @@
      "instructors": [
       "Hasan Ahmad Soliman Ladadweh"
      ],
-     "enrolled": 3,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -362,7 +333,7 @@
      "instructors": [
       "Lena Mohammad Abdel-Hamid Meari"
      ],
-     "enrolled": 13,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -395,7 +366,7 @@
      "instructors": [
       "Sama Suheil Salman Dawani"
      ],
-     "enrolled": 18,
+     "enrolled": 37,
      "capacity": null,
      "meetings": [
       {
@@ -421,7 +392,7 @@
      "instructors": [
       "Sama Suheil Salman Dawani"
      ],
-     "enrolled": 1,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -454,7 +425,7 @@
      "instructors": [
       "Nedaa M. I. Awad"
      ],
-     "enrolled": 2,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -487,7 +458,7 @@
      "instructors": [
       "Najla A. I. Atamnah"
      ],
-     "enrolled": 6,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -513,7 +484,7 @@
      "instructors": [
       "\"Tareqyoseef\" N. Y. Abumattar"
      ],
-     "enrolled": 6,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -546,7 +517,7 @@
      "instructors": [
       "\"Tareqyoseef\" N. Y. Abumattar"
      ],
-     "enrolled": 44,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -562,6 +533,32 @@
        "end": "10:50",
        "room": "A.Shaheen202",
        "building": "A.Shaheen"
+      }
+     ]
+    },
+    {
+     "type": "Lecture",
+     "number": "2",
+     "instructor": "\"Tareqyoseef\" N. Y. Abumattar",
+     "instructors": [
+      "\"Tareqyoseef\" N. Y. Abumattar"
+     ],
+     "enrolled": 3,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "11:00",
+       "end": "12:20",
+       "room": "Khoury105",
+       "building": "Khoury"
+      },
+      {
+       "day": "M",
+       "start": "11:00",
+       "end": "12:20",
+       "room": "Khoury112",
+       "building": "Khoury"
       }
      ]
     }
@@ -586,7 +583,7 @@
        "day": "S",
        "start": "11:00",
        "end": "13:50",
-       "room": "Bahrain401",
+       "room": "Bahrain321",
        "building": "Bahrain"
       }
      ]
@@ -605,8 +602,8 @@
        "day": "S",
        "start": "14:00",
        "end": "16:50",
-       "room": "A.Shaheen116",
-       "building": "A.Shaheen"
+       "room": "Bahrain321",
+       "building": "Bahrain"
       }
      ]
     }
@@ -624,22 +621,22 @@
      "instructors": [
       "Nedaa M. I. Awad"
      ],
-     "enrolled": 6,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
        "day": "W",
        "start": "09:30",
        "end": "10:50",
-       "room": "Khoury010",
-       "building": "Khoury"
+       "room": "ALSADIK304",
+       "building": "ALSADIK"
       },
       {
        "day": "R",
        "start": "09:30",
        "end": "10:50",
-       "room": "Khoury010",
-       "building": "Khoury"
+       "room": "ALSADIK304",
+       "building": "ALSADIK"
       }
      ]
     }

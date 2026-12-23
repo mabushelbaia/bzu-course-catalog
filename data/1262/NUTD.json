@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-21T10:37:12+00:00",
+ "updated_at": "2026-12-23T09:24:57+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Monia Omar Izat Kittana"
      ],
-     "enrolled": 36,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -64,7 +64,7 @@
      "instructors": [
       "Thekra B. M. Hweih"
      ],
-     "enrolled": 2,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -97,7 +97,7 @@
      "instructors": [
       "Safaa M. A. Muhanna"
      ],
-     "enrolled": 21,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -130,7 +130,7 @@
      "instructors": [
       "Safaa M. A. Muhanna"
      ],
-     "enrolled": 1,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -161,7 +161,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 1,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -187,7 +187,7 @@
      "instructors": [
       "Monia Omar Izat Kittana"
      ],
-     "enrolled": 19,
+     "enrolled": 31,
      "capacity": null,
      "meetings": [
       {
@@ -220,7 +220,7 @@
      "instructors": [
       "Ayah M. H. Alfar"
      ],
-     "enrolled": 14,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -284,7 +284,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 18,
+     "enrolled": 25,
      "capacity": null,
      "meetings": [
       {
@@ -317,7 +317,7 @@
      "instructors": [
       "Safaa M. A. Muhanna"
      ],
-     "enrolled": 10,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -336,7 +336,7 @@
      "instructors": [
       "Lina Yaser Jalal El_Khairy"
      ],
-     "enrolled": 10,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -355,7 +355,7 @@
      "instructors": [
       "Monia Omar Izat Kittana"
      ],
-     "enrolled": 2,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -397,7 +397,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     },
@@ -440,7 +440,7 @@
      "instructors": [
       "Safaa M. A. Muhanna"
      ],
-     "enrolled": 11,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -466,7 +466,7 @@
      "instructors": [
       "Safaa M. A. Muhanna"
      ],
-     "enrolled": 3,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -499,7 +499,7 @@
      "instructors": [
       "Hadeel Mousa Metri Khoury"
      ],
-     "enrolled": 3,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -525,7 +525,7 @@
      "instructors": [
       "Hadeel Mousa Metri Khoury"
      ],
-     "enrolled": 15,
+     "enrolled": 25,
      "capacity": null,
      "meetings": [
       {

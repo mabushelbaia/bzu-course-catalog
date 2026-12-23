@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-21T10:37:12+00:00",
+ "updated_at": "2026-12-23T09:24:57+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -105,7 +105,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 3,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {

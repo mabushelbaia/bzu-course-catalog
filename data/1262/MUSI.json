@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-21T10:37:12+00:00",
+ "updated_at": "2026-12-23T09:24:57+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -13,10 +13,10 @@
  },
  "prefix": "MUSI",
  "counts": {
-  "courses": 16,
-  "sections": 26,
+  "courses": 17,
+  "sections": 27,
   "instructors": 0,
-  "rooms": 0
+  "rooms": 1
  },
  "courses": [
   {
@@ -82,6 +82,37 @@
      "enrolled": 0,
      "capacity": null,
      "meetings": []
+    }
+   ]
+  },
+  {
+   "code": "MUSI1310",
+   "prefix": "MUSI",
+   "name": "FUNDAMENTALS OF ARABIC SONG PERFORMANCE",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "14:00",
+       "end": "15:20",
+       "room": "Aweidah305",
+       "building": "Aweidah"
+      },
+      {
+       "day": "R",
+       "start": "14:00",
+       "end": "15:20",
+       "room": "Aweidah305",
+       "building": "Aweidah"
+      }
+     ]
     }
    ]
   },
@@ -170,7 +201,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 14,
+     "enrolled": 33,
      "capacity": null,
      "meetings": []
     },
@@ -179,7 +210,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 32,
+     "enrolled": 45,
      "capacity": null,
      "meetings": []
     },
@@ -188,7 +219,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 3,
+     "enrolled": 6,
      "capacity": null,
      "meetings": []
     }

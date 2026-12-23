@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-21T10:37:12+00:00",
+ "updated_at": "2026-12-23T09:24:57+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Shireen Mustafa Kamel Al Basha"
      ],
-     "enrolled": 101,
+     "enrolled": 120,
      "capacity": null,
      "meetings": [
       {
@@ -57,7 +57,7 @@
      "instructors": [
       "Mohanad Oudah Mohammed Ismael"
      ],
-     "enrolled": 61,
+     "enrolled": 63,
      "capacity": null,
      "meetings": [
       {
@@ -83,7 +83,7 @@
      "instructors": [
       "Sana' Jamil Abdallah Atari"
      ],
-     "enrolled": 90,
+     "enrolled": 95,
      "capacity": null,
      "meetings": [
       {
@@ -109,7 +109,7 @@
      "instructors": [
       "Mohammad Nassar Ahmad Amreyeh"
      ],
-     "enrolled": 3,
+     "enrolled": 64,
      "capacity": null,
      "meetings": [
       {
@@ -140,7 +140,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 64,
+     "enrolled": 80,
      "capacity": null,
      "meetings": [
       {
@@ -166,7 +166,7 @@
      "instructors": [
       "Samia Mahmoud Ahmad Al-Botmeh"
      ],
-     "enrolled": 61,
+     "enrolled": 112,
      "capacity": null,
      "meetings": [
       {
@@ -192,7 +192,7 @@
      "instructors": [
       "Yasser Mahmoud Abdul Rahim Abu Hijleh"
      ],
-     "enrolled": 7,
+     "enrolled": 27,
      "capacity": null,
      "meetings": [
       {
@@ -225,7 +225,7 @@
      "instructors": [
       "Yasser Mahmoud Abdul Rahim Abu Hijleh"
      ],
-     "enrolled": 24,
+     "enrolled": 36,
      "capacity": null,
      "meetings": [
       {
@@ -258,7 +258,7 @@
      "instructors": [
       "Shireen Mustafa Kamel Al Basha"
      ],
-     "enrolled": 7,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -315,7 +315,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 4,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -341,7 +341,7 @@
      "instructors": [
       "Samia Mahmoud Ahmad Al-Botmeh"
      ],
-     "enrolled": 21,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -367,7 +367,7 @@
      "instructors": [
       "Mahmoud Othman Yousef Khaseeb"
      ],
-     "enrolled": 1,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -393,7 +393,7 @@
      "instructors": [
       "Mahmoud Othman Yousef Khaseeb"
      ],
-     "enrolled": 6,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -419,7 +419,7 @@
      "instructors": [
       "Ijtiead A. H. Abu Thabet"
      ],
-     "enrolled": 8,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -445,7 +445,7 @@
      "instructors": [
       "Ijtiead A. H. Abu Thabet"
      ],
-     "enrolled": 10,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -471,7 +471,7 @@
      "instructors": [
       "Sana' Jamil Abdallah Atari"
      ],
-     "enrolled": 11,
+     "enrolled": 25,
      "capacity": null,
      "meetings": [
       {
@@ -497,7 +497,7 @@
      "instructors": [
       "Samia Mahmoud Ahmad Al-Botmeh"
      ],
-     "enrolled": 5,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -521,7 +521,7 @@
      "number": "10",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -545,7 +545,7 @@
      "number": "11",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -578,7 +578,7 @@
      "instructors": [
       "Mohammad Nassar Ahmad Amreyeh"
      ],
-     "enrolled": 22,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -604,7 +604,7 @@
      "instructors": [
       "Mohammad Nassar Ahmad Amreyeh"
      ],
-     "enrolled": 23,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -630,7 +630,7 @@
      "instructors": [
       "Sana' Jamil Abdallah Atari"
      ],
-     "enrolled": 5,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -689,7 +689,7 @@
      "instructors": [
       "Yasser Mahmoud Abdul Rahim Abu Hijleh"
      ],
-     "enrolled": 25,
+     "enrolled": 43,
      "capacity": null,
      "meetings": [
       {
@@ -722,7 +722,7 @@
      "instructors": [
       "Shireen Mustafa Kamel Al Basha"
      ],
-     "enrolled": 5,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -755,7 +755,7 @@
      "instructors": [
       "Tareq Mohammad Tallat Abdulfatah Ashour"
      ],
-     "enrolled": 0,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -840,7 +840,7 @@
      "instructors": [
       "Tareq Mohammad Tallat Abdulfatah Ashour"
      ],
-     "enrolled": 40,
+     "enrolled": 44,
      "capacity": null,
      "meetings": [
       {
@@ -866,7 +866,7 @@
      "instructors": [
       "Tareq Mohammad Tallat Abdulfatah Ashour"
      ],
-     "enrolled": 34,
+     "enrolled": 42,
      "capacity": null,
      "meetings": [
       {
@@ -899,7 +899,7 @@
      "instructors": [
       "Yasser Mahmoud Abdul Rahim Abu Hijleh"
      ],
-     "enrolled": 2,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -932,7 +932,7 @@
      "instructors": [
       "Mohanad Oudah Mohammed Ismael"
      ],
-     "enrolled": 3,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -965,7 +965,7 @@
      "instructors": [
       "Mohammad Nassar Ahmad Amreyeh"
      ],
-     "enrolled": 8,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -998,7 +998,7 @@
      "instructors": [
       "Shireen Mustafa Kamel Al Basha"
      ],
-     "enrolled": 6,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -1031,7 +1031,7 @@
      "instructors": [
       "Tareq Mohummad Abdul_Rahim Sadeq"
      ],
-     "enrolled": 6,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -1057,7 +1057,7 @@
      "instructors": [
       "Tareq Mohummad Abdul_Rahim Sadeq"
      ],
-     "enrolled": 8,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {

@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-19T19:57:50+00:00",
+ "updated_at": "2026-12-23T09:24:57+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -13,10 +13,10 @@
  },
  "prefix": "CPSY",
  "counts": {
-  "courses": 5,
+  "courses": 6,
   "sections": 6,
-  "instructors": 2,
-  "rooms": 2
+  "instructors": 3,
+  "rooms": 3
  },
  "courses": [
   {
@@ -27,8 +27,10 @@
     {
      "type": "Lecture",
      "number": "1",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Razzan H. A. Quran",
+     "instructors": [
+      "Razzan H. A. Quran"
+     ],
      "enrolled": 2,
      "capacity": null,
      "meetings": [
@@ -36,7 +38,7 @@
        "day": "W",
        "start": "14:00",
        "end": "16:50",
-       "room": "Bahrain301",
+       "room": "Bahrain321",
        "building": "Bahrain"
       }
      ]
@@ -51,8 +53,10 @@
     {
      "type": "Lecture",
      "number": "1",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Razzan H. A. Quran",
+     "instructors": [
+      "Razzan H. A. Quran"
+     ],
      "enrolled": 0,
      "capacity": null,
      "meetings": [
@@ -74,26 +78,11 @@
    "sections": [
     {
      "type": "Lecture",
-     "number": "1",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
-     "capacity": null,
-     "meetings": [
-      {
-       "day": "W",
-       "start": "08:00",
-       "end": "09:50",
-       "room": "Bahrain301",
-       "building": "Bahrain"
-      }
-     ]
-    },
-    {
-     "type": "Lecture",
      "number": "2",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Razzan H. A. Quran",
+     "instructors": [
+      "Razzan H. A. Quran"
+     ],
      "enrolled": 0,
      "capacity": null,
      "meetings": [
@@ -125,9 +114,9 @@
      "meetings": [
       {
        "day": "M",
-       "start": "11:00",
-       "end": "13:50",
-       "room": "Bahrain301",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "Bahrain401",
        "building": "Bahrain"
       }
      ]
@@ -153,7 +142,31 @@
        "day": "S",
        "start": "15:00",
        "end": "15:50",
-       "room": "Bahrain401",
+       "room": "Bahrain301",
+       "building": "Bahrain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "CPSY8300",
+   "prefix": "CPSY",
+   "name": "SEMINAR 1",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": null,
+     "instructors": [],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "R",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "Bahrain301",
        "building": "Bahrain"
       }
      ]

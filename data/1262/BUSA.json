@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-21T10:37:12+00:00",
+ "updated_at": "2026-12-23T09:24:57+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -14,7 +14,7 @@
  "prefix": "BUSA",
  "counts": {
   "courses": 31,
-  "sections": 51,
+  "sections": 50,
   "instructors": 21,
   "rooms": 19
  },
@@ -31,7 +31,7 @@
      "instructors": [
       "Mira Taysir Ibrahim El-Far"
      ],
-     "enrolled": 106,
+     "enrolled": 117,
      "capacity": null,
      "meetings": [
       {
@@ -57,7 +57,7 @@
      "instructors": [
       "Suzan Jamal Mousa Shkukani"
      ],
-     "enrolled": 24,
+     "enrolled": 32,
      "capacity": null,
      "meetings": [
       {
@@ -109,7 +109,7 @@
      "instructors": [
       "Rania Yaser Qostande Jaber"
      ],
-     "enrolled": 34,
+     "enrolled": 38,
      "capacity": null,
      "meetings": [
       {
@@ -142,7 +142,7 @@
      "instructors": [
       "Maisa Yacoub Naoum Burbar"
      ],
-     "enrolled": 115,
+     "enrolled": 120,
      "capacity": null,
      "meetings": [
       {
@@ -168,7 +168,7 @@
      "instructors": [
       "Maisa Yacoub Naoum Burbar"
      ],
-     "enrolled": 89,
+     "enrolled": 120,
      "capacity": null,
      "meetings": [
       {
@@ -194,7 +194,7 @@
      "instructors": [
       "Maisa Yacoub Naoum Burbar"
      ],
-     "enrolled": 46,
+     "enrolled": 116,
      "capacity": null,
      "meetings": [
       {
@@ -227,7 +227,7 @@
      "instructors": [
       "Nojoud Subhi Shukri Habash"
      ],
-     "enrolled": 4,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -253,7 +253,7 @@
      "instructors": [
       "Nojoud Subhi Shukri Habash"
      ],
-     "enrolled": 9,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -286,7 +286,7 @@
      "instructors": [
       "Maisa Yacoub Naoum Burbar"
      ],
-     "enrolled": 1,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -312,7 +312,7 @@
      "instructors": [
       "Maisa Yacoub Naoum Burbar"
      ],
-     "enrolled": 1,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -338,7 +338,7 @@
      "instructors": [
       "Mira Taysir Ibrahim El-Far"
      ],
-     "enrolled": 12,
+     "enrolled": 26,
      "capacity": null,
      "meetings": [
       {
@@ -371,7 +371,7 @@
      "instructors": [
       "Mohand M. B. Tuffaha"
      ],
-     "enrolled": 18,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -397,7 +397,7 @@
      "instructors": [
       "Mohand M. B. Tuffaha"
      ],
-     "enrolled": 8,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -430,7 +430,7 @@
      "instructors": [
       "Muna Musa Tawfiq Khoury"
      ],
-     "enrolled": 25,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -456,7 +456,7 @@
      "instructors": [
       "Muna Musa Tawfiq Khoury"
      ],
-     "enrolled": 8,
+     "enrolled": 31,
      "capacity": null,
      "meetings": [
       {
@@ -489,7 +489,7 @@
      "instructors": [
       "Alaa Mohammad Fares Hamad"
      ],
-     "enrolled": 26,
+     "enrolled": 46,
      "capacity": null,
      "meetings": [
       {
@@ -515,7 +515,7 @@
      "instructors": [
       "Abeer Abdallah Ahmad Dirbas"
      ],
-     "enrolled": 27,
+     "enrolled": 57,
      "capacity": null,
      "meetings": [
       {
@@ -548,7 +548,7 @@
      "instructors": [
       "Hada Salem Issa Al-Eryan"
      ],
-     "enrolled": 0,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -581,7 +581,7 @@
      "instructors": [
       "Mohand M. B. Tuffaha"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -614,7 +614,7 @@
      "instructors": [
       "Mira Taysir Ibrahim El-Far"
      ],
-     "enrolled": 2,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -640,7 +640,7 @@
      "instructors": [
       "Rania Yaser Qostande Jaber"
      ],
-     "enrolled": 6,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -655,32 +655,6 @@
        "start": "09:30",
        "end": "10:50",
        "room": "Al-Juraysi321",
-       "building": null
-      }
-     ]
-    },
-    {
-     "type": "Lecture",
-     "number": "3",
-     "instructor": "Mira K. J. Almukarker",
-     "instructors": [
-      "Mira K. J. Almukarker"
-     ],
-     "enrolled": 5,
-     "capacity": null,
-     "meetings": [
-      {
-       "day": "S",
-       "start": "12:30",
-       "end": "13:50",
-       "room": "Al-Juraysi225",
-       "building": null
-      },
-      {
-       "day": "M",
-       "start": "12:30",
-       "end": "13:50",
-       "room": "Al-Juraysi225",
        "building": null
       }
      ]
@@ -699,7 +673,7 @@
      "instructors": [
       "Asma'A Mahmoud Abdel-Kareem Qasqas"
      ],
-     "enrolled": 18,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -732,7 +706,7 @@
      "instructors": [
       "Mira K. J. Almukarker"
      ],
-     "enrolled": 12,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -765,7 +739,7 @@
      "instructors": [
       "Mira K. J. Almukarker"
      ],
-     "enrolled": 10,
+     "enrolled": 29,
      "capacity": null,
      "meetings": [
       {
@@ -791,7 +765,7 @@
      "instructors": [
       "Mira K. J. Almukarker"
      ],
-     "enrolled": 3,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -824,7 +798,7 @@
      "instructors": [
       "Hada Salem Issa Al-Eryan"
      ],
-     "enrolled": 6,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -857,7 +831,7 @@
      "instructors": [
       "Rami Basem Ibrahim Kashou'"
      ],
-     "enrolled": 16,
+     "enrolled": 25,
      "capacity": null,
      "meetings": [
       {
@@ -883,7 +857,7 @@
      "instructors": [
       "Rami Basem Ibrahim Kashou'"
      ],
-     "enrolled": 28,
+     "enrolled": 43,
      "capacity": null,
      "meetings": [
       {
@@ -909,7 +883,7 @@
      "instructors": [
       "Hada Salem Issa Al-Eryan"
      ],
-     "enrolled": 9,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -935,7 +909,7 @@
      "instructors": [
       "Hada Salem Issa Al-Eryan"
      ],
-     "enrolled": 8,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -968,7 +942,7 @@
      "instructors": [
       "Muna Musa Tawfiq Khoury"
      ],
-     "enrolled": 0,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -1001,7 +975,7 @@
      "instructors": [
       "Suzan Jamal Mousa Shkukani"
      ],
-     "enrolled": 45,
+     "enrolled": 44,
      "capacity": null,
      "meetings": [
       {
@@ -1030,23 +1004,25 @@
     {
      "type": "Lecture",
      "number": "1",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 6,
+     "instructor": "Mira K. J. Almukarker",
+     "instructors": [
+      "Mira K. J. Almukarker"
+     ],
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
-       "day": "T",
-       "start": "09:30",
-       "end": "10:50",
-       "room": "Al-Juraysi325",
+       "day": "S",
+       "start": "12:30",
+       "end": "13:50",
+       "room": "Al-Juraysi225",
        "building": null
       },
       {
-       "day": "W",
-       "start": "09:30",
-       "end": "10:50",
-       "room": "Al-Juraysi323",
+       "day": "M",
+       "start": "12:30",
+       "end": "13:50",
+       "room": "Al-Juraysi225",
        "building": null
       }
      ]
@@ -1065,7 +1041,7 @@
      "instructors": [
       "Rami Basem Ibrahim Kashou'"
      ],
-     "enrolled": 3,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -1091,7 +1067,7 @@
      "instructors": [
       "Rami Basem Ibrahim Kashou'"
      ],
-     "enrolled": 13,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -1117,7 +1093,7 @@
      "instructors": [
       "Rania Yaser Qostande Jaber"
      ],
-     "enrolled": 21,
+     "enrolled": 29,
      "capacity": null,
      "meetings": [
       {
@@ -1207,7 +1183,7 @@
      "instructors": [
       "Muna Musa Tawfiq Khoury"
      ],
-     "enrolled": 15,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -1240,7 +1216,7 @@
      "instructors": [
       "Dahouk Husain Abdel Afo Dawoudi"
      ],
-     "enrolled": 10,
+     "enrolled": 13,
      "capacity": null,
      "meetings": []
     }
@@ -1414,7 +1390,7 @@
      "instructors": [
       "Samah Ahmad Hamed Abu Assab"
      ],
-     "enrolled": 1,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {

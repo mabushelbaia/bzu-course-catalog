@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-21T10:37:12+00:00",
+ "updated_at": "2026-12-23T09:24:57+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Mashhour Mousa Mashhour Mshahreh"
      ],
-     "enrolled": 1,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -50,7 +50,7 @@
      "instructors": [
       "Mashhour Mousa Mashhour Mshahreh"
      ],
-     "enrolled": 12,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -69,7 +69,7 @@
      "instructors": [
       "Mashhour Mousa Mashhour Mshahreh"
      ],
-     "enrolled": 1,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -95,7 +95,7 @@
      "instructors": [
       "Ali Hasan Ali Khawaja"
      ],
-     "enrolled": 3,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -128,7 +128,7 @@
      "instructors": [
       "Thabit Muhammad Khalil Hamed"
      ],
-     "enrolled": 32,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -154,7 +154,7 @@
      "instructors": [
       "Gadeer Othman Taha Kharoubi"
      ],
-     "enrolled": 32,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -206,7 +206,7 @@
      "instructors": [
       "Mousa Mitry Ibraheem Khoury"
      ],
-     "enrolled": 29,
+     "enrolled": 32,
      "capacity": null,
      "meetings": [
       {
@@ -232,7 +232,7 @@
      "instructors": [
       "Manal Salah Ibrahim Hassan"
      ],
-     "enrolled": 19,
+     "enrolled": 26,
      "capacity": null,
      "meetings": [
       {
@@ -258,7 +258,7 @@
      "instructors": [
       "Thabit Muhammad Khalil Hamed"
      ],
-     "enrolled": 18,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -284,7 +284,7 @@
      "instructors": [
       "Ibrahim Mohammad Ahmad Abu Hashhash"
      ],
-     "enrolled": 17,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -310,7 +310,7 @@
      "instructors": [
       "Gadeer Othman Taha Kharoubi"
      ],
-     "enrolled": 38,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -388,7 +388,7 @@
      "instructors": [
       "Thabit Muhammad Khalil Hamed"
      ],
-     "enrolled": 27,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -414,7 +414,7 @@
      "instructors": [
       "Ammar Abed Elqader Mohammad Shibli"
      ],
-     "enrolled": 5,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -440,7 +440,7 @@
      "instructors": [
       "Ibrahim Mohammad Ahmad Abu Hashhash"
      ],
-     "enrolled": 29,
+     "enrolled": 35,
      "capacity": null,
      "meetings": [
       {
@@ -466,7 +466,7 @@
      "instructors": [
       "Mousa Mitry Ibraheem Khoury"
      ],
-     "enrolled": 20,
+     "enrolled": 34,
      "capacity": null,
      "meetings": [
       {
@@ -492,7 +492,7 @@
      "instructors": [
       "Gadeer Othman Taha Kharoubi"
      ],
-     "enrolled": 17,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -544,7 +544,7 @@
      "instructors": [
       "Ali Hasan Ali Khawaja"
      ],
-     "enrolled": 36,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -577,7 +577,7 @@
      "instructors": [
       "Mousa Mitry Ibraheem Khoury"
      ],
-     "enrolled": 1,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -610,7 +610,7 @@
      "instructors": [
       "Ibrahim Nimer Hassan Mousa"
      ],
-     "enrolled": 22,
+     "enrolled": 23,
      "capacity": null,
      "meetings": [
       {
@@ -643,7 +643,7 @@
      "instructors": [
       "Nasralla Mohammad Ahmad Alshaier"
      ],
-     "enrolled": 1,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -702,7 +702,7 @@
      "instructors": [
       "Nasserel-Din Deeb Mustafa Abu Khdair"
      ],
-     "enrolled": 7,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -735,7 +735,7 @@
      "instructors": [
       "Gadeer Othman Taha Kharoubi"
      ],
-     "enrolled": 3,
+     "enrolled": 23,
      "capacity": null,
      "meetings": [
       {
@@ -768,7 +768,7 @@
      "instructors": [
       "Ali Hasan Ali Khawaja"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -801,7 +801,7 @@
      "instructors": [
       "Nasserel-Din Deeb Mustafa Abu Khdair"
      ],
-     "enrolled": 2,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -827,7 +827,7 @@
      "instructors": [
       "Nasserel-Din Deeb Mustafa Abu Khdair"
      ],
-     "enrolled": 0,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -860,7 +860,7 @@
      "instructors": [
       "Nasserel-Din Deeb Mustafa Abu Khdair"
      ],
-     "enrolled": 3,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -893,7 +893,7 @@
      "instructors": [
       "Mahdi Asad Saleh Arar"
      ],
-     "enrolled": 1,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -926,7 +926,7 @@
      "instructors": [
       "Thabit Muhammad Khalil Hamed"
      ],
-     "enrolled": 1,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -959,7 +959,7 @@
      "instructors": [
       "Mashhour Mousa Mashhour Mshahreh"
      ],
-     "enrolled": 1,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -1025,7 +1025,7 @@
      "instructors": [
       "Mashhour Mousa Mashhour Mshahreh"
      ],
-     "enrolled": 14,
+     "enrolled": 28,
      "capacity": null,
      "meetings": [
       {
@@ -1051,7 +1051,7 @@
      "instructors": [
       "Mashhour Mousa Mashhour Mshahreh"
      ],
-     "enrolled": 3,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -1077,7 +1077,7 @@
      "instructors": [
       "Mashhour Mousa Mashhour Mshahreh"
      ],
-     "enrolled": 6,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -1110,7 +1110,7 @@
      "instructors": [
       "Ibrahim Nimer Hassan Mousa"
      ],
-     "enrolled": 2,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -1143,7 +1143,7 @@
      "instructors": [
       "Mahdi Asad Saleh Arar"
      ],
-     "enrolled": 0,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -1176,7 +1176,7 @@
      "instructors": [
       "Ibrahim Nimer Hassan Mousa"
      ],
-     "enrolled": 3,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -1209,7 +1209,7 @@
      "instructors": [
       "Mousa Mitry Ibraheem Khoury"
      ],
-     "enrolled": 2,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -1242,7 +1242,7 @@
      "instructors": [
       "Nasralla Mohammad Ahmad Alshaier"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -1275,7 +1275,7 @@
      "instructors": [
       "Ibrahim Mohammad Ahmad Abu Hashhash"
      ],
-     "enrolled": 13,
+     "enrolled": 23,
      "capacity": null,
      "meetings": [
       {
@@ -1308,7 +1308,7 @@
      "instructors": [
       "Ibrahim Mohammad Ahmad Abu Hashhash"
      ],
-     "enrolled": 1,
+     "enrolled": 0,
      "capacity": null,
      "meetings": [
       {
@@ -1341,7 +1341,7 @@
      "instructors": [
       "Mousa Mitry Ibraheem Khoury"
      ],
-     "enrolled": 16,
+     "enrolled": 25,
      "capacity": null,
      "meetings": [
       {
@@ -1374,7 +1374,7 @@
      "instructors": [
       "Ammar Abed Elqader Mohammad Shibli"
      ],
-     "enrolled": 16,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -1407,7 +1407,7 @@
      "instructors": [
       "Nasralla Mohammad Ahmad Alshaier"
      ],
-     "enrolled": 1,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {

@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-21T10:37:12+00:00",
+ "updated_at": "2026-12-23T09:24:57+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Lina Yaser Jalal El_Khairy"
      ],
-     "enrolled": 3,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -76,7 +76,7 @@
      "instructors": [
       "Moammal S. H. Qurt"
      ],
-     "enrolled": 4,
+     "enrolled": 43,
      "capacity": null,
      "meetings": [
       {
@@ -102,7 +102,7 @@
      "instructors": [
       "Moammal S. H. Qurt"
      ],
-     "enrolled": 4,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -135,7 +135,7 @@
      "instructors": [
       "Rania Daoud Abdel Latif Abu Hamdah"
      ],
-     "enrolled": 2,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -161,7 +161,7 @@
      "instructors": [
       "Rania Daoud Abdel Latif Abu Hamdah"
      ],
-     "enrolled": 2,
+     "enrolled": 34,
      "capacity": null,
      "meetings": [
       {
@@ -187,7 +187,7 @@
      "instructors": [
       "Israr Nizar Mohammad Sabri"
      ],
-     "enrolled": 0,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -206,7 +206,7 @@
      "instructors": [
       "Israr Nizar Mohammad Sabri"
      ],
-     "enrolled": 3,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -225,7 +225,7 @@
      "instructors": [
       "Israr Nizar Mohammad Sabri"
      ],
-     "enrolled": 0,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -244,7 +244,7 @@
      "instructors": [
       "Israr Nizar Mohammad Sabri"
      ],
-     "enrolled": 0,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -263,7 +263,7 @@
      "instructors": [
       "Israr Nizar Mohammad Sabri"
      ],
-     "enrolled": 1,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -289,7 +289,7 @@
      "instructors": [
       "Moammal S. H. Qurt"
      ],
-     "enrolled": 40,
+     "enrolled": 50,
      "capacity": null,
      "meetings": [
       {
@@ -308,7 +308,7 @@
      "instructors": [
       "Feras Imad Rafeq Qanaze"
      ],
-     "enrolled": 8,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -346,7 +346,7 @@
      "instructors": [
       "Ni'Meh Own Ibrahim Alshami"
      ],
-     "enrolled": 2,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -365,7 +365,7 @@
      "instructors": [
       "Ali Hassan Ali Jahajha"
      ],
-     "enrolled": 10,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -391,7 +391,7 @@
      "instructors": [
       "Kamal A. K. Hamayel"
      ],
-     "enrolled": 12,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -410,7 +410,7 @@
      "instructors": [
       "Kamal A. K. Hamayel"
      ],
-     "enrolled": 44,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -436,7 +436,7 @@
      "instructors": [
       "Hadeel Mousa Metri Khoury"
      ],
-     "enrolled": 13,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -455,7 +455,7 @@
      "instructors": [
       "Hadeel Mousa Metri Khoury"
      ],
-     "enrolled": 20,
+     "enrolled": 25,
      "capacity": null,
      "meetings": [
       {
@@ -481,7 +481,7 @@
      "instructors": [
       "Feras Imad Rafeq Qanaze"
      ],
-     "enrolled": 41,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -514,7 +514,7 @@
      "instructors": [
       "Marwa Ahmed Mohammed Alimari"
      ],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -540,7 +540,7 @@
      "instructors": [
       "Marwa Ahmed Mohammed Alimari"
      ],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -599,7 +599,7 @@
      "instructors": [
       "Johnny Butros Hanna Stiban"
      ],
-     "enrolled": 6,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -632,7 +632,7 @@
      "instructors": [
       "Dima Mahmoud Mustafa Jarar"
      ],
-     "enrolled": 11,
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -802,7 +802,7 @@
      "instructors": [
       "Marwa Ahmed Mohammed Alimari"
      ],
-     "enrolled": 26,
+     "enrolled": 27,
      "capacity": null,
      "meetings": [
       {
@@ -835,7 +835,7 @@
      "instructors": [
       "Abdullah Khalil Salem Rabba"
      ],
-     "enrolled": 9,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -892,7 +892,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 12,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -909,7 +909,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 5,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -926,7 +926,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 1,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -943,7 +943,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 1,
+     "enrolled": 0,
      "capacity": null,
      "meetings": [
       {
@@ -960,7 +960,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 6,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -977,7 +977,7 @@
      "number": "4",
      "instructor": null,
      "instructors": [],
-     "enrolled": 9,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -1003,7 +1003,7 @@
      "instructors": [
       "Abdullah Khalil Salem Rabba"
      ],
-     "enrolled": 23,
+     "enrolled": 27,
      "capacity": null,
      "meetings": [
       {
@@ -1062,7 +1062,7 @@
      "instructors": [
       "Hosniyeh Emad Thiab Ladadweh"
      ],
-     "enrolled": 6,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -1095,7 +1095,7 @@
      "instructors": [
       "Hosniyeh Emad Thiab Ladadweh"
      ],
-     "enrolled": 45,
+     "enrolled": 43,
      "capacity": null,
      "meetings": [
       {
@@ -1213,7 +1213,7 @@
      "instructors": [
       "Feras Imad Rafeq Qanaze"
      ],
-     "enrolled": 4,
+     "enrolled": 5,
      "capacity": null,
      "meetings": []
     },
@@ -1381,7 +1381,7 @@
      "instructors": [
       "Raed Mohammad Yousef Madia"
      ],
-     "enrolled": 3,
+     "enrolled": 5,
      "capacity": null,
      "meetings": []
     },
@@ -1716,7 +1716,7 @@
      "instructors": [
       "Lilian Samir Elias Abu Hadba"
      ],
-     "enrolled": 4,
+     "enrolled": 6,
      "capacity": null,
      "meetings": []
     },
@@ -1789,7 +1789,7 @@
      "instructors": [
       "Hosniyeh Emad Thiab Ladadweh"
      ],
-     "enrolled": 4,
+     "enrolled": 6,
      "capacity": null,
      "meetings": []
     },
@@ -1862,7 +1862,7 @@
      "instructors": [
       "Leen Adnan Mustafa Humos"
      ],
-     "enrolled": 4,
+     "enrolled": 6,
      "capacity": null,
      "meetings": []
     },

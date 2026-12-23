@@ -3,13 +3,13 @@
  "terms": {
   "1262": {
    "name": "Second Semester 2026/2027",
-   "updated_at": "2026-12-21T10:37:12+00:00",
-   "hash": "688d359bfe6ed194f807eca848d34caf7374937e0bd27680c6078905e9f87c3a",
+   "updated_at": "2026-12-23T09:24:57+00:00",
+   "hash": "ff16b8f75c732d08f540c5523a4484642ced5fe2e1b731742b62228e65b92458",
    "counts": {
-    "courses": 1133,
-    "sections": 2535,
-    "instructors": 516,
-    "rooms": 245
+    "courses": 1135,
+    "sections": 2538,
+    "instructors": 518,
+    "rooms": 246
    },
    "prefixes": [
     "ACCA",
@@ -89,6 +89,7 @@
     "NURS",
     "NUTD",
     "PACS",
+    "PAEP",
     "PHAR",
     "PHED",
     "PHRB",
@@ -741,7 +742,7 @@
   "1261",
   "1253"
  ],
- "checked_at": "2026-12-21T10:38:40+00:00",
+ "checked_at": "2026-12-23T09:26:06+00:00",
  "current": {
   "term": "1261",
   "name": "First Semester 2026/2027",

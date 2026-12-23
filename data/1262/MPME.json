@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-21T10:37:12+00:00",
+ "updated_at": "2026-12-23T09:24:57+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Mustafa Shaban Mas'Oud Abed Musa"
      ],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -55,7 +55,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 7,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -74,7 +74,7 @@
      "instructors": [
       "Suhail Sami Sadeq Sultan"
      ],
-     "enrolled": 23,
+     "enrolled": 25,
      "capacity": null,
      "meetings": [
       {
@@ -126,7 +126,7 @@
      "instructors": [
       "Sameera M. I. Awawda"
      ],
-     "enrolled": 5,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -152,7 +152,7 @@
      "instructors": [
       "Suhail Sami Sadeq Sultan"
      ],
-     "enrolled": 22,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -178,7 +178,7 @@
      "instructors": [
       "Radi A. R. Jarrar"
      ],
-     "enrolled": 7,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {

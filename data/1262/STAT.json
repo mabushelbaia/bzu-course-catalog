@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-21T10:37:12+00:00",
+ "updated_at": "2026-12-23T09:24:57+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -57,7 +57,7 @@
      "instructors": [
       "Maher Mohammad Abdallah Abdallatif"
      ],
-     "enrolled": 8,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -83,7 +83,7 @@
      "instructors": [
       "Hassan Mohmmed Odeh Abu Hassan"
      ],
-     "enrolled": 1,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -116,7 +116,7 @@
      "instructors": [
       "Hani Majed Izzo Kabajah"
      ],
-     "enrolled": 16,
+     "enrolled": 80,
      "capacity": null,
      "meetings": [
       {
@@ -142,7 +142,7 @@
      "instructors": [
       "Maher Mohammad Abdallah Abdallatif"
      ],
-     "enrolled": 3,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -168,7 +168,7 @@
      "instructors": [
       "Hassan Mohmmed Odeh Abu Hassan"
      ],
-     "enrolled": 6,
+     "enrolled": 33,
      "capacity": null,
      "meetings": [
       {
@@ -201,7 +201,7 @@
      "instructors": [
       "Hassan Mohmmed Odeh Abu Hassan"
      ],
-     "enrolled": 3,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -227,7 +227,7 @@
      "instructors": [
       "Batool Mohammad Moustafa Raddad"
      ],
-     "enrolled": 12,
+     "enrolled": 32,
      "capacity": null,
      "meetings": [
       {
@@ -260,7 +260,7 @@
      "instructors": [
       "Mohammad Yousef Hejaze Madiah"
      ],
-     "enrolled": 6,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -293,7 +293,7 @@
      "instructors": [
       "Hassan Mohmmed Odeh Abu Hassan"
      ],
-     "enrolled": 4,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -326,7 +326,7 @@
      "instructors": [
       "Hassan Mohmmed Odeh Abu Hassan"
      ],
-     "enrolled": 6,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -359,7 +359,7 @@
      "instructors": [
       "Hani Majed Izzo Kabajah"
      ],
-     "enrolled": 9,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {

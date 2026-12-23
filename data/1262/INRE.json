@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-21T10:37:12+00:00",
+ "updated_at": "2026-12-23T09:24:57+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Murad Abdel-Majid Abdel-Qader Shaheen"
      ],
-     "enrolled": 5,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -64,7 +64,7 @@
      "instructors": [
       "Murad Abdel-Majid Abdel-Qader Shaheen"
      ],
-     "enrolled": 13,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -97,7 +97,7 @@
      "instructors": [
       "Ghada Adnan Kathem Almadbouh"
      ],
-     "enrolled": 9,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -130,7 +130,7 @@
      "instructors": [
       "Ibrahim Sameeh Ibrahim Rabai'Ah"
      ],
-     "enrolled": 13,
+     "enrolled": 28,
      "capacity": null,
      "meetings": [
       {
@@ -163,7 +163,7 @@
      "instructors": [
       "Lourdes B. A. Habash"
      ],
-     "enrolled": 6,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -196,7 +196,7 @@
      "instructors": [
       "Ahmad Mahmoud Abdl Fatah Mesleh"
      ],
-     "enrolled": 3,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -248,7 +248,7 @@
      "instructors": [
       "Murad Abdel-Majid Abdel-Qader Shaheen"
      ],
-     "enrolled": 16,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {

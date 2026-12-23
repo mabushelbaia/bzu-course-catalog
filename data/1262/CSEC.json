@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-21T10:37:12+00:00",
+ "updated_at": "2026-12-23T09:24:57+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Ruba N. S. Awadallah"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -97,7 +97,7 @@
      "instructors": [
       "Murad Subhi Abdelkareem Njoum"
      ],
-     "enrolled": 1,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -130,7 +130,7 @@
      "instructors": [
       "Abdallah Haidar Mohammad Karakra"
      ],
-     "enrolled": 4,
+     "enrolled": 23,
      "capacity": null,
      "meetings": [
       {
@@ -149,7 +149,7 @@
      "instructors": [
       "Abdallah Haidar Mohammad Karakra"
      ],
-     "enrolled": 0,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -168,7 +168,7 @@
      "instructors": [
       "Abdallah Haidar Mohammad Karakra"
      ],
-     "enrolled": 4,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -194,7 +194,7 @@
      "instructors": [
       "Abdallah Haidar Mohammad Karakra"
      ],
-     "enrolled": 5,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -225,7 +225,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 33,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -258,7 +258,7 @@
      "instructors": [
       "Ruba N. S. Awadallah"
      ],
-     "enrolled": 17,
+     "enrolled": 33,
      "capacity": null,
      "meetings": [
       {
@@ -298,7 +298,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 1,
+     "enrolled": 2,
      "capacity": null,
      "meetings": []
     }
@@ -341,7 +341,7 @@
      "number": "4",
      "instructor": null,
      "instructors": [],
-     "enrolled": 1,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     },
@@ -368,7 +368,7 @@
      "number": "7",
      "instructor": null,
      "instructors": [],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     },
@@ -377,7 +377,7 @@
      "number": "8",
      "instructor": null,
      "instructors": [],
-     "enrolled": 1,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     },
@@ -404,7 +404,7 @@
      "number": "11",
      "instructor": null,
      "instructors": [],
-     "enrolled": 1,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     },
@@ -440,7 +440,7 @@
      "number": "15",
      "instructor": null,
      "instructors": [],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     }
@@ -458,7 +458,7 @@
      "instructors": [
       "Mohammed H. S. Helal"
      ],
-     "enrolled": 41,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -477,7 +477,7 @@
      "instructors": [
       "Mohammed H. S. Helal"
      ],
-     "enrolled": 19,
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -496,7 +496,7 @@
      "instructors": [
       "Mohammed H. S. Helal"
      ],
-     "enrolled": 22,
+     "enrolled": 23,
      "capacity": null,
      "meetings": [
       {
@@ -522,7 +522,7 @@
      "instructors": [
       "Ihab Basheer Mohammed Alshaer"
      ],
-     "enrolled": 30,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -555,7 +555,7 @@
      "instructors": [
       "Mohammad Y. M. Alkhanafseh"
      ],
-     "enrolled": 20,
+     "enrolled": 32,
      "capacity": null,
      "meetings": [
       {

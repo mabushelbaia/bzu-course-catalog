@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-21T10:37:12+00:00",
+ "updated_at": "2026-12-23T09:24:57+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -14,7 +14,7 @@
  "prefix": "ENPL",
  "counts": {
   "courses": 10,
-  "sections": 23,
+  "sections": 24,
   "instructors": 8,
   "rooms": 12
  },
@@ -50,7 +50,7 @@
      "instructors": [
       "Salem Abdul Latif Abdul Karim Thawaba"
      ],
-     "enrolled": 15,
+     "enrolled": 25,
      "capacity": null,
      "meetings": [
       {
@@ -69,7 +69,7 @@
      "instructors": [
       "Sanaa Maher Wasef Anabtawi"
      ],
-     "enrolled": 24,
+     "enrolled": 25,
      "capacity": null,
      "meetings": [
       {
@@ -88,7 +88,7 @@
      "instructors": [
       "Meral G. K. Abuaita"
      ],
-     "enrolled": 15,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -102,12 +102,31 @@
     },
     {
      "type": "Lab",
+     "number": "3",
+     "instructor": "Salem Abdul Latif Abdul Karim Thawaba",
+     "instructors": [
+      "Salem Abdul Latif Abdul Karim Thawaba"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "R",
+       "start": "14:00",
+       "end": "16:50",
+       "room": "Aggad515",
+       "building": "Aggad"
+      }
+     ]
+    },
+    {
+     "type": "Lab",
      "number": "4",
      "instructor": "Sanaa Maher Wasef Anabtawi",
      "instructors": [
       "Sanaa Maher Wasef Anabtawi"
      ],
-     "enrolled": 21,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -133,7 +152,7 @@
      "instructors": [
       "Samar Wadi Husain Alnazer"
      ],
-     "enrolled": 3,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -152,7 +171,7 @@
      "instructors": [
       "Samar Wadi Husain Alnazer"
      ],
-     "enrolled": 3,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -178,7 +197,7 @@
      "instructors": [
       "Samar Wadi Husain Alnazer"
      ],
-     "enrolled": 3,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -211,7 +230,7 @@
      "instructors": [
       "Amir Z. J. Abu Aisheh"
      ],
-     "enrolled": 9,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -263,7 +282,7 @@
      "instructors": [
       "Farouq Mohammad Yousef Kittani"
      ],
-     "enrolled": 11,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -282,7 +301,7 @@
      "instructors": [
       "Farouq Mohammad Yousef Kittani"
      ],
-     "enrolled": 11,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -308,7 +327,7 @@
      "instructors": [
       "Sanaa Maher Wasef Anabtawi"
      ],
-     "enrolled": 7,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -327,7 +346,7 @@
      "instructors": [
       "Sanaa Maher Wasef Anabtawi"
      ],
-     "enrolled": 7,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -360,7 +379,7 @@
      "instructors": [
       "Salem Abdul Latif Abdul Karim Thawaba"
      ],
-     "enrolled": 8,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -459,7 +478,7 @@
      "instructors": [
       "Salem Abdul Latif Abdul Karim Thawaba"
      ],
-     "enrolled": 3,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -478,7 +497,7 @@
      "instructors": [
       "Salem Abdul Latif Abdul Karim Thawaba"
      ],
-     "enrolled": 3,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {

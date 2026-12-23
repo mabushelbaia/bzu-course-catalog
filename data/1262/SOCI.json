@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-21T10:37:12+00:00",
+ "updated_at": "2026-12-23T09:24:57+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Bader Mohummad Mahmuod \"Abdalrahman Alaraj\""
      ],
-     "enrolled": 66,
+     "enrolled": 70,
      "capacity": null,
      "meetings": [
       {
@@ -57,7 +57,7 @@
      "instructors": [
       "Bader Mohummad Mahmuod \"Abdalrahman Alaraj\""
      ],
-     "enrolled": 52,
+     "enrolled": 58,
      "capacity": null,
      "meetings": [
       {
@@ -90,7 +90,7 @@
      "instructors": [
       "Khaldun Atef Mahmoud Bshara"
      ],
-     "enrolled": 23,
+     "enrolled": 25,
      "capacity": null,
      "meetings": [
       {
@@ -108,6 +108,32 @@
        "building": "Khoury"
       }
      ]
+    },
+    {
+     "type": "Lecture",
+     "number": "3",
+     "instructor": "Khaldun Atef Mahmoud Bshara",
+     "instructors": [
+      "Khaldun Atef Mahmoud Bshara"
+     ],
+     "enrolled": 0,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "T",
+       "start": "11:00",
+       "end": "12:20",
+       "room": "Bahrain221",
+       "building": "Bahrain"
+      },
+      {
+       "day": "R",
+       "start": "11:00",
+       "end": "12:20",
+       "room": "Aggad307",
+       "building": "Aggad"
+      }
+     ]
     }
    ]
   },
@@ -123,7 +149,7 @@
      "instructors": [
       "Bader Mohummad Mahmuod \"Abdalrahman Alaraj\""
      ],
-     "enrolled": 2,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -151,34 +177,12 @@
    "sections": [
     {
      "type": "Lecture",
-     "number": "1",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 2,
-     "capacity": null,
-     "meetings": [
-      {
-       "day": "S",
-       "start": "08:00",
-       "end": "09:20",
-       "room": "A.Shaheen206",
-       "building": "A.Shaheen"
-      },
-      {
-       "day": "M",
-       "start": "08:00",
-       "end": "09:20",
-       "room": "A.Shaheen206",
-       "building": "A.Shaheen"
-      }
-     ]
-    },
-    {
-     "type": "Lecture",
      "number": "2",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 0,
+     "instructor": "Majdi Mohammad Ibraheim Al-Malki",
+     "instructors": [
+      "Majdi Mohammad Ibraheim Al-Malki"
+     ],
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -211,7 +215,7 @@
      "instructors": [
       "Majdi Mohammad Ibraheim Al-Malki"
      ],
-     "enrolled": 3,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -237,7 +241,7 @@
      "instructors": [
       "Majdi Mohammad Ibraheim Al-Malki"
      ],
-     "enrolled": 0,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -268,7 +272,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 8,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -301,14 +305,14 @@
      "instructors": [
       "Hasan Ahmad Soliman Ladadweh"
      ],
-     "enrolled": 8,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
        "day": "T",
        "start": "09:30",
        "end": "10:50",
-       "room": "Bahrain321",
+       "room": "Bahrain301",
        "building": "Bahrain"
       },
       {
@@ -322,7 +326,7 @@
        "day": "R",
        "start": "09:30",
        "end": "10:20",
-       "room": "Bahrain321",
+       "room": "Bahrain301",
        "building": "Bahrain"
       }
      ]
@@ -366,7 +370,7 @@
        "day": "W",
        "start": "14:00",
        "end": "16:50",
-       "room": "Bahrain221",
+       "room": "Bahrain301",
        "building": "Bahrain"
       }
      ]
@@ -407,15 +411,17 @@
     {
      "type": "Lecture",
      "number": "1",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Lena Mohammad Abdel-Hamid Meari",
+     "instructors": [
+      "Lena Mohammad Abdel-Hamid Meari"
+     ],
      "enrolled": 0,
      "capacity": null,
      "meetings": [
       {
        "day": "M",
-       "start": "11:00",
-       "end": "13:50",
+       "start": "14:00",
+       "end": "16:50",
        "room": "Bahrain401",
        "building": "Bahrain"
       }

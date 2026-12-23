@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-21T10:37:12+00:00",
+ "updated_at": "2026-12-23T09:24:57+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -690,14 +690,6 @@
     "10:50"
    ],
    [
-    "PSYC331",
-    "1",
-    null,
-    "T",
-    "11:00",
-    "12:20"
-   ],
-   [
     "TRAN4380",
     "1",
     "Yasser Mohawesh Hussein Amro",
@@ -728,14 +720,6 @@
     "W",
     "09:30",
     "10:50"
-   ],
-   [
-    "PSYC331",
-    "1",
-    null,
-    "W",
-    "11:00",
-    "12:20"
    ],
    [
     "ENGL435",
@@ -812,14 +796,6 @@
     "12:20"
    ],
    [
-    "PSYC438",
-    "2",
-    "Maurice F. B. Backleh",
-    "S",
-    "14:00",
-    "16:50"
-   ],
-   [
     "TRAN3360",
     "1",
     null,
@@ -842,6 +818,14 @@
     "M",
     "11:00",
     "12:20"
+   ],
+   [
+    "ENCS5337",
+    "2",
+    null,
+    "M",
+    "12:30",
+    "13:50"
    ],
    [
     "CULS332",
@@ -1342,14 +1326,6 @@
   ],
   "A.Shaheen206": [
    [
-    "SOCI234",
-    "1",
-    null,
-    "S",
-    "08:00",
-    "09:20"
-   ],
-   [
     "ARAB2320",
     "1",
     "Nasralla Mohammad Ahmad Alshaier",
@@ -1380,14 +1356,6 @@
     "S",
     "14:00",
     "15:20"
-   ],
-   [
-    "SOCI234",
-    "1",
-    null,
-    "M",
-    "08:00",
-    "09:20"
    ],
    [
     "ARAB2320",
@@ -1668,7 +1636,7 @@
    [
     "SOCI234",
     "2",
-    null,
+    "Majdi Mohammad Ibraheim Al-Malki",
     "S",
     "09:30",
     "10:50"
@@ -1700,7 +1668,7 @@
    [
     "SOCI234",
     "2",
-    null,
+    "Majdi Mohammad Ibraheim Al-Malki",
     "M",
     "09:30",
     "10:50"
@@ -3760,6 +3728,14 @@
     "16:50"
    ],
    [
+    "PSYC439",
+    "1",
+    "Nedaa M. I. Awad",
+    "W",
+    "09:30",
+    "10:50"
+   ],
+   [
     "PSYC4392",
     "1",
     "Nedaa M. I. Awad",
@@ -3782,6 +3758,14 @@
     "W",
     "14:00",
     "16:50"
+   ],
+   [
+    "PSYC439",
+    "1",
+    "Nedaa M. I. Awad",
+    "R",
+    "09:30",
+    "10:50"
    ],
    [
     "PSYC4392",
@@ -5578,6 +5562,14 @@
     "10:50"
    ],
    [
+    "SOCI231",
+    "3",
+    "Khaldun Atef Mahmoud Bshara",
+    "R",
+    "11:00",
+    "12:20"
+   ],
+   [
     "ENME335",
     "1",
     "Sameh Nabil Abdel Jabbar Abu Awad",
@@ -6872,12 +6864,28 @@
     "10:50"
    ],
    [
+    "ENCS5332",
+    "1",
+    "Khader Shehadeh Nassar Mohammad",
+    "M",
+    "11:00",
+    "13:50"
+   ],
+   [
     "ENMC4411",
     "1",
     "Sameh Nabil Abdel Jabbar Abu Awad",
     "T",
     "09:30",
     "10:50"
+   ],
+   [
+    "NURS2242",
+    "1",
+    null,
+    "T",
+    "12:00",
+    "13:50"
    ],
    [
     "ENMC4411",
@@ -7344,6 +7352,14 @@
     "R",
     "08:00",
     "10:50"
+   ],
+   [
+    "ENPL3242",
+    "3",
+    "Salem Abdul Latif Abdul Karim Thawaba",
+    "R",
+    "14:00",
+    "16:50"
    ]
   ],
   "Aggad521": [
@@ -7846,6 +7862,14 @@
     "13:50"
    ],
    [
+    "FINN438",
+    "4",
+    "Monther Mohammad Mifleh Nijim",
+    "S",
+    "14:00",
+    "15:20"
+   ],
+   [
     "TRAN4390",
     "1",
     "Tamara Mohammad Salah Barakat",
@@ -7860,6 +7884,14 @@
     "M",
     "11:00",
     "12:20"
+   ],
+   [
+    "FINN438",
+    "4",
+    "Monther Mohammad Mifleh Nijim",
+    "M",
+    "14:00",
+    "15:20"
    ],
    [
     "FINN438",
@@ -8398,8 +8430,8 @@
     "1",
     "Ijtiead A. H. Abu Thabet",
     "S",
-    "11:00",
-    "13:50"
+    "10:00",
+    "10:50"
    ],
    [
     "ECON235",
@@ -9056,8 +9088,8 @@
     "12:20"
    ],
    [
-    "BUSA333",
-    "3",
+    "BUSA4322",
+    "1",
     "Mira K. J. Almukarker",
     "S",
     "12:30",
@@ -9088,8 +9120,8 @@
     "12:20"
    ],
    [
-    "BUSA333",
-    "3",
+    "BUSA4322",
+    "1",
     "Mira K. J. Almukarker",
     "M",
     "12:30",
@@ -9666,11 +9698,11 @@
     "13:50"
    ],
    [
-    "BUSA4322",
+    "SPAU3340",
     "1",
-    null,
+    "Mu'Tasem Shareef Khalaf Khalaf",
     "W",
-    "09:30",
+    "08:00",
     "10:50"
    ],
    [
@@ -9748,14 +9780,6 @@
     "12:20"
    ],
    [
-    "BUSA4322",
-    "1",
-    null,
-    "T",
-    "09:30",
-    "10:50"
-   ],
-   [
     "MKET4310",
     "1",
     "Samah Ahmad Hamed Abu Assab",
@@ -9778,22 +9802,6 @@
     "W",
     "09:30",
     "10:50"
-   ],
-   [
-    "MKET4310",
-    "1",
-    "Samah Ahmad Hamed Abu Assab",
-    "W",
-    "11:00",
-    "12:20"
-   ],
-   [
-    "MKET2310",
-    "1",
-    "Samah Ahmad Hamed Abu Assab",
-    "W",
-    "12:30",
-    "13:50"
    ],
    [
     "BUSA3371",
@@ -9802,6 +9810,22 @@
     "R",
     "09:30",
     "10:50"
+   ],
+   [
+    "MKET4310",
+    "1",
+    "Samah Ahmad Hamed Abu Assab",
+    "R",
+    "11:00",
+    "12:20"
+   ],
+   [
+    "MKET2310",
+    "1",
+    "Samah Ahmad Hamed Abu Assab",
+    "R",
+    "12:30",
+    "13:50"
    ]
   ],
   "Al-Juraysi327": [
@@ -10230,6 +10254,24 @@
     "13:50"
    ]
   ],
+  "Aweidah305": [
+   [
+    "MUSI1310",
+    "1",
+    null,
+    "T",
+    "14:00",
+    "15:20"
+   ],
+   [
+    "MUSI1310",
+    "1",
+    null,
+    "R",
+    "14:00",
+    "15:20"
+   ]
+  ],
   "Bahrain101": [
    [
     "UNIV1110",
@@ -10468,6 +10510,14 @@
     "10:50"
    ],
    [
+    "SOCI231",
+    "3",
+    "Khaldun Atef Mahmoud Bshara",
+    "T",
+    "11:00",
+    "12:20"
+   ],
+   [
     "PSYC338",
     "1",
     "Sama Suheil Salman Dawani",
@@ -10484,6 +10534,14 @@
     "15:20"
    ],
    [
+    "PSYC332",
+    "1",
+    "Fardous Mohammad Hussien Salameh",
+    "W",
+    "09:30",
+    "10:50"
+   ],
+   [
     "SOCI232",
     "1",
     "Bader Mohummad Mahmuod \"Abdalrahman Alaraj\"",
@@ -10498,14 +10556,6 @@
     "W",
     "12:30",
     "13:50"
-   ],
-   [
-    "SOCI438",
-    "1",
-    "Bader Mohummad Mahmuod \"Abdalrahman Alaraj\"",
-    "W",
-    "14:00",
-    "16:50"
    ],
    [
     "CULS331",
@@ -10544,7 +10594,7 @@
    [
     "CPSY7220",
     "2",
-    null,
+    "Razzan H. A. Quran",
     "S",
     "09:00",
     "10:50"
@@ -10552,7 +10602,131 @@
    [
     "CPSY6380",
     "1",
+    "Razzan H. A. Quran",
+    "S",
+    "11:00",
+    "13:50"
+   ],
+   [
+    "CPSY8110",
+    "1",
+    "Nedaa M. I. Awad",
+    "S",
+    "15:00",
+    "15:50"
+   ],
+   [
+    "SOCI736",
+    "1",
+    "Lena Mohammad Abdel-Hamid Meari",
+    "M",
+    "11:00",
+    "13:50"
+   ],
+   [
+    "SOCI341",
+    "1",
+    "Hasan Ahmad Soliman Ladadweh",
+    "T",
+    "09:30",
+    "10:50"
+   ],
+   [
+    "COMP9312",
+    "1",
+    "Mustafa Irsan Abdallah Jarrar",
+    "T",
+    "14:00",
+    "16:50"
+   ],
+   [
+    "SOCI438",
+    "1",
+    "Bader Mohummad Mahmuod \"Abdalrahman Alaraj\"",
+    "W",
+    "14:00",
+    "16:50"
+   ],
+   [
+    "SOCI341",
+    "1",
+    "Hasan Ahmad Soliman Ladadweh",
+    "R",
+    "09:30",
+    "10:20"
+   ],
+   [
+    "CPSY8300",
+    "1",
     null,
+    "R",
+    "14:00",
+    "16:50"
+   ]
+  ],
+  "Bahrain321": [
+   [
+    "PSYC438",
+    "1",
+    "Maurice F. B. Backleh",
+    "S",
+    "11:00",
+    "13:50"
+   ],
+   [
+    "PSYC438",
+    "2",
+    "Maurice F. B. Backleh",
+    "S",
+    "14:00",
+    "16:50"
+   ],
+   [
+    "PSYC332",
+    "1",
+    "Fardous Mohammad Hussien Salameh",
+    "T",
+    "09:30",
+    "10:50"
+   ],
+   [
+    "PSYC332",
+    "2",
+    "Fardous Mohammad Hussien Salameh",
+    "T",
+    "11:00",
+    "12:20"
+   ],
+   [
+    "SOCI341",
+    "1",
+    "Hasan Ahmad Soliman Ladadweh",
+    "W",
+    "09:30",
+    "10:50"
+   ],
+   [
+    "CPSY6310",
+    "1",
+    "Razzan H. A. Quran",
+    "W",
+    "14:00",
+    "16:50"
+   ],
+   [
+    "PSYC332",
+    "2",
+    "Fardous Mohammad Hussien Salameh",
+    "R",
+    "11:00",
+    "12:20"
+   ]
+  ],
+  "Bahrain401": [
+   [
+    "SWEN6305",
+    "1",
+    "Adel Abdul Mughani Abdul Ghani Taweel",
     "S",
     "11:00",
     "13:50"
@@ -10570,100 +10744,16 @@
     "1",
     "Lena Mohammad Abdel-Hamid Meari",
     "M",
-    "11:00",
-    "13:50"
-   ],
-   [
-    "SOCI736",
-    "1",
-    "Lena Mohammad Abdel-Hamid Meari",
-    "M",
-    "11:00",
-    "13:50"
-   ],
-   [
-    "COMP9312",
-    "1",
-    "Mustafa Irsan Abdallah Jarrar",
-    "T",
     "14:00",
     "16:50"
-   ],
-   [
-    "CPSY7220",
-    "1",
-    null,
-    "W",
-    "08:00",
-    "09:50"
-   ],
-   [
-    "CPSY6310",
-    "1",
-    null,
-    "W",
-    "14:00",
-    "16:50"
-   ]
-  ],
-  "Bahrain321": [
-   [
-    "SWEN6305",
-    "1",
-    "Adel Abdul Mughani Abdul Ghani Taweel",
-    "S",
-    "11:00",
-    "13:50"
-   ],
-   [
-    "SOCI341",
-    "1",
-    "Hasan Ahmad Soliman Ladadweh",
-    "T",
-    "09:30",
-    "10:50"
-   ],
-   [
-    "SOCI341",
-    "1",
-    "Hasan Ahmad Soliman Ladadweh",
-    "W",
-    "09:30",
-    "10:50"
-   ],
-   [
-    "SOCI341",
-    "1",
-    "Hasan Ahmad Soliman Ladadweh",
-    "R",
-    "09:30",
-    "10:20"
-   ]
-  ],
-  "Bahrain401": [
-   [
-    "PSYC438",
-    "1",
-    "Maurice F. B. Backleh",
-    "S",
-    "11:00",
-    "13:50"
-   ],
-   [
-    "CPSY8110",
-    "1",
-    "Nedaa M. I. Awad",
-    "S",
-    "15:00",
-    "15:50"
    ],
    [
     "SOCI830",
     "1",
-    null,
+    "Lena Mohammad Abdel-Hamid Meari",
     "M",
-    "11:00",
-    "13:50"
+    "14:00",
+    "16:50"
    ]
   ],
   "Bamieh002": [
@@ -10765,14 +10855,6 @@
    ]
   ],
   "Bamieh101": [
-   [
-    "PHED120",
-    "1",
-    "Mahmoud W. M. Kaied",
-    "S",
-    "08:00",
-    "09:50"
-   ],
    [
     "PHED428",
     "1",
@@ -10986,7 +11068,7 @@
    [
     "PSYC233",
     "1",
-    null,
+    "Suhair Awdah Nade Najjar",
     "M",
     "12:30",
     "13:50"
@@ -11488,7 +11570,7 @@
    [
     "PSYC233",
     "1",
-    null,
+    "Suhair Awdah Nade Najjar",
     "S",
     "12:30",
     "13:50"
@@ -11680,6 +11762,14 @@
     "13:50"
    ],
    [
+    "PSYC236",
+    "2",
+    "Maurice F. B. Backleh",
+    "T",
+    "14:00",
+    "15:20"
+   ],
+   [
     "INED4323",
     "1",
     "Ayman Abdelmajeed Saleem Rezeqallah",
@@ -11734,6 +11824,14 @@
     "R",
     "12:30",
     "13:50"
+   ],
+   [
+    "PSYC236",
+    "2",
+    "Maurice F. B. Backleh",
+    "R",
+    "14:00",
+    "15:20"
    ]
   ],
   "Bamieh116": [
@@ -12402,12 +12500,12 @@
     "13:50"
    ],
    [
-    "PSYC236",
-    "2",
-    "Maurice F. B. Backleh",
+    "PHED120",
+    "1",
+    "Rafi Hussien Mahmoud Asfour",
     "T",
     "14:00",
-    "15:20"
+    "15:50"
    ],
    [
     "ENEE4303",
@@ -12432,14 +12530,6 @@
     "W",
     "11:00",
     "13:50"
-   ],
-   [
-    "PSYC236",
-    "2",
-    "Maurice F. B. Backleh",
-    "W",
-    "14:00",
-    "15:20"
    ],
    [
     "PUBA3392",
@@ -12694,6 +12784,14 @@
     "13:50"
    ],
    [
+    "SPAU3390",
+    "1",
+    "Mu'Tasem Shareef Khalaf Khalaf",
+    "T",
+    "08:00",
+    "09:20"
+   ],
+   [
     "ENCS5323",
     "2",
     "Mohammad Khaleel Issa Jubran",
@@ -12748,6 +12846,14 @@
     "W",
     "12:30",
     "13:50"
+   ],
+   [
+    "SPAU3390",
+    "1",
+    "Mu'Tasem Shareef Khalaf Khalaf",
+    "R",
+    "08:00",
+    "09:20"
    ],
    [
     "ENCS4370",
@@ -13004,14 +13110,6 @@
     "M",
     "11:00",
     "13:50"
-   ],
-   [
-    "PHED7200",
-    "1",
-    "Waleed Mohammad Hassan Shaheen",
-    "M",
-    "14:00",
-    "15:50"
    ],
    [
     "INED4382",
@@ -13312,14 +13410,6 @@
     "13:50"
    ],
    [
-    "PSYC439",
-    "1",
-    "Nedaa M. I. Awad",
-    "W",
-    "09:30",
-    "10:50"
-   ],
-   [
     "ARAB1360",
     "14",
     "Ibrahim Mohammad Ahmad Abu Hashhash",
@@ -13334,14 +13424,6 @@
     "W",
     "12:30",
     "13:50"
-   ],
-   [
-    "PSYC439",
-    "1",
-    "Nedaa M. I. Awad",
-    "R",
-    "09:30",
-    "10:50"
    ],
    [
     "ARAB1360",
@@ -13368,6 +13450,14 @@
     "S",
     "09:30",
     "10:50"
+   ],
+   [
+    "PSYC437",
+    "2",
+    "\"Tareqyoseef\" N. Y. Abumattar",
+    "S",
+    "11:00",
+    "12:20"
    ],
    [
     "ARAB2361",
@@ -13532,6 +13622,14 @@
     "10:50"
    ],
    [
+    "PSYC437",
+    "2",
+    "\"Tareqyoseef\" N. Y. Abumattar",
+    "M",
+    "11:00",
+    "12:20"
+   ],
+   [
     "HIST231",
     "1",
     "Musa Abdelmuti Isaa Sroor",
@@ -13548,22 +13646,6 @@
     "15:20"
    ],
    [
-    "PSYC332",
-    "1",
-    "Fardous Mohammad Hussien Salameh",
-    "T",
-    "09:30",
-    "10:50"
-   ],
-   [
-    "PSYC332",
-    "2",
-    "Fardous Mohammad Hussien Salameh",
-    "T",
-    "11:00",
-    "12:20"
-   ],
-   [
     "ARAB236",
     "1",
     "Ali Hasan Ali Khawaja",
@@ -13578,14 +13660,6 @@
     "T",
     "14:00",
     "15:20"
-   ],
-   [
-    "PSYC332",
-    "1",
-    "Fardous Mohammad Hussien Salameh",
-    "W",
-    "09:30",
-    "10:50"
    ],
    [
     "CULS331",
@@ -13610,14 +13684,6 @@
     "R",
     "09:30",
     "10:50"
-   ],
-   [
-    "PSYC332",
-    "2",
-    "Fardous Mohammad Hussien Salameh",
-    "R",
-    "11:00",
-    "12:20"
    ],
    [
     "SOCI231",
@@ -13970,7 +14036,7 @@
    [
     "ENCS2340",
     "4",
-    null,
+    "Ismail Mohammad Mousa Khater",
     "T",
     "12:30",
     "13:50"
@@ -14050,7 +14116,7 @@
    [
     "ENCS2340",
     "4",
-    null,
+    "Ismail Mohammad Mousa Khater",
     "R",
     "12:30",
     "13:50"
@@ -15168,7 +15234,7 @@
    [
     "ENCS3310",
     "2",
-    "Elias D. Y. Khalil",
+    null,
     "T",
     "12:30",
     "13:50"
@@ -15232,7 +15298,7 @@
    [
     "ENCS3310",
     "2",
-    "Elias D. Y. Khalil",
+    null,
     "R",
     "12:30",
     "13:50"
@@ -15978,14 +16044,6 @@
     "R",
     "11:00",
     "12:20"
-   ],
-   [
-    "ENCS5332",
-    "1",
-    "Khader Shehadeh Nassar Mohammad",
-    "R",
-    "12:30",
-    "13:50"
    ]
   ],
   "Masri307": [
@@ -16448,6 +16506,14 @@
     "12:20"
    ],
    [
+    "ENCS5337",
+    "2",
+    null,
+    "S",
+    "12:30",
+    "13:50"
+   ],
+   [
     "MSCE6341",
     "1",
     "Abdalkarim Ishaq Ibraheem Awad",
@@ -16590,14 +16656,6 @@
     "R",
     "12:30",
     "13:50"
-   ],
-   [
-    "ENCS5337",
-    "2",
-    "Ahmad Suhail Ahmad Afaneh",
-    "R",
-    "14:00",
-    "15:20"
    ]
   ],
   "Masri407": [
@@ -16738,14 +16796,6 @@
     "T",
     "12:30",
     "13:50"
-   ],
-   [
-    "ENCS5337",
-    "2",
-    "Ahmad Suhail Ahmad Afaneh",
-    "T",
-    "14:00",
-    "15:20"
    ],
    [
     "ENCS2308",
@@ -16896,7 +16946,7 @@
    [
     "ENCS4130",
     "9",
-    null,
+    "Ismail Mohammad Mousa Khater",
     "R",
     "11:00",
     "13:50"
@@ -17030,14 +17080,6 @@
     "W",
     "11:00",
     "12:20"
-   ],
-   [
-    "ENCS5332",
-    "1",
-    "Khader Shehadeh Nassar Mohammad",
-    "W",
-    "12:30",
-    "13:50"
    ],
    [
     "ENEE2311",
@@ -18054,6 +18096,14 @@
     "12:20"
    ],
    [
+    "PAEP3312",
+    "1",
+    "Sana' Jamil Abdallah Atari",
+    "S",
+    "11:00",
+    "12:20"
+   ],
+   [
     "HEBR331",
     "2",
     "Jalal Abed Alruhman Musa Rommaneh",
@@ -18080,6 +18130,14 @@
    [
     "ECON3311",
     "3",
+    "Sana' Jamil Abdallah Atari",
+    "M",
+    "11:00",
+    "12:20"
+   ],
+   [
+    "PAEP3312",
+    "1",
     "Sana' Jamil Abdallah Atari",
     "M",
     "11:00",
@@ -19408,9 +19466,9 @@
     "13:50"
    ],
    [
-    "SPAU3390",
-    "1",
-    "Mu'Tasem Shareef Khalaf Khalaf",
+    "NURS133",
+    "2",
+    "Mahmoud W. M. Kaied",
     "T",
     "14:00",
     "15:20"
@@ -19448,9 +19506,9 @@
     "13:50"
    ],
    [
-    "SPAU3390",
-    "1",
-    "Mu'Tasem Shareef Khalaf Khalaf",
+    "NURS133",
+    "2",
+    "Mahmoud W. M. Kaied",
     "W",
     "14:00",
     "15:20"
@@ -19944,14 +20002,6 @@
     "15:50"
    ],
    [
-    "SPAU3340",
-    "1",
-    "Mu'Tasem Shareef Khalaf Khalaf",
-    "W",
-    "08:00",
-    "10:50"
-   ],
-   [
     "MONS8310",
     "1",
     "Omar Hasan Abdulghani Almahmoud",
@@ -20120,14 +20170,6 @@
     "09:20"
    ],
    [
-    "NURS133",
-    "1",
-    null,
-    "S",
-    "09:30",
-    "10:50"
-   ],
-   [
     "PHAR3210",
     "2",
     "Kamal A. K. Hamayel",
@@ -20150,14 +20192,6 @@
     "M",
     "08:00",
     "09:20"
-   ],
-   [
-    "NURS133",
-    "1",
-    null,
-    "M",
-    "09:30",
-    "10:50"
    ],
    [
     "GEOG210",
@@ -20394,14 +20428,6 @@
     "13:50"
    ],
    [
-    "NURS2242",
-    "1",
-    null,
-    "T",
-    "14:00",
-    "15:50"
-   ],
-   [
     "NURS1211",
     "2",
     "Sahar Jamal Abed El Aziz Hassan",
@@ -20448,14 +20474,6 @@
     "R",
     "12:30",
     "13:50"
-   ],
-   [
-    "NURS2242",
-    "2",
-    null,
-    "R",
-    "14:00",
-    "15:50"
    ]
   ],
   "PNH317": [
@@ -21396,8 +21414,8 @@
     "1",
     "Abdallah Salahedin Saleh Sayyed Ahmad",
     "T",
-    "15:00",
-    "15:50"
+    "16:00",
+    "16:50"
    ],
    [
     "PHYS830",
@@ -22234,6 +22252,14 @@
     "R",
     "11:00",
     "11:50"
+   ],
+   [
+    "NURS2242",
+    "2",
+    null,
+    "R",
+    "12:00",
+    "13:50"
    ],
    [
     "PHYS430",

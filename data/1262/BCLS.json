@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-21T10:37:12+00:00",
+ "updated_at": "2026-12-23T09:24:57+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Suzan Khamees Hussein Edkaidek"
      ],
-     "enrolled": 2,
+     "enrolled": 31,
      "capacity": null,
      "meetings": [
       {
@@ -57,7 +57,7 @@
      "instructors": [
       "Suzan Khamees Hussein Edkaidek"
      ],
-     "enrolled": 10,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -81,7 +81,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 1,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -98,7 +98,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 3,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -115,7 +115,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -134,7 +134,7 @@
      "instructors": [
       "Suzan Khamees Hussein Edkaidek"
      ],
-     "enrolled": 8,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -151,7 +151,7 @@
      "number": "5",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -177,7 +177,7 @@
      "instructors": [
       "Firas A. M. Qunneis"
      ],
-     "enrolled": 9,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -196,7 +196,7 @@
      "instructors": [
       "Firas A. M. Qunneis"
      ],
-     "enrolled": 32,
+     "enrolled": 44,
      "capacity": null,
      "meetings": [
       {
@@ -215,7 +215,7 @@
      "instructors": [
       "Hamam A. H. Ali"
      ],
-     "enrolled": 7,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -253,7 +253,7 @@
      "instructors": [
       "Hamam A. H. Ali"
      ],
-     "enrolled": 14,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -279,7 +279,7 @@
      "instructors": [
       "Firas A. M. Qunneis"
      ],
-     "enrolled": 16,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -298,7 +298,7 @@
      "instructors": [
       "Firas A. M. Qunneis"
      ],
-     "enrolled": 29,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -317,7 +317,7 @@
      "instructors": [
       "Hamam A. H. Ali"
      ],
-     "enrolled": 10,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -355,7 +355,7 @@
      "instructors": [
       "Firas A. M. Qunneis"
      ],
-     "enrolled": 10,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -374,7 +374,7 @@
      "instructors": [
       "Firas A. M. Qunneis"
      ],
-     "enrolled": 5,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -400,7 +400,7 @@
      "instructors": [
       "Jaber Jamil Ibrahim Hajali"
      ],
-     "enrolled": 22,
+     "enrolled": 33,
      "capacity": null,
      "meetings": [
       {
@@ -426,7 +426,7 @@
      "instructors": [
       "Jaber Jamil Ibrahim Hajali"
      ],
-     "enrolled": 23,
+     "enrolled": 27,
      "capacity": null,
      "meetings": [
       {
@@ -450,7 +450,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 11,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -469,7 +469,7 @@
      "instructors": [
       "Jaber Jamil Ibrahim Hajali"
      ],
-     "enrolled": 14,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -486,7 +486,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 14,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -503,7 +503,7 @@
      "number": "4",
      "instructor": null,
      "instructors": [],
-     "enrolled": 6,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {

@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-21T10:37:12+00:00",
+ "updated_at": "2026-12-23T09:24:57+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Nashaat A. A. Aqtash"
      ],
-     "enrolled": 2,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -64,7 +64,7 @@
      "instructors": [
       "Belal A. S. Doufesh"
      ],
-     "enrolled": 36,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -100,7 +100,7 @@
      "instructors": [
       "Belal A. S. Doufesh"
      ],
-     "enrolled": 14,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -119,7 +119,7 @@
      "instructors": [
       "Belal A. S. Doufesh"
      ],
-     "enrolled": 1,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -143,7 +143,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 37,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -160,7 +160,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 29,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -177,7 +177,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 8,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -203,7 +203,7 @@
      "instructors": [
       "Belal A. S. Doufesh"
      ],
-     "enrolled": 36,
+     "enrolled": 44,
      "capacity": null,
      "meetings": [
       {
@@ -236,7 +236,7 @@
      "instructors": [
       "Jumane Ali Mustafa Qunnaisse"
      ],
-     "enrolled": 4,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -253,7 +253,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 2,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -270,7 +270,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 2,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -287,7 +287,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -313,7 +313,7 @@
      "instructors": [
       "Belal A. S. Doufesh"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -332,7 +332,7 @@
      "instructors": [
       "Nasser Aldden J. K. Khasib"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -358,7 +358,7 @@
      "instructors": [
       "Nasser Aldden J. K. Khasib"
      ],
-     "enrolled": 1,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -391,7 +391,7 @@
      "instructors": [
       "Nashaat A. A. Aqtash"
      ],
-     "enrolled": 6,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -424,7 +424,7 @@
      "instructors": [
       "Bassam Rizeq Mofleh Ewaida"
      ],
-     "enrolled": 3,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -443,7 +443,7 @@
      "instructors": [
       "Bassam Rizeq Mofleh Ewaida"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -462,7 +462,7 @@
      "instructors": [
       "Laura Yousif Issa Sayej"
      ],
-     "enrolled": 4,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -486,7 +486,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 10,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -503,7 +503,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 5,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -520,7 +520,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 5,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -546,7 +546,7 @@
      "instructors": [
       "Duha Abdulatif Rateb Abu Hijjleh"
      ],
-     "enrolled": 8,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -577,7 +577,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 5,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -594,7 +594,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 1,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -611,7 +611,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 3,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -628,7 +628,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 3,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -654,7 +654,7 @@
      "instructors": [
       "Walid Omar Awad Shurafa"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -687,7 +687,7 @@
      "instructors": [
       "Walid Omar Awad Shurafa"
      ],
-     "enrolled": 1,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -720,7 +720,7 @@
      "instructors": [
       "Belal A. S. Doufesh"
      ],
-     "enrolled": 8,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -739,7 +739,7 @@
      "instructors": [
       "Bassam Rizeq Mofleh Ewaida"
      ],
-     "enrolled": 8,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -765,7 +765,7 @@
      "instructors": [
       "Jumane Ali Mustafa Qunnaisse"
      ],
-     "enrolled": 6,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -784,7 +784,7 @@
      "instructors": [
       "Jumane Ali Mustafa Qunnaisse"
      ],
-     "enrolled": 3,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -803,7 +803,7 @@
      "instructors": [
       "Jumane Ali Mustafa Qunnaisse"
      ],
-     "enrolled": 3,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -829,7 +829,7 @@
      "instructors": [
       "Nasser Aldden J. K. Khasib"
      ],
-     "enrolled": 12,
+     "enrolled": 14,
      "capacity": null,
      "meetings": []
     }
@@ -847,7 +847,7 @@
      "instructors": [
       "Nasser Aldden J. K. Khasib"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -906,7 +906,7 @@
      "instructors": [
       "Bassam Rizeq Mofleh Ewaida"
      ],
-     "enrolled": 3,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -937,7 +937,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 26,
+     "enrolled": 32,
      "capacity": null,
      "meetings": [
       {
@@ -956,7 +956,7 @@
      "instructors": [
       "Jumane Ali Mustafa Qunnaisse"
      ],
-     "enrolled": 6,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -1001,7 +1001,7 @@
      "instructors": [
       "Belal A. S. Doufesh"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -1020,7 +1020,7 @@
      "instructors": [
       "Nasser Aldden J. K. Khasib"
      ],
-     "enrolled": 0,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -1072,7 +1072,7 @@
      "instructors": [
       "Walid Omar Awad Shurafa"
      ],
-     "enrolled": 9,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -1091,7 +1091,7 @@
      "instructors": [
       "Nashaat A. A. Aqtash"
      ],
-     "enrolled": 19,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -1117,7 +1117,7 @@
      "instructors": [
       "Walid Omar Awad Shurafa"
      ],
-     "enrolled": 1,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {

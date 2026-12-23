@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-21T10:37:12+00:00",
+ "updated_at": "2026-12-23T09:24:57+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -29,7 +29,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 25,
+     "enrolled": 28,
      "capacity": null,
      "meetings": [
       {
@@ -140,7 +140,7 @@
      "instructors": [
       "Allan S. E. Tubaileh"
      ],
-     "enrolled": 43,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -178,7 +178,7 @@
      "instructors": [
       "Allan S. E. Tubaileh"
      ],
-     "enrolled": 14,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -197,7 +197,7 @@
      "instructors": [
       "Ahmad Ismael Abd Al-Hafith Balasie"
      ],
-     "enrolled": 5,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -280,7 +280,7 @@
      "instructors": [
       "Ibrahim Mohammad Othman Hammad"
      ],
-     "enrolled": 20,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -382,7 +382,7 @@
      "instructors": [
       "Nidal Mohammad Abdel Qader Farhat"
      ],
-     "enrolled": 5,
+     "enrolled": 42,
      "capacity": null,
      "meetings": [
       {
@@ -408,7 +408,7 @@
      "instructors": [
       "Nidal Mohammad Abdel Qader Farhat"
      ],
-     "enrolled": 2,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -441,7 +441,7 @@
      "instructors": [
       "Ibrahim Mohammad Othman Hammad"
      ],
-     "enrolled": 0,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -474,7 +474,7 @@
      "instructors": [
       "Ibrahim Mohammad Othman Hammad"
      ],
-     "enrolled": 2,
+     "enrolled": 4,
      "capacity": null,
      "meetings": []
     }
@@ -492,7 +492,7 @@
      "instructors": [
       "Sameh Nabil Abdel Jabbar Abu Awad"
      ],
-     "enrolled": 12,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -518,7 +518,7 @@
      "instructors": [
       "Ibrahim Mohammad Othman Hammad"
      ],
-     "enrolled": 21,
+     "enrolled": 43,
      "capacity": null,
      "meetings": [
       {
@@ -551,7 +551,7 @@
      "instructors": [
       "Nidal Mohammad Abdel Qader Farhat"
      ],
-     "enrolled": 9,
+     "enrolled": 27,
      "capacity": null,
      "meetings": [
       {
@@ -584,7 +584,7 @@
      "instructors": [
       "Mohannad Abd Latif Saleh Tahboub"
      ],
-     "enrolled": 4,
+     "enrolled": 29,
      "capacity": null,
      "meetings": [
       {
@@ -610,7 +610,7 @@
      "instructors": [
       "Mohannad Abd Latif Saleh Tahboub"
      ],
-     "enrolled": 5,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -643,7 +643,7 @@
      "instructors": [
       "Mohammad Mahmoud Hasan Al Karaeen"
      ],
-     "enrolled": 12,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -676,7 +676,7 @@
      "instructors": [
       "Sameh Nabil Abdel Jabbar Abu Awad"
      ],
-     "enrolled": 10,
+     "enrolled": 34,
      "capacity": null,
      "meetings": [
       {
@@ -735,7 +735,7 @@
      "instructors": [
       "Rashad Irsan Hassan Mustafa"
      ],
-     "enrolled": 15,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -779,7 +779,7 @@
      "instructors": [
       "Adel Abd Elkader Atef Dweik"
      ],
-     "enrolled": 22,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -871,7 +871,7 @@
      "instructors": [
       "Allan S. E. Tubaileh"
      ],
-     "enrolled": 2,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -904,7 +904,7 @@
      "instructors": [
       "Rashad Irsan Hassan Mustafa"
      ],
-     "enrolled": 43,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -937,7 +937,7 @@
      "instructors": [
       "Ahmed Mohammed Ahmed Abu Hanieh"
      ],
-     "enrolled": 14,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -1112,7 +1112,7 @@
      "instructors": [
       "Ahmed Mohammed Ahmed Abu Hanieh"
      ],
-     "enrolled": 24,
+     "enrolled": 26,
      "capacity": null,
      "meetings": [
       {
@@ -1145,7 +1145,7 @@
      "instructors": [
       "Rashad Irsan Hassan Mustafa"
      ],
-     "enrolled": 25,
+     "enrolled": 27,
      "capacity": null,
      "meetings": [
       {
