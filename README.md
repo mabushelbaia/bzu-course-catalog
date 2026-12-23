@@ -47,7 +47,7 @@ Days use Ritaj's letters: `S` Sat, `U` Sun, `M` Mon, `T` Tue, `W` Wed, `R` Thu. 
 - Ritaj lists semesters that aren't published yet; asking for one shows the current semester instead. The scraper notices and skips them, so "newest 3" means the newest 3 published semesters.
 - A semester's files are rewritten only when its data changed. Every run stamps `checked_at` in `data/index.json`, so there is one small commit a day even when nothing changed: it shows the data is current, and it keeps GitHub from pausing the schedule (it pauses scheduled workflows in repos with 60 days of no activity). Before a semester replaces its published files, `bzu_catalog/check.py` looks for the shapes a broken parse takes: no courses where there were some, courses or sections down by half since the last run, or a column gone missing across the board (meeting times, rooms, instructors, enrolment, well-formed course codes). If any turn up, that semester keeps its last good files and the run fails, so GitHub emails the repo owner instead of the site showing a broken schedule.
 
-`.github/workflows/scrape.yml` runs once a day at 03:17 UTC (and on demand, with optional semester codes). It starts FlareSolverr as a service container, runs the parser tests, scrapes, and commits `data/` if anything changed.
+`.github/workflows/scrape.yml` runs on demand (with optional semester codes): it starts FlareSolverr as a service container, runs the parser tests, scrapes, and commits `data/` if anything changed. Its daily schedule is disabled because GitHub-hosted runner IPs are blocked by Ritaj's Cloudflare check; see "Daily run from your machine" below.
 
 ## Run it locally
 
@@ -70,7 +70,7 @@ crontab -e
 # 17 3 * * * /path/to/bzu-course-catalog/scripts/daily-scrape.sh >> /path/to/bzu-course-catalog/daily-scrape.log 2>&1
 ```
 
-Make sure `uv` is on cron's `PATH` (on macOS add `PATH=/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:/usr/bin:/bin` at the top of the crontab). Once the local job is running, remove the `schedule:` block from `.github/workflows/scrape.yml` to stop daily failure emails; `workflow_dispatch` still works for manual runs.
+Make sure `uv` is on cron's `PATH` (on macOS add `PATH=/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:/usr/bin:/bin` at the top of the crontab). GitHub Actions' scheduled scrape is disabled; `workflow_dispatch` still works for manual runs.
 
 ## License
 
