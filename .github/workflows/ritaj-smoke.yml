@@ -9,16 +9,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     services:
-      solver:
-        # TRAWL is a FlareSolverr-compatible drop-in (same /v1 API).
-        image: ghcr.io/germondai/trawl:2.0.1
+      flaresolverr:
+        image: flaresolverr/flaresolverr:latest
         ports:
           - 8191:8191
-        options: >-
-          --shm-size=1gb
-        env:
-          SESSION_CACHE_DRIVER: memory
-          BROWSER_POOL_SIZE: "1"
     env:
       FLARESOLVERR_URL: http://localhost:8191/v1
     steps:
@@ -27,7 +21,7 @@ jobs:
       - name: Runner's public IP
         run: curl -s --max-time 10 https://api.ipify.org?format=json || true
 
-      - name: Wait for solver
+      - name: Wait for FlareSolverr
         run: |
           for i in $(seq 30); do
             curl -sf -X POST "$FLARESOLVERR_URL" -H 'Content-Type: application/json' -d '{"cmd":"sessions.list"}' >/dev/null && exit 0

@@ -60,6 +60,18 @@ uv run python -m bzu_catalog parse saved-page.html --out data  # no network
 uv run --group dev pytest
 ```
 
+### Daily run from your machine
+
+GitHub-hosted runners use datacenter IPs that Ritaj's Cloudflare check often blocks, even when the same code works locally. To publish data from a machine with a clean IP, `scripts/daily-scrape.sh` runs the scrape against your local FlareSolverr and commits/pushes `data/`:
+
+```sh
+docker run -d --name flaresolverr -p 8191:8191 --restart unless-stopped flaresolverr/flaresolverr:latest
+crontab -e
+# 17 3 * * * /path/to/bzu-course-catalog/scripts/daily-scrape.sh >> /path/to/bzu-course-catalog/daily-scrape.log 2>&1
+```
+
+Make sure `uv` is on cron's `PATH` (on macOS add `PATH=/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:/usr/bin:/bin` at the top of the crontab). Once the local job is running, remove the `schedule:` block from `.github/workflows/scrape.yml` to stop daily failure emails; `workflow_dispatch` still works for manual runs.
+
 ## License
 
 [MIT](LICENSE) © Mohammad Abu-Shelbaia. The schedule data belongs to Birzeit University.
