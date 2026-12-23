@@ -35,8 +35,8 @@ jobs:
           SESSION_CACHE_DRIVER: memory
           BROWSER_POOL_SIZE: "1"
     env:
-      # Either name works; the code prefers TRAWL_URL.
-      TRAWL_URL: http://localhost:8191/v1
+      # TRAWL speaks FlareSolverr's /v1 API, so the existing variable name still works.
+      FLARESOLVERR_URL: http://localhost:8191/v1
     steps:
       - uses: actions/checkout@v7
 
