@@ -1,8 +1,8 @@
-"""Fetches Ritaj's public Course Browser through FlareSolverr (no login).
+"""Fetches Ritaj's public Course Browser through a FlareSolverr-compatible solver (no login).
 
-Ritaj sits behind a bot check, so plain HTTP requests are blocked; FlareSolverr runs a real browser,
-passes the check and returns the page HTML. This is the same container course-schedule uses, minus
-the authenticated session.
+Ritaj sits behind a bot check, so plain HTTP requests are blocked; the solver runs a real browser,
+passes the check and returns the page HTML. FlareSolverr works, but TRAWL exposes the same /v1 API
+and can be swapped in as a drop-in replacement.
 """
 
 import os
@@ -11,7 +11,8 @@ import time
 
 import httpx
 
-FLARESOLVERR_URL = os.environ.get("FLARESOLVERR_URL", "http://localhost:8191/v1")
+# TRAWL is FlareSolverr-compatible; accept either env var name.
+FLARESOLVERR_URL = os.environ.get("TRAWL_URL") or os.environ.get("FLARESOLVERR_URL", "http://localhost:8191/v1")
 # bu=182 returns every course in the university (all faculties and departments).
 COURSES_URL = "https://ritaj.birzeit.edu/hemis/courses?term={term}&bu=182&mode=CB&lang=en"
 

@@ -23,14 +23,20 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     services:
-      flaresolverr:
-        image: flaresolverr/flaresolverr:latest
+      solver:
+        # TRAWL is a FlareSolverr-compatible drop-in (same /v1 API). It tends to solve
+        # Cloudflare challenges more reliably on GitHub runners than FlareSolverr.
+        image: ghcr.io/germondai/trawl:2.0.1
         ports:
           - 8191:8191
+        options: >-
+          --shm-size=1gb
         env:
-          LOG_LEVEL: info
+          SESSION_CACHE_DRIVER: memory
+          BROWSER_POOL_SIZE: "1"
     env:
-      FLARESOLVERR_URL: http://localhost:8191/v1
+      # Either name works; the code prefers TRAWL_URL.
+      TRAWL_URL: http://localhost:8191/v1
     steps:
       - uses: actions/checkout@v7
 

@@ -1,4 +1,4 @@
-"""Asks FlareSolverr for a few Ritaj pages and says whether each one came back for real.
+"""Asks a FlareSolverr-compatible solver for a few Ritaj pages and says whether each one came back for real.
 
 Exit code 0 when every page is real, 1 when any is blocked or unavailable. Uses only the standard
 library so it runs without installing the project.
@@ -10,7 +10,8 @@ import re
 import sys
 import urllib.request
 
-FLARESOLVERR_URL = os.environ.get("FLARESOLVERR_URL", "http://localhost:8191/v1")
+# TRAWL is FlareSolverr-compatible; accept either env var name.
+FLARESOLVERR_URL = os.environ.get("TRAWL_URL") or os.environ.get("FLARESOLVERR_URL", "http://localhost:8191/v1")
 PAGES = {
     # Small page: Ritaj's front door
     "home": ("https://ritaj.birzeit.edu/", None),
