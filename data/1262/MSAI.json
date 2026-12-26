@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T09:24:57+00:00",
+ "updated_at": "2026-12-26T19:26:31+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -81,7 +81,7 @@
      "instructors": [
       "Radi A. R. Jarrar"
      ],
-     "enrolled": 3,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -112,10 +112,10 @@
      "meetings": [
       {
        "day": "S",
-       "start": "08:00",
-       "end": "10:50",
-       "room": "ALSADIK307",
-       "building": "ALSADIK"
+       "start": "14:00",
+       "end": "16:50",
+       "room": "Aggad407",
+       "building": "Aggad"
       }
      ]
     }

@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T11:04:30+00:00",
+ "updated_at": "2026-12-26T19:26:31+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -67,7 +67,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 10,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -84,7 +84,7 @@
      "number": "4",
      "instructor": null,
      "instructors": [],
-     "enrolled": 14,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -101,7 +101,7 @@
      "number": "5",
      "instructor": null,
      "instructors": [],
-     "enrolled": 9,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -139,7 +139,7 @@
      "instructors": [
       "Maysam Ibrahim Sulaiman Khatib"
      ],
-     "enrolled": 13,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -156,7 +156,7 @@
      "number": "8",
      "instructor": null,
      "instructors": [],
-     "enrolled": 9,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -173,7 +173,7 @@
      "number": "9",
      "instructor": null,
      "instructors": [],
-     "enrolled": 4,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -190,7 +190,7 @@
      "number": "10",
      "instructor": null,
      "instructors": [],
-     "enrolled": 5,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -207,7 +207,7 @@
      "number": "11",
      "instructor": null,
      "instructors": [],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -226,7 +226,7 @@
      "instructors": [
       "Yazan Jamal Ibrahim Abu Farha"
      ],
-     "enrolled": 18,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -260,7 +260,7 @@
      "number": "14",
      "instructor": null,
      "instructors": [],
-     "enrolled": 12,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -286,7 +286,7 @@
      "instructors": [
       "Hakam Suleiman Nu'Man Shehadeh"
      ],
-     "enrolled": 11,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -319,7 +319,7 @@
      "instructors": [
       "Jamal Othman Hosen Seyam"
      ],
-     "enrolled": 14,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -350,7 +350,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 39,
+     "enrolled": 41,
      "capacity": null,
      "meetings": [
       {
@@ -374,7 +374,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 41,
+     "enrolled": 42,
      "capacity": null,
      "meetings": [
       {
@@ -398,7 +398,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 36,
+     "enrolled": 37,
      "capacity": null,
      "meetings": [
       {
@@ -424,7 +424,7 @@
      "instructors": [
       "Ismail Mohammad Mousa Khater"
      ],
-     "enrolled": 52,
+     "enrolled": 51,
      "capacity": null,
      "meetings": [
       {
@@ -448,7 +448,7 @@
      "number": "5",
      "instructor": null,
      "instructors": [],
-     "enrolled": 7,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -496,7 +496,7 @@
      "number": "7",
      "instructor": null,
      "instructors": [],
-     "enrolled": 34,
+     "enrolled": 31,
      "capacity": null,
      "meetings": [
       {
@@ -544,7 +544,7 @@
      "number": "9",
      "instructor": null,
      "instructors": [],
-     "enrolled": 37,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -570,7 +570,7 @@
      "instructors": [
       "Abdel Salam Muhammad Khader Sayyad"
      ],
-     "enrolled": 42,
+     "enrolled": 44,
      "capacity": null,
      "meetings": [
       {
@@ -596,7 +596,7 @@
      "instructors": [
       "Anas Nedal Mohammad Mousa"
      ],
-     "enrolled": 25,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -629,7 +629,7 @@
      "instructors": [
       "Ibrahim Ahmed Abdallah Nemer"
      ],
-     "enrolled": 8,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -655,7 +655,7 @@
      "instructors": [
       "Ibrahim Ahmed Abdallah Nemer"
      ],
-     "enrolled": 4,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -681,7 +681,7 @@
      "instructors": [
       "Abualseoud Ahmad Abualseoud Hanani"
      ],
-     "enrolled": 3,
+     "enrolled": 2,
      "capacity": null,
      "meetings": [
       {
@@ -707,7 +707,7 @@
      "instructors": [
       "Abualseoud Ahmad Abualseoud Hanani"
      ],
-     "enrolled": 7,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -740,7 +740,7 @@
      "instructors": [
       "Ahmad Suhail Ahmad Afaneh"
      ],
-     "enrolled": 20,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -759,7 +759,7 @@
      "instructors": [
       "Abdel Salam Muhammad Khader Sayyad"
      ],
-     "enrolled": 20,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -778,7 +778,7 @@
      "instructors": [
       "Aziz Mohammed Ahmad Qaroush"
      ],
-     "enrolled": 20,
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -804,7 +804,7 @@
      "instructors": [
       "Yousef T. Y. Abuhamda"
      ],
-     "enrolled": 45,
+     "enrolled": 46,
      "capacity": null,
      "meetings": [
       {
@@ -828,7 +828,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 45,
+     "enrolled": 46,
      "capacity": null,
      "meetings": [
       {
@@ -861,7 +861,7 @@
      "instructors": [
       "Ahmed I. A. Shawahna"
      ],
-     "enrolled": 45,
+     "enrolled": 41,
      "capacity": null,
      "meetings": [
       {
@@ -965,7 +965,7 @@
      "instructors": [
       "Mohammad Khaleel Issa Jubran"
      ],
-     "enrolled": 36,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -1024,7 +1024,7 @@
      "instructors": [
       "Alhareth M. T. Zyoud"
      ],
-     "enrolled": 45,
+     "enrolled": 49,
      "capacity": null,
      "meetings": [
       {
@@ -1083,7 +1083,7 @@
      "instructors": [
       "Aziz Mohammed Ahmad Qaroush"
      ],
-     "enrolled": 45,
+     "enrolled": 46,
      "capacity": null,
      "meetings": [
       {
@@ -1109,7 +1109,7 @@
      "instructors": [
       "Ismail Mohammad Mousa Khater"
      ],
-     "enrolled": 45,
+     "enrolled": 44,
      "capacity": null,
      "meetings": [
       {
@@ -1135,7 +1135,7 @@
      "instructors": [
       "Aziz Mohammed Ahmad Qaroush"
      ],
-     "enrolled": 45,
+     "enrolled": 44,
      "capacity": null,
      "meetings": [
       {
@@ -1194,7 +1194,7 @@
      "instructors": [
       "Shadi Abd Al-Aleim Younis Daana"
      ],
-     "enrolled": 20,
+     "enrolled": 25,
      "capacity": null,
      "meetings": [
       {
@@ -1319,7 +1319,7 @@
      "instructors": [
       "Shadi Abd Al-Aleim Younis Daana"
      ],
-     "enrolled": 18,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -1364,7 +1364,7 @@
      "instructors": [
       "Abualseoud Ahmad Abualseoud Hanani"
      ],
-     "enrolled": 18,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -1383,7 +1383,7 @@
      "instructors": [
       "Abdalkarim Ishaq Ibraheem Awad"
      ],
-     "enrolled": 18,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -1426,7 +1426,7 @@
      "instructors": [
       "Mohammad Khaleel Issa Jubran"
      ],
-     "enrolled": 16,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -1443,7 +1443,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 16,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -1536,7 +1536,7 @@
      "number": "8",
      "instructor": null,
      "instructors": [],
-     "enrolled": 16,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -1600,7 +1600,7 @@
      "instructors": [
       "Abdel Salam Muhammad Khader Sayyad"
      ],
-     "enrolled": 34,
+     "enrolled": 36,
      "capacity": null,
      "meetings": [
       {
@@ -1619,7 +1619,7 @@
      "instructors": [
       "Abdel Salam Muhammad Khader Sayyad"
      ],
-     "enrolled": 42,
+     "enrolled": 41,
      "capacity": null,
      "meetings": [
       {
@@ -1715,7 +1715,7 @@
      "instructors": [
       "Qadri A. A. Mayyala"
      ],
-     "enrolled": 45,
+     "enrolled": 44,
      "capacity": null,
      "meetings": [
       {
@@ -1741,7 +1741,7 @@
      "instructors": [
       "Qadri A. A. Mayyala"
      ],
-     "enrolled": 45,
+     "enrolled": 46,
      "capacity": null,
      "meetings": [
       {
@@ -1800,7 +1800,7 @@
      "instructors": [
       "Ahmed I. A. Shawahna"
      ],
-     "enrolled": 34,
+     "enrolled": 33,
      "capacity": null,
      "meetings": [
       {
@@ -1826,7 +1826,7 @@
      "instructors": [
       "Mohammed Sami Abdul Karim Hussein"
      ],
-     "enrolled": 23,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -1859,7 +1859,7 @@
      "instructors": [
       "Hanna Saba Hanna Bullata"
      ],
-     "enrolled": 45,
+     "enrolled": 44,
      "capacity": null,
      "meetings": [
       {
@@ -1944,7 +1944,7 @@
      "instructors": [
       "Maysam Ibrahim Sulaiman Khatib"
      ],
-     "enrolled": 45,
+     "enrolled": 50,
      "capacity": null,
      "meetings": [
       {
@@ -1970,7 +1970,7 @@
      "instructors": [
       "Ahmad Suhail Ahmad Afaneh"
      ],
-     "enrolled": 39,
+     "enrolled": 37,
      "capacity": null,
      "meetings": [
       {
@@ -1996,7 +1996,7 @@
      "instructors": [
       "Ahmad Suhail Ahmad Afaneh"
      ],
-     "enrolled": 32,
+     "enrolled": 33,
      "capacity": null,
      "meetings": [
       {
@@ -2029,7 +2029,7 @@
      "instructors": [
       "Wasel Tahsin Ahmad Ghanem"
      ],
-     "enrolled": 45,
+     "enrolled": 44,
      "capacity": null,
      "meetings": [
       {
@@ -2131,7 +2131,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 16,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -2157,7 +2157,7 @@
      "instructors": [
       "Khader Shehadeh Nassar Mohammad"
      ],
-     "enrolled": 16,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -2221,7 +2221,7 @@
      "instructors": [
       "Rania Talal Ribhi Shahwan"
      ],
-     "enrolled": 18,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -2240,7 +2240,7 @@
      "instructors": [
       "Rania Talal Ribhi Shahwan"
      ],
-     "enrolled": 18,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -2366,7 +2366,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 18,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -2402,7 +2402,7 @@
      "instructors": [
       "Yazan Jamal Ibrahim Abu Farha"
      ],
-     "enrolled": 18,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -2438,7 +2438,7 @@
      "instructors": [
       "Yazan Jamal Ibrahim Abu Farha"
      ],
-     "enrolled": 18,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -2651,7 +2651,7 @@
      "instructors": [
       "Rania Talal Ribhi Shahwan"
      ],
-     "enrolled": 1,
+     "enrolled": 2,
      "capacity": null,
      "meetings": []
     },
@@ -3058,7 +3058,7 @@
      "instructors": [
       "Mohammed S. M. Khalil"
      ],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     }
@@ -3135,7 +3135,7 @@
      "instructors": [
       "Khader Shehadeh Nassar Mohammad"
      ],
-     "enrolled": 26,
+     "enrolled": 23,
      "capacity": null,
      "meetings": [
       {
@@ -3185,7 +3185,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 24,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -3218,7 +3218,7 @@
      "instructors": [
       "Yazan Jamal Ibrahim Abu Farha"
      ],
-     "enrolled": 31,
+     "enrolled": 32,
      "capacity": null,
      "meetings": [
       {
@@ -3244,7 +3244,7 @@
      "instructors": [
       "Yazan Jamal Ibrahim Abu Farha"
      ],
-     "enrolled": 16,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -3277,7 +3277,7 @@
      "instructors": [
       "Rania Talal Ribhi Shahwan"
      ],
-     "enrolled": 14,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -3329,7 +3329,7 @@
      "instructors": [
       "Rania Talal Ribhi Shahwan"
      ],
-     "enrolled": 45,
+     "enrolled": 44,
      "capacity": null,
      "meetings": [
       {
@@ -3428,7 +3428,7 @@
      "instructors": [
       "Hakam Suleiman Nu'Man Shehadeh"
      ],
-     "enrolled": 35,
+     "enrolled": 37,
      "capacity": null,
      "meetings": [
       {
@@ -3454,7 +3454,7 @@
      "instructors": [
       "Abdalkarim Ishaq Ibraheem Awad"
      ],
-     "enrolled": 45,
+     "enrolled": 44,
      "capacity": null,
      "meetings": [
       {

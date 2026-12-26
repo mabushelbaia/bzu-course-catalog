@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T11:04:30+00:00",
+ "updated_at": "2026-12-26T19:26:31+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Rafi Hussien Mahmoud Asfour"
      ],
-     "enrolled": 8,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -57,7 +57,7 @@
      "instructors": [
       "Rafi Hussien Mahmoud Asfour"
      ],
-     "enrolled": 4,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -142,7 +142,7 @@
      "instructors": [
       "Khaled Ali Mahmoud Mallouh"
      ],
-     "enrolled": 4,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -201,7 +201,7 @@
      "instructors": [
       "Reem Mustafa Mohammad Hamad"
      ],
-     "enrolled": 25,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -227,7 +227,7 @@
      "instructors": [
       "Reem Mustafa Mohammad Hamad"
      ],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -260,7 +260,7 @@
      "instructors": [
       "Tareq Gazi Ayesh Raja"
      ],
-     "enrolled": 39,
+     "enrolled": 42,
      "capacity": null,
      "meetings": [
       {
@@ -279,7 +279,7 @@
      "instructors": [
       "Mahmoud W. M. Kaied"
      ],
-     "enrolled": 8,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -298,7 +298,7 @@
      "instructors": [
       "Sana' Mohammad Mahmoud Liftawi"
      ],
-     "enrolled": 15,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -315,7 +315,7 @@
      "number": "4",
      "instructor": null,
      "instructors": [],
-     "enrolled": 17,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -341,7 +341,7 @@
      "instructors": [
       "Khaled Ali Mahmoud Mallouh"
      ],
-     "enrolled": 19,
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -367,7 +367,7 @@
      "instructors": [
       "Tareq Gazi Ayesh Raja"
      ],
-     "enrolled": 13,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -530,7 +530,7 @@
      "instructors": [
       "Rafi Hussien Mahmoud Asfour"
      ],
-     "enrolled": 7,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -563,7 +563,7 @@
      "instructors": [
       "Tareq Gazi Ayesh Raja"
      ],
-     "enrolled": 21,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -622,7 +622,7 @@
      "instructors": [
       "Iyad Abdallh Hassan Yousef"
      ],
-     "enrolled": 13,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -674,7 +674,7 @@
      "instructors": [
       "Iyad Abdallh Hassan Yousef"
      ],
-     "enrolled": 4,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -707,7 +707,7 @@
      "instructors": [
       "Khaled Ali Mahmoud Mallouh"
      ],
-     "enrolled": 12,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -766,7 +766,7 @@
      "instructors": [
       "Reem Mustafa Mohammad Hamad"
      ],
-     "enrolled": 13,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -792,7 +792,7 @@
      "instructors": [
       "Mahmoud W. M. Kaied"
      ],
-     "enrolled": 10,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -818,7 +818,7 @@
      "instructors": [
       "Mahmoud W. M. Kaied"
      ],
-     "enrolled": 6,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -903,7 +903,7 @@
      "instructors": [
       "Mahmoud W. M. Kaied"
      ],
-     "enrolled": 5,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -929,7 +929,7 @@
      "instructors": [
       "Reem Mustafa Mohammad Hamad"
      ],
-     "enrolled": 10,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -948,7 +948,7 @@
      "instructors": [
       "Reem Mustafa Mohammad Hamad"
      ],
-     "enrolled": 8,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -974,7 +974,7 @@
      "instructors": [
       "Sana' Mohammad Mahmoud Liftawi"
      ],
-     "enrolled": 4,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -1000,7 +1000,7 @@
      "instructors": [
       "Sana' Mohammad Mahmoud Liftawi"
      ],
-     "enrolled": 13,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -1089,7 +1089,7 @@
      "instructors": [
       "Khaled Ali Mahmoud Mallouh"
      ],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     },
@@ -1107,9 +1107,9 @@
     {
      "type": "Lecture",
      "number": "4",
-     "instructor": "Iyad Abdallh Hassan Yousef",
+     "instructor": "Khaled Ali Mahmoud Mallouh",
      "instructors": [
-      "Iyad Abdallh Hassan Yousef"
+      "Khaled Ali Mahmoud Mallouh"
      ],
      "enrolled": 0,
      "capacity": null,
@@ -1155,7 +1155,7 @@
      "instructors": [
       "Waleed Mohammad Hassan Shaheen"
      ],
-     "enrolled": 3,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -1181,7 +1181,7 @@
      "instructors": [
       "Waleed Mohammad Hassan Shaheen"
      ],
-     "enrolled": 1,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -1207,7 +1207,7 @@
      "instructors": [
       "Waleed Mohammad Hassan Shaheen"
      ],
-     "enrolled": 6,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
@@ -1240,7 +1240,7 @@
      "instructors": [
       "Sana' Mohammad Mahmoud Liftawi"
      ],
-     "enrolled": 15,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -1325,7 +1325,7 @@
      "instructors": [
       "Waleed Mohammad Hassan Shaheen"
      ],
-     "enrolled": 14,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -1495,7 +1495,7 @@
      "instructors": [
       "Waleed Mohammad Hassan Shaheen"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     }

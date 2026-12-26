@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T11:04:30+00:00",
+ "updated_at": "2026-12-26T19:26:31+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -57,7 +57,7 @@
      "instructors": [
       "Sameh Nabil Abdel Jabbar Abu Awad"
      ],
-     "enrolled": 15,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -128,7 +128,7 @@
      "instructors": [
       "Ihab Mohammad Said Abu Ajamieh"
      ],
-     "enrolled": 22,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -187,7 +187,7 @@
      "instructors": [
       "Ihab Mohammad Said Abu Ajamieh"
      ],
-     "enrolled": 26,
+     "enrolled": 25,
      "capacity": null,
      "meetings": [
       {
@@ -220,7 +220,7 @@
      "instructors": [
       "Sameh Nabil Abdel Jabbar Abu Awad"
      ],
-     "enrolled": 13,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -377,7 +377,7 @@
      "instructors": [
       "Sameh Nabil Abdel Jabbar Abu Awad"
      ],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     },
@@ -472,7 +472,7 @@
      "instructors": [
       "Ahmad Ismael Abd Al-Hafith Balasie"
      ],
-     "enrolled": 11,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {

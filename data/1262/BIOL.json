@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T11:04:30+00:00",
+ "updated_at": "2026-12-26T19:26:31+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -67,7 +67,7 @@
      "instructors": [
       "Jamil Younis Mohammad Harb"
      ],
-     "enrolled": 22,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -303,7 +303,7 @@
      "instructors": [
       "Emilia Joseph Antonio Rappocciolo"
      ],
-     "enrolled": 45,
+     "enrolled": 44,
      "capacity": null,
      "meetings": [
       {
@@ -322,7 +322,7 @@
      "instructors": [
       "Emilia Joseph Antonio Rappocciolo"
      ],
-     "enrolled": 5,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -341,7 +341,7 @@
      "instructors": [
       "Emilia Joseph Antonio Rappocciolo"
      ],
-     "enrolled": 4,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -360,7 +360,7 @@
      "instructors": [
       "Munther Hikmat Mohummad Metani"
      ],
-     "enrolled": 6,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -398,7 +398,7 @@
      "instructors": [
       "Shadi Khalil Mohummad Hasan"
      ],
-     "enrolled": 20,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -450,7 +450,7 @@
      "instructors": [
       "Abdallah Taha Suleiman Abu Taha"
      ],
-     "enrolled": 33,
+     "enrolled": 36,
      "capacity": null,
      "meetings": [
       {
@@ -505,7 +505,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 14,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -546,7 +546,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 15,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -563,7 +563,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 7,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -582,7 +582,7 @@
      "instructors": [
       "Rasmi Fayez Mussallam Abu Helu"
      ],
-     "enrolled": 13,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -601,7 +601,7 @@
      "instructors": [
       "Mahmoud N. A. Rawajbeh"
      ],
-     "enrolled": 4,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -646,7 +646,7 @@
      "instructors": [
       "Mahmoud Abdul-Rahman Husein Srour"
      ],
-     "enrolled": 17,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -703,7 +703,7 @@
      "instructors": [
       "Mohammed Majed Abdallatif Milhim"
      ],
-     "enrolled": 19,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -788,7 +788,7 @@
      "instructors": [
       "Mohammed Majed Abdallatif Milhim"
      ],
-     "enrolled": 27,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -840,7 +840,7 @@
      "instructors": [
       "Mohammed Majed Abdallatif Milhim"
      ],
-     "enrolled": 13,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {

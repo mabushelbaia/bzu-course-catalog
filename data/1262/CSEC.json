@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T11:04:30+00:00",
+ "updated_at": "2026-12-26T19:26:31+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -15,7 +15,7 @@
  "counts": {
   "courses": 12,
   "sections": 31,
-  "instructors": 6,
+  "instructors": 11,
   "rooms": 13
  },
  "courses": [
@@ -97,7 +97,7 @@
      "instructors": [
       "Murad Subhi Abdelkareem Njoum"
      ],
-     "enrolled": 20,
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -130,7 +130,7 @@
      "instructors": [
       "Abdallah Haidar Mohammad Karakra"
      ],
-     "enrolled": 23,
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -149,7 +149,7 @@
      "instructors": [
       "Abdallah Haidar Mohammad Karakra"
      ],
-     "enrolled": 6,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -168,7 +168,7 @@
      "instructors": [
       "Abdallah Haidar Mohammad Karakra"
      ],
-     "enrolled": 17,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -223,8 +223,10 @@
     {
      "type": "Lecture",
      "number": "1",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Rashid F. R. Yousef",
+     "instructors": [
+      "Rashid F. R. Yousef"
+     ],
      "enrolled": 45,
      "capacity": null,
      "meetings": [
@@ -258,7 +260,7 @@
      "instructors": [
       "Ruba N. S. Awadallah"
      ],
-     "enrolled": 34,
+     "enrolled": 36,
      "capacity": null,
      "meetings": [
       {
@@ -289,7 +291,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 3,
+     "enrolled": 2,
      "capacity": null,
      "meetings": []
     },
@@ -298,7 +300,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 2,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     }
@@ -312,8 +314,10 @@
     {
      "type": "Lecture",
      "number": "1",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Ihab Basheer Mohammed Alshaer",
+     "instructors": [
+      "Ihab Basheer Mohammed Alshaer"
+     ],
      "enrolled": 3,
      "capacity": null,
      "meetings": []
@@ -321,17 +325,21 @@
     {
      "type": "Lecture",
      "number": "2",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 2,
+     "instructor": "Mohammad Y. M. Alkhanafseh",
+     "instructors": [
+      "Mohammad Y. M. Alkhanafseh"
+     ],
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     },
     {
      "type": "Lecture",
      "number": "3",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Abdallah Haidar Mohammad Karakra",
+     "instructors": [
+      "Abdallah Haidar Mohammad Karakra"
+     ],
      "enrolled": 3,
      "capacity": null,
      "meetings": []
@@ -339,8 +347,10 @@
     {
      "type": "Lecture",
      "number": "4",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Yousef W. S. Sabbah",
+     "instructors": [
+      "Yousef W. S. Sabbah"
+     ],
      "enrolled": 3,
      "capacity": null,
      "meetings": []
@@ -348,8 +358,10 @@
     {
      "type": "Lecture",
      "number": "5",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Refat T. A. Othman",
+     "instructors": [
+      "Refat T. A. Othman"
+     ],
      "enrolled": 2,
      "capacity": null,
      "meetings": []
@@ -357,8 +369,10 @@
     {
      "type": "Lecture",
      "number": "6",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Mohammad Y. M. Alkhanafseh",
+     "instructors": [
+      "Mohammad Y. M. Alkhanafseh"
+     ],
      "enrolled": 3,
      "capacity": null,
      "meetings": []
@@ -366,8 +380,10 @@
     {
      "type": "Lecture",
      "number": "7",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Ihab Basheer Mohammed Alshaer",
+     "instructors": [
+      "Ihab Basheer Mohammed Alshaer"
+     ],
      "enrolled": 3,
      "capacity": null,
      "meetings": []
@@ -375,8 +391,10 @@
     {
      "type": "Lecture",
      "number": "8",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Murad Subhi Abdelkareem Njoum",
+     "instructors": [
+      "Murad Subhi Abdelkareem Njoum"
+     ],
      "enrolled": 3,
      "capacity": null,
      "meetings": []
@@ -384,26 +402,32 @@
     {
      "type": "Lecture",
      "number": "9",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 2,
+     "instructor": "Abdallah Haidar Mohammad Karakra",
+     "instructors": [
+      "Abdallah Haidar Mohammad Karakra"
+     ],
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     },
     {
      "type": "Lecture",
      "number": "10",
-     "instructor": null,
-     "instructors": [],
-     "enrolled": 1,
+     "instructor": "Hafez Ali Hafez Barghouthi",
+     "instructors": [
+      "Hafez Ali Hafez Barghouthi"
+     ],
+     "enrolled": 2,
      "capacity": null,
      "meetings": []
     },
     {
      "type": "Lecture",
      "number": "11",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Hafez Ali Hafez Barghouthi",
+     "instructors": [
+      "Hafez Ali Hafez Barghouthi"
+     ],
      "enrolled": 3,
      "capacity": null,
      "meetings": []
@@ -411,8 +435,10 @@
     {
      "type": "Lecture",
      "number": "12",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Yousef W. S. Sabbah",
+     "instructors": [
+      "Yousef W. S. Sabbah"
+     ],
      "enrolled": 2,
      "capacity": null,
      "meetings": []
@@ -420,8 +446,10 @@
     {
      "type": "Lecture",
      "number": "13",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Mohammed H. S. Helal",
+     "instructors": [
+      "Mohammed H. S. Helal"
+     ],
      "enrolled": 2,
      "capacity": null,
      "meetings": []
@@ -429,8 +457,10 @@
     {
      "type": "Lecture",
      "number": "14",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Rashid F. R. Yousef",
+     "instructors": [
+      "Rashid F. R. Yousef"
+     ],
      "enrolled": 2,
      "capacity": null,
      "meetings": []
@@ -438,8 +468,10 @@
     {
      "type": "Lecture",
      "number": "15",
-     "instructor": null,
-     "instructors": [],
+     "instructor": "Hisham W. Y. Ihshaish",
+     "instructors": [
+      "Hisham W. Y. Ihshaish"
+     ],
      "enrolled": 3,
      "capacity": null,
      "meetings": []
@@ -522,7 +554,7 @@
      "instructors": [
       "Ihab Basheer Mohammed Alshaer"
      ],
-     "enrolled": 40,
+     "enrolled": 43,
      "capacity": null,
      "meetings": [
       {
@@ -555,7 +587,7 @@
      "instructors": [
       "Mohammad Y. M. Alkhanafseh"
      ],
-     "enrolled": 33,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {

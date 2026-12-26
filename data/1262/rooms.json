@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T11:04:30+00:00",
+ "updated_at": "2026-12-26T19:26:31+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -3972,14 +3972,6 @@
   ],
   "ALSADIK307": [
    [
-    "MSAI6360",
-    "1",
-    "Ihab Basheer Mohammed Alshaer",
-    "S",
-    "08:00",
-    "10:50"
-   ],
-   [
     "LECO7315",
     "1",
     "Amir M. M. Khalil",
@@ -6726,6 +6718,14 @@
     "13:50"
    ],
    [
+    "MSAI6360",
+    "1",
+    "Ihab Basheer Mohammed Alshaer",
+    "S",
+    "14:00",
+    "16:50"
+   ],
+   [
     "ENGL331",
     "2",
     "Sumaia Mohammad Ahmad Haj Mohammad",
@@ -9340,6 +9340,14 @@
     "13:50"
    ],
    [
+    "MKET4370",
+    "1",
+    null,
+    "S",
+    "14:00",
+    "15:20"
+   ],
+   [
     "ARAB2390",
     "1",
     "Thabit Muhammad Khalil Hamed",
@@ -9354,6 +9362,14 @@
     "M",
     "12:00",
     "13:50"
+   ],
+   [
+    "MKET4370",
+    "1",
+    null,
+    "M",
+    "14:00",
+    "15:20"
    ],
    [
     "FINN3300",
@@ -11294,7 +11310,7 @@
    [
     "CSEC3350",
     "1",
-    null,
+    "Rashid F. R. Yousef",
     "W",
     "08:00",
     "09:20"
@@ -11326,7 +11342,7 @@
    [
     "CSEC3350",
     "1",
-    null,
+    "Rashid F. R. Yousef",
     "R",
     "08:00",
     "09:20"
@@ -11740,7 +11756,7 @@
    [
     "EDUC2340",
     "1",
-    null,
+    "Jehad Abdel Hamid Othman Alshwaikh",
     "T",
     "11:00",
     "12:20"
@@ -11772,7 +11788,7 @@
    [
     "EDUC2340",
     "1",
-    null,
+    "Jehad Abdel Hamid Othman Alshwaikh",
     "W",
     "11:00",
     "12:20"
@@ -14618,7 +14634,7 @@
    [
     "COMP333",
     "5",
-    null,
+    "Alaa Sh. A. Nairat",
     "W",
     "15:30",
     "16:50"
@@ -14666,7 +14682,7 @@
    [
     "COMP333",
     "5",
-    null,
+    "Alaa Sh. A. Nairat",
     "R",
     "15:30",
     "16:50"
@@ -16432,7 +16448,7 @@
    [
     "COMP1310",
     "3",
-    null,
+    "Alaa Sh. A. Nairat",
     "R",
     "08:00",
     "09:50"
@@ -16506,7 +16522,7 @@
    [
     "COMP1310",
     "5",
-    null,
+    "Alaa Sh. A. Nairat",
     "R",
     "11:00",
     "13:50"

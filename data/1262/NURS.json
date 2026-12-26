@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T11:04:30+00:00",
+ "updated_at": "2026-12-26T19:26:31+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Sahar Jamal Abed El Aziz Hassan"
      ],
-     "enrolled": 31,
+     "enrolled": 33,
      "capacity": null,
      "meetings": [
       {
@@ -95,7 +95,7 @@
      "instructors": [
       "Hatem Khalaf Mohammed Idais Manasrah"
      ],
-     "enrolled": 33,
+     "enrolled": 34,
      "capacity": null,
      "meetings": [
       {
@@ -121,7 +121,7 @@
      "instructors": [
       "Areefa Afif Musbah Abukaresh"
      ],
-     "enrolled": 20,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -284,7 +284,7 @@
      "instructors": [
       "Ahmed A. R. Twam"
      ],
-     "enrolled": 16,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -310,7 +310,7 @@
      "instructors": [
       "Ahmed A. R. Twam"
      ],
-     "enrolled": 43,
+     "enrolled": 44,
      "capacity": null,
      "meetings": [
       {
@@ -374,7 +374,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 6,
+     "enrolled": 5,
      "capacity": null,
      "meetings": []
     },
@@ -428,7 +428,7 @@
      "number": "7",
      "instructor": null,
      "instructors": [],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     },
@@ -437,7 +437,7 @@
      "number": "8",
      "instructor": null,
      "instructors": [],
-     "enrolled": 5,
+     "enrolled": 6,
      "capacity": null,
      "meetings": []
     },
@@ -482,7 +482,7 @@
      "number": "13",
      "instructor": null,
      "instructors": [],
-     "enrolled": 1,
+     "enrolled": 2,
      "capacity": null,
      "meetings": []
     }
@@ -500,7 +500,7 @@
      "instructors": [
       "Hatem Khalaf Mohammed Idais Manasrah"
      ],
-     "enrolled": 33,
+     "enrolled": 35,
      "capacity": null,
      "meetings": [
       {
@@ -519,7 +519,7 @@
      "instructors": [
       "Hatem Khalaf Mohammed Idais Manasrah"
      ],
-     "enrolled": 18,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -538,7 +538,7 @@
      "instructors": [
       "Khalid Samer Ahmad Yaseen"
      ],
-     "enrolled": 61,
+     "enrolled": 63,
      "capacity": null,
      "meetings": [
       {
@@ -557,7 +557,7 @@
      "instructors": [
       "Ahmed A. R. Twam"
      ],
-     "enrolled": 39,
+     "enrolled": 40,
      "capacity": null,
      "meetings": [
       {
@@ -602,7 +602,7 @@
      "instructors": [
       "Lina Yaser Jalal El_Khairy"
      ],
-     "enrolled": 20,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -626,7 +626,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 42,
+     "enrolled": 43,
      "capacity": null,
      "meetings": [
       {
@@ -643,7 +643,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 18,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -669,7 +669,7 @@
      "instructors": [
       "Mutaz Mohammed Mohammed Jamil Dredei"
      ],
-     "enrolled": 35,
+     "enrolled": 34,
      "capacity": null,
      "meetings": [
       {
@@ -728,7 +728,7 @@
      "instructors": [
       "Lina Yaser Jalal El_Khairy"
      ],
-     "enrolled": 14,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -780,7 +780,7 @@
      "instructors": [
       "Lina Yaser Jalal El_Khairy"
      ],
-     "enrolled": 16,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -993,7 +993,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 17,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -1012,7 +1012,7 @@
      "instructors": [
       "Khalid Samer Ahmad Yaseen"
      ],
-     "enrolled": 32,
+     "enrolled": 33,
      "capacity": null,
      "meetings": [
       {
@@ -1341,7 +1341,7 @@
      "instructors": [
       "Mutaz Mohammed Mohammed Jamil Dredei"
      ],
-     "enrolled": 12,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {

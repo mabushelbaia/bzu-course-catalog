@@ -3,12 +3,12 @@
  "terms": {
   "1262": {
    "name": "Second Semester 2026/2027",
-   "updated_at": "2026-12-23T11:04:30+00:00",
-   "hash": "3b7e845888ba54ea9ef21493541064747b3ee17676152d4b0173bf83b01aec0d",
+   "updated_at": "2026-12-26T19:26:31+00:00",
+   "hash": "58e4256d53e8050785ac889eaf2113b2c214416b6f1f71afe8cbb574d6f1baea",
    "counts": {
     "courses": 1140,
     "sections": 2544,
-    "instructors": 521,
+    "instructors": 523,
     "rooms": 246
    },
    "prefixes": [
@@ -739,11 +739,9 @@
   }
  ],
  "published_terms": [
-  "1262",
-  "1261",
-  "1253"
+  "1262"
  ],
- "checked_at": "2026-12-23T11:05:41+00:00",
+ "checked_at": "2026-12-26T19:26:54+00:00",
  "current": {
   "term": "1261",
   "name": "First Semester 2026/2027",

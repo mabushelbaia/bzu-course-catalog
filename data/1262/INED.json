@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T11:04:30+00:00",
+ "updated_at": "2026-12-26T19:26:31+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -62,7 +62,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 21,
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -93,7 +93,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 8,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -117,7 +117,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 15,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -150,7 +150,7 @@
      "instructors": [
       "Amal Kaleel Abdelrazeq Deheidel"
      ],
-     "enrolled": 20,
+     "enrolled": 26,
      "capacity": null,
      "meetings": [
       {
@@ -183,7 +183,7 @@
      "instructors": [
       "Mahmoud Mohamad Hamdan Abu-Shama"
      ],
-     "enrolled": 4,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -207,7 +207,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 17,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -233,7 +233,7 @@
      "instructors": [
       "Ayman Abdelmajeed Saleem Rezeqallah"
      ],
-     "enrolled": 14,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -297,7 +297,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 16,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -321,7 +321,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 14,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -347,7 +347,7 @@
      "instructors": [
       "Ayman Abdelmajeed Saleem Rezeqallah"
      ],
-     "enrolled": 28,
+     "enrolled": 31,
      "capacity": null,
      "meetings": [
       {
@@ -380,7 +380,7 @@
      "instructors": [
       "Ahmad M. A. Aljanazrah"
      ],
-     "enrolled": 29,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -406,7 +406,7 @@
      "instructors": [
       "Nihal Adel Ibrahim Zurbah"
      ],
-     "enrolled": 15,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -432,7 +432,7 @@
      "instructors": [
       "Hasan Mahmoud Ali Abdelkareem"
      ],
-     "enrolled": 33,
+     "enrolled": 40,
      "capacity": null,
      "meetings": []
     }

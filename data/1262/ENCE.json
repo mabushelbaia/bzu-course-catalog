@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-23T11:04:30+00:00",
+ "updated_at": "2026-12-26T19:26:31+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Abdul Naser Amin Ahed Arafat"
      ],
-     "enrolled": 15,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -57,7 +57,7 @@
      "instructors": [
       "Jamal-Aldin Hisham Mohammad Zalatimo"
      ],
-     "enrolled": 18,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -76,7 +76,7 @@
      "instructors": [
       "Abdelrahman I. S. Hamdan"
      ],
-     "enrolled": 17,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -102,7 +102,7 @@
      "instructors": [
       "Mustafa Shaban Mas'Oud Abed Musa"
      ],
-     "enrolled": 22,
+     "enrolled": 23,
      "capacity": null,
      "meetings": [
       {
@@ -121,7 +121,7 @@
      "instructors": [
       "Mustafa Shaban Mas'Oud Abed Musa"
      ],
-     "enrolled": 41,
+     "enrolled": 46,
      "capacity": null,
      "meetings": [
       {
@@ -147,7 +147,7 @@
      "instructors": [
       "Saheem Kamel Abdullah Murshid"
      ],
-     "enrolled": 10,
+     "enrolled": 18,
      "capacity": null,
      "meetings": [
       {
@@ -180,7 +180,7 @@
      "instructors": [
       "Farhat M. M. Majadba"
      ],
-     "enrolled": 18,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -232,7 +232,7 @@
      "instructors": [
       "Khaled Adeeb Zaki Abaza"
      ],
-     "enrolled": 35,
+     "enrolled": 34,
      "capacity": null,
      "meetings": [
       {
@@ -265,7 +265,7 @@
      "instructors": [
       "Nizar Abdul-Hamid Yousef Assi"
      ],
-     "enrolled": 11,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -298,7 +298,7 @@
      "instructors": [
       "Abdelrahman I. S. Hamdan"
      ],
-     "enrolled": 13,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -331,7 +331,7 @@
      "instructors": [
       "Abdelrahman I. S. Hamdan"
      ],
-     "enrolled": 3,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -357,7 +357,7 @@
      "instructors": [
       "Abdelrahman I. S. Hamdan"
      ],
-     "enrolled": 2,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -416,7 +416,7 @@
      "instructors": [
       "Abdul Naser Amin Ahed Arafat"
      ],
-     "enrolled": 20,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -442,7 +442,7 @@
      "instructors": [
       "Abdul Naser Amin Ahed Arafat"
      ],
-     "enrolled": 11,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -468,7 +468,7 @@
      "instructors": [
       "Nizar Abdul-Hamid Yousef Assi"
      ],
-     "enrolled": 18,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -494,7 +494,7 @@
      "instructors": [
       "Nizar Abdul-Hamid Yousef Assi"
      ],
-     "enrolled": 20,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -520,7 +520,7 @@
      "instructors": [
       "Mustafa Shaban Mas'Oud Abed Musa"
      ],
-     "enrolled": 24,
+     "enrolled": 26,
      "capacity": null,
      "meetings": [
       {
@@ -546,7 +546,7 @@
      "instructors": [
       "Saheem Kamel Abdullah Murshid"
      ],
-     "enrolled": 25,
+     "enrolled": 27,
      "capacity": null,
      "meetings": [
       {
@@ -579,7 +579,7 @@
      "instructors": [
       "Ghada Jamil Husni Karaki"
      ],
-     "enrolled": 25,
+     "enrolled": 32,
      "capacity": null,
      "meetings": [
       {
@@ -612,7 +612,7 @@
      "instructors": [
       "Nizar Abdul-Hamid Yousef Assi"
      ],
-     "enrolled": 28,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -704,7 +704,7 @@
      "instructors": [
       "Abdelrahman I. S. Hamdan"
      ],
-     "enrolled": 45,
+     "enrolled": 44,
      "capacity": null,
      "meetings": [
       {
@@ -737,7 +737,7 @@
      "instructors": [
       "Khaled Adeeb Zaki Abaza"
      ],
-     "enrolled": 19,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -770,7 +770,7 @@
      "instructors": [
       "Farhat M. M. Majadba"
      ],
-     "enrolled": 31,
+     "enrolled": 33,
      "capacity": null,
      "meetings": [
       {
@@ -851,7 +851,7 @@
      "instructors": [
       "Mustafa Shaban Mas'Oud Abed Musa"
      ],
-     "enrolled": 7,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -877,7 +877,7 @@
      "instructors": [
       "Abdul Naser Amin Ahed Arafat"
      ],
-     "enrolled": 14,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -910,7 +910,7 @@
      "instructors": [
       "Mustafa Shaban Mas'Oud Abed Musa"
      ],
-     "enrolled": 18,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -943,7 +943,7 @@
      "instructors": [
       "Mustafa Shaban Mas'Oud Abed Musa"
      ],
-     "enrolled": 2,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -1042,7 +1042,7 @@
      "instructors": [
       "Khaled Adeeb Zaki Abaza"
      ],
-     "enrolled": 14,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -1148,7 +1148,7 @@
      "instructors": [
       "Ghada Jamil Husni Karaki"
      ],
-     "enrolled": 10,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -1232,7 +1232,7 @@
      "instructors": [
       "Abdul Naser Amin Ahed Arafat"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": []
     }
