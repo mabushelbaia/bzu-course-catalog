@@ -3,8 +3,8 @@
  "terms": {
   "1262": {
    "name": "Second Semester 2026/2027",
-   "updated_at": "2026-12-26T19:26:31+00:00",
-   "hash": "58e4256d53e8050785ac889eaf2113b2c214416b6f1f71afe8cbb574d6f1baea",
+   "updated_at": "2026-12-26T19:36:19+00:00",
+   "hash": "947f6111426b6733977aba62ee9569794e661e6287e5ee5ae50197b5d6ab0707",
    "counts": {
     "courses": 1140,
     "sections": 2544,
@@ -739,9 +739,11 @@
   }
  ],
  "published_terms": [
-  "1262"
+  "1262",
+  "1261",
+  "1253"
  ],
- "checked_at": "2026-12-26T19:26:54+00:00",
+ "checked_at": "2026-12-26T19:37:27+00:00",
  "current": {
   "term": "1261",
   "name": "First Semester 2026/2027",
