@@ -1,0 +1,26 @@
+# Once a day: open an issue if the schedules are out of date, however they are updated
+name: Stale data alert
+
+on:
+  schedule:
+    - cron: "23 6 * * *" # 06:23 UTC, morning in Palestine
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency: stale-alert
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: scripts/stale-alert.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
