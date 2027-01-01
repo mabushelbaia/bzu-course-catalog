@@ -5,9 +5,11 @@ name: Scrape course catalog
 # Ritaj's Cloudflare Turnstile check) and commit data/ when it changed.
 # If GitHub's datacenter IP is blocked, set PROXY_SERVER (and optionally PROXY_USERNAME /
 # PROXY_PASSWORD) repository secrets to route Byparr through a residential/WARP proxy.
+# Scheduled runs fire at 06:00 UTC then wait a random 0-20 minutes, so the scrape happens
+# between 08:00-08:20 (winter) or 09:00-09:20 (summer) Asia/Hebron, at a different minute daily.
 on:
   schedule:
-    - cron: "17 3 * * *"   # 03:17 UTC, early morning in Palestine
+    - cron: "0 6 * * *"
   workflow_dispatch:
     inputs:
       terms:
@@ -39,6 +41,13 @@ jobs:
     env:
       FLARESOLVERR_URL: http://localhost:8191/v1
     steps:
+      - name: Randomize scheduled run time
+        if: github.event_name == 'schedule'
+        run: |
+          minutes=$((RANDOM % 21))
+          echo "Waiting $minutes min; run will start around $(TZ=Asia/Hebron date -d "+${minutes} minutes" +'%H:%M %Z')"
+          sleep $((minutes * 60))
+
       - uses: actions/checkout@v7
 
       - uses: astral-sh/setup-uv@v10.4.1
