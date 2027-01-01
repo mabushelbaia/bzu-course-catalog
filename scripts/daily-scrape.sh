@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Daily scrape from a machine whose IP Ritaj accepts, then commit and push data/.
-# Needs the project's FlareSolverr running on localhost:8191; see README.md.
+# Needs Byparr (FlareSolverr-compatible solver) running on localhost:8191; see README.md.
 set -euo pipefail
 
 cd "$(dirname "$0")/.."

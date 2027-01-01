@@ -1,8 +1,8 @@
-"""Fetches Ritaj's public Course Browser through FlareSolverr (no login).
+"""Fetches Ritaj's public Course Browser through a FlareSolverr-compatible solver (no login).
 
-Ritaj sits behind a bot check, so plain HTTP requests are blocked; FlareSolverr runs a real browser,
-passes the check and returns the page HTML. This is the same container course-schedule uses, minus
-the authenticated session.
+Ritaj sits behind a Cloudflare Turnstile check, so plain HTTP requests are blocked. Upstream
+FlareSolverr no longer passes it; Byparr (ghcr.io/thephaseless/byparr) is a drop-in replacement
+on the same POST /v1 API that runs Camoufox and does pass it.
 """
 
 import os
@@ -11,7 +11,8 @@ import time
 
 import httpx
 
-FLARESOLVERR_URL = os.environ.get("FLARESOLVERR_URL", "http://localhost:8191/v1")
+SOLVER_URL = os.environ.get("SOLVER_URL") or os.environ.get("FLARESOLVERR_URL", "http://localhost:8191/v1")
+FLARESOLVERR_URL = SOLVER_URL  # backwards-compatible name
 # bu=182 returns every course in the university (all faculties and departments).
 COURSES_URL = "https://ritaj.birzeit.edu/hemis/courses?term={term}&bu=182&mode=CB&lang=en"
 
@@ -20,16 +21,29 @@ class FetchError(Exception):
     pass
 
 
-def wait_for_flaresolverr(retries: int = 30, delay: float = 2.0) -> None:
-    for attempt in range(retries):
+def solver_ready() -> bool:
+    """Byparr exposes GET /health; older FlareSolverr answers GET / or POST /v1 sessions.list."""
+    base = SOLVER_URL.rsplit("/v1", 1)[0]
+    for path in ("/health", "/"):
         try:
-            r = httpx.post(FLARESOLVERR_URL, json={"cmd": "sessions.list"}, timeout=10)
-            if r.json().get("status") == "ok":
-                return
+            r = httpx.get(base + path, timeout=10)
+            if r.status_code == 200 and "msg" in r.json():
+                return True
         except (httpx.HTTPError, ValueError):
             pass
+    try:
+        r = httpx.post(SOLVER_URL, json={"cmd": "sessions.list"}, timeout=10)
+        return r.json().get("status") == "ok"
+    except (httpx.HTTPError, ValueError):
+        return False
+
+
+def wait_for_flaresolverr(retries: int = 30, delay: float = 2.0) -> None:
+    for attempt in range(retries):
+        if solver_ready():
+            return
         time.sleep(delay)
-    raise FetchError(f"FlareSolverr did not answer at {FLARESOLVERR_URL}")
+    raise FetchError(f"No FlareSolverr-compatible solver (Byparr recommended) answered at {SOLVER_URL}")
 
 
 def page_title(html: str) -> str:
@@ -46,7 +60,7 @@ def fetch(url: str, attempts: int = len(BACKOFF) + 1, marker: str = "Course Brow
     last = None
     for i in range(attempts):
         try:
-            r = httpx.post(FLARESOLVERR_URL, json={"cmd": "request.get", "url": url, "maxTimeout": 90000}, timeout=150)
+            r = httpx.post(SOLVER_URL, json={"cmd": "request.get", "url": url, "maxTimeout": 90000}, timeout=150)
             data = r.json()
             sol = data.get("solution") or {}
             body = sol.get("response") or ""

@@ -42,35 +42,37 @@ Days use Ritaj's letters: `S` Sat, `U` Sun, `M` Mon, `T` Tue, `W` Wed, `R` Thu. 
 
 ## How it works
 
-- `bzu_catalog/fetch.py` asks [FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) for the page, since Ritaj is behind a bot check. `bu=182` returns the whole university in one page per semester.
+- `bzu_catalog/fetch.py` asks a [Byparr](https://github.com/ThePhaseless/Byparr) solver (same `POST /v1` API as FlareSolverr) for the page, since Ritaj is behind a Cloudflare Turnstile check. Upstream FlareSolverr's Selenium/undetected-chromedriver no longer passes it; Byparr's Camoufox does. `bu=182` returns the whole university in one page per semester.
 - `bzu_catalog/parse.py` reads the page, and Ritaj's unit tree for `departments.json` (`python -m bzu_catalog departments saved-tree.html` parses a saved copy). It is ported from dept-ops' catalog importer.
 - Ritaj lists semesters that aren't published yet; asking for one shows the current semester instead. The scraper notices and skips them, so "newest 3" means the newest 3 published semesters.
 - A semester's files are rewritten only when its data changed. Every run stamps `checked_at` in `data/index.json`, so there is one small commit a day even when nothing changed: it shows the data is current, and it keeps GitHub from pausing the schedule (it pauses scheduled workflows in repos with 60 days of no activity). Before a semester replaces its published files, `bzu_catalog/check.py` looks for the shapes a broken parse takes: no courses where there were some, courses or sections down by half since the last run, or a column gone missing across the board (meeting times, rooms, instructors, enrolment, well-formed course codes). If any turn up, that semester keeps its last good files and the run fails, so GitHub emails the repo owner instead of the site showing a broken schedule.
 
-`.github/workflows/scrape.yml` runs on demand (with optional semester codes): it starts FlareSolverr as a service container, runs the parser tests, scrapes, and commits `data/` if anything changed. Its daily schedule is disabled because GitHub-hosted runner IPs are blocked by Ritaj's Cloudflare check; see "Daily run from your machine" below.
+`.github/workflows/scrape.yml` runs once a day at 03:17 UTC (and on demand, with optional semester codes): it starts Byparr as a service container, runs the parser tests, scrapes, and commits `data/` if anything changed. GitHub-hosted runner IPs can still be blocked by Cloudflare even with a modern browser solver; if that happens, set `PROXY_SERVER` (and optionally `PROXY_USERNAME` / `PROXY_PASSWORD`) repository secrets to give Byparr a residential or WARP proxy, or run the daily scrape from your own machine as below.
 
 ## Run it locally
 
 You need [uv](https://docs.astral.sh/uv/) and Docker.
 
 ```sh
-docker run -d --name flaresolverr -p 8191:8191 flaresolverr/flaresolverr:latest
+docker run -d --name byparr -p 8191:8191 ghcr.io/thephaseless/byparr:latest
 uv run python -m bzu_catalog scrape --newest 3 --out data   # or --terms 1252 1251
 uv run python -m bzu_catalog parse saved-page.html --out data  # no network
 uv run --group dev pytest
 ```
 
+`SOLVER_URL` (or `FLARESOLVERR_URL`, still accepted) points to the solver's `/v1` endpoint, default `http://localhost:8191/v1`. Other FlareSolverr-compatible drop-ins that work with this client: [Reclassified/FlareSolverr](https://github.com/Reclassified/FlareSolverr) (nodriver + real Chrome, optional paid CAPTCHA fallback), [Solverr](https://github.com/unseensnick/Solverr) (FlareSolverr + Camoufox engines), [NoFlare](https://github.com/bitbytelab/noflare) (nodriver). Upstream `flaresolverr/flaresolverr:latest` (v3.5.2) cannot pass Ritaj's Turnstile challenge.
+
 ### Daily run from your machine
 
-GitHub-hosted runners use datacenter IPs that Ritaj's Cloudflare check often blocks, even when the same code works locally. To publish data from a machine with a clean IP, `scripts/daily-scrape.sh` runs the scrape against your local FlareSolverr and commits/pushes `data/`:
+If GitHub Actions' datacenter IP is blocked, `scripts/daily-scrape.sh` runs the scrape against your local Byparr and commits/pushes `data/`:
 
 ```sh
-docker run -d --name flaresolverr -p 8191:8191 --restart unless-stopped flaresolverr/flaresolverr:latest
+docker run -d --name byparr -p 8191:8191 --restart unless-stopped ghcr.io/thephaseless/byparr:latest
 crontab -e
 # 17 3 * * * /path/to/bzu-course-catalog/scripts/daily-scrape.sh >> /path/to/bzu-course-catalog/daily-scrape.log 2>&1
 ```
 
-Make sure `uv` is on cron's `PATH` (on macOS add `PATH=/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:/usr/bin:/bin` at the top of the crontab). GitHub Actions' scheduled scrape is disabled; `workflow_dispatch` still works for manual runs.
+Make sure `uv` is on cron's `PATH` (on macOS add `PATH=/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:/usr/bin:/bin` at the top of the crontab). Remove the `schedule:` block from `.github/workflows/scrape.yml` if you use the local cron instead, so you don't get daily failure emails from GitHub; `workflow_dispatch` still works for manual runs.
 
 ## License
 
