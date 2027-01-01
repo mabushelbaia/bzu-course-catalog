@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T19:26:42+00:00",
+ "updated_at": "2027-01-01T14:06:52+00:00",
  "years": {
   "2026/2027": {
    "source": "https://ritaj.birzeit.edu/be1/en/academic/academic-calendar/public-academic-calendar?academic-year=2026%2F2027",
@@ -62,6 +62,12 @@
      "title": "Christmas (Western) and winter break",
      "ar": "بدء عطلة عيد الميلاد المجيد (حسب التقويم الغربي) وعطلة الشتاء (8:00 صباحاً)",
      "end": "2027-01-01"
+    },
+    {
+     "date": "2027-01-05",
+     "kind": "swap",
+     "title": "Classes follow the Wednesday timetable",
+     "ar": "برنامج تدريس يوم الأربعاء"
     },
     {
      "date": "2027-01-06",

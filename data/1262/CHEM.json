@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-26T19:26:31+00:00",
+ "updated_at": "2027-01-01T14:06:15+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -15,7 +15,7 @@
  "counts": {
   "courses": 26,
   "sections": 55,
-  "instructors": 11,
+  "instructors": 10,
   "rooms": 18
  },
  "courses": [
@@ -53,9 +53,9 @@
     {
      "type": "Lecture",
      "number": "1",
-     "instructor": "Fatema Ibrahim Hasan Hamdan",
+     "instructor": "Diab T. D. Qadah",
      "instructors": [
-      "Fatema Ibrahim Hasan Hamdan"
+      "Diab T. D. Qadah"
      ],
      "enrolled": 18,
      "capacity": null,
@@ -267,9 +267,9 @@
     {
      "type": "Discussion",
      "number": "1",
-     "instructor": "Fatema Ibrahim Hasan Hamdan",
+     "instructor": "Diab T. D. Qadah",
      "instructors": [
-      "Fatema Ibrahim Hasan Hamdan"
+      "Diab T. D. Qadah"
      ],
      "enrolled": 32,
      "capacity": null,
@@ -309,7 +309,7 @@
      "instructors": [
       "Mohammed H. M. Aljabari"
      ],
-     "enrolled": 44,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -326,7 +326,7 @@
      "number": "4",
      "instructor": null,
      "instructors": [],
-     "enrolled": 40,
+     "enrolled": 39,
      "capacity": null,
      "meetings": [
       {
@@ -497,10 +497,8 @@
     {
      "type": "Lab",
      "number": "3",
-     "instructor": "Adel Jamil Khalid Al Hidmi",
-     "instructors": [
-      "Adel Jamil Khalid Al Hidmi"
-     ],
+     "instructor": null,
+     "instructors": [],
      "enrolled": 18,
      "capacity": null,
      "meetings": [
@@ -737,7 +735,7 @@
      "capacity": null,
      "meetings": [
       {
-       "day": "W",
+       "day": "M",
        "start": "12:00",
        "end": "15:50",
        "room": null,
@@ -759,7 +757,7 @@
      "instructors": [
       "Waseem Wajih Said Abo Oun"
      ],
-     "enrolled": 36,
+     "enrolled": 37,
      "capacity": null,
      "meetings": [
       {
@@ -825,7 +823,7 @@
      "instructors": [
       "Riham W. M. Qawasma"
      ],
-     "enrolled": 35,
+     "enrolled": 34,
      "capacity": null,
      "meetings": [
       {
@@ -1059,15 +1057,15 @@
      "meetings": [
       {
        "day": "W",
-       "start": "09:30",
-       "end": "10:50",
+       "start": "08:00",
+       "end": "09:20",
        "room": "SCI214",
        "building": "SCI"
       },
       {
        "day": "R",
-       "start": "09:30",
-       "end": "10:50",
+       "start": "08:00",
+       "end": "09:20",
        "room": "SCI214",
        "building": "SCI"
       }
@@ -1293,7 +1291,7 @@
      "instructors": [
       "Waseem Wajih Said Abo Oun"
      ],
-     "enrolled": 4,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {

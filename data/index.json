@@ -3,13 +3,13 @@
  "terms": {
   "1262": {
    "name": "Second Semester 2026/2027",
-   "updated_at": "2026-12-26T19:36:19+00:00",
-   "hash": "947f6111426b6733977aba62ee9569794e661e6287e5ee5ae50197b5d6ab0707",
+   "updated_at": "2027-01-01T14:06:15+00:00",
+   "hash": "c7cd6b2045d6e251f0117ab25b306ac8cfc8d0b9d63be3077dd40072cad68d5a",
    "counts": {
-    "courses": 1140,
-    "sections": 2544,
-    "instructors": 523,
-    "rooms": 246
+    "courses": 1141,
+    "sections": 2536,
+    "instructors": 522,
+    "rooms": 247
    },
    "prefixes": [
     "ACCA",
@@ -743,7 +743,7 @@
   "1261",
   "1253"
  ],
- "checked_at": "2026-12-26T19:37:27+00:00",
+ "checked_at": "2027-01-01T14:07:05+00:00",
  "current": {
   "term": "1261",
   "name": "First Semester 2026/2027",

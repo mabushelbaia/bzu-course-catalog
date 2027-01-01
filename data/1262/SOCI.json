@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-26T19:26:31+00:00",
+ "updated_at": "2027-01-01T14:06:15+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -31,7 +31,7 @@
      "instructors": [
       "Bader Mohummad Mahmuod \"Abdalrahman Alaraj\""
      ],
-     "enrolled": 74,
+     "enrolled": 75,
      "capacity": null,
      "meetings": [
       {
@@ -57,7 +57,7 @@
      "instructors": [
       "Bader Mohummad Mahmuod \"Abdalrahman Alaraj\""
      ],
-     "enrolled": 60,
+     "enrolled": 59,
      "capacity": null,
      "meetings": [
       {
@@ -90,7 +90,7 @@
      "instructors": [
       "Khaldun Atef Mahmoud Bshara"
      ],
-     "enrolled": 25,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -116,7 +116,7 @@
      "instructors": [
       "Khaldun Atef Mahmoud Bshara"
      ],
-     "enrolled": 4,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -389,7 +389,7 @@
      "instructors": [
       "Lena Mohammad Abdel-Hamid Meari"
      ],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {
@@ -413,7 +413,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": null,
      "meetings": [
       {

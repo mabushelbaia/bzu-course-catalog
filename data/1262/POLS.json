@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-26T19:26:31+00:00",
+ "updated_at": "2027-01-01T14:06:15+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -57,7 +57,7 @@
      "instructors": [
       "Imad Hassan Musa Ghayathah"
      ],
-     "enrolled": 19,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -91,7 +91,7 @@
      "number": "5",
      "instructor": null,
      "instructors": [],
-     "enrolled": 1,
+     "enrolled": 0,
      "capacity": null,
      "meetings": [
       {
@@ -108,7 +108,7 @@
      "number": "6",
      "instructor": null,
      "instructors": [],
-     "enrolled": 7,
+     "enrolled": 6,
      "capacity": null,
      "meetings": [
       {
@@ -210,7 +210,7 @@
      "instructors": [
       "Ghada Adnan Kathem Almadbouh"
      ],
-     "enrolled": 4,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -243,7 +243,7 @@
      "instructors": [
       "Imad Hassan Musa Ghayathah"
      ],
-     "enrolled": 45,
+     "enrolled": 46,
      "capacity": null,
      "meetings": [
       {
@@ -403,7 +403,7 @@
      "instructors": [
       "Lourdes B. A. Habash"
      ],
-     "enrolled": 21,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -665,7 +665,7 @@
      "instructors": [
       "Hani Mahmoud Abed Mousa"
      ],
-     "enrolled": 15,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {

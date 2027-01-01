@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-26T19:26:31+00:00",
+ "updated_at": "2027-01-01T14:06:15+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -382,7 +382,7 @@
      "instructors": [
       "Ahmad So'Ud Salim Hamo"
      ],
-     "enrolled": 11,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -453,7 +453,7 @@
      "instructors": [
       "Mayyada Ismae'L Hasan Badawi"
      ],
-     "enrolled": 27,
+     "enrolled": 29,
      "capacity": null,
      "meetings": [
       {
@@ -602,7 +602,7 @@
      "instructors": [
       "Omar Mohammad As'Ad Rahal"
      ],
-     "enrolled": 28,
+     "enrolled": 29,
      "capacity": null,
      "meetings": [
       {
@@ -661,7 +661,7 @@
      "instructors": [
       "Mohammad Wajeeh Mohammad Hanini"
      ],
-     "enrolled": 29,
+     "enrolled": 30,
      "capacity": null,
      "meetings": [
       {
@@ -725,7 +725,7 @@
      "instructors": [
       "Jehad Yousif Abd-Alrahman Alayasa"
      ],
-     "enrolled": 41,
+     "enrolled": 42,
      "capacity": null,
      "meetings": [
       {
@@ -758,7 +758,7 @@
      "instructors": [
       "Farid Mohammad Farid Irshaid"
      ],
-     "enrolled": 45,
+     "enrolled": 46,
      "capacity": null,
      "meetings": [
       {
@@ -824,7 +824,7 @@
      "instructors": [
       "Nour Hatem Ahmad Mattour"
      ],
-     "enrolled": 25,
+     "enrolled": 26,
      "capacity": null,
      "meetings": [
       {
@@ -850,7 +850,7 @@
      "instructors": [
       "Nour Hatem Ahmad Mattour"
      ],
-     "enrolled": 14,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -975,7 +975,7 @@
      "instructors": [
       "Mohammed Abdel-Qader Mohammed Abu Zayed/Qoud"
      ],
-     "enrolled": 40,
+     "enrolled": 41,
      "capacity": null,
      "meetings": [
       {
@@ -1067,7 +1067,7 @@
      "instructors": [
       "Abeer Sufyan Abdeqader Musleh"
      ],
-     "enrolled": 28,
+     "enrolled": 29,
      "capacity": null,
      "meetings": [
       {
@@ -1093,7 +1093,7 @@
      "instructors": [
       "Abeer Sufyan Abdeqader Musleh"
      ],
-     "enrolled": 22,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -1249,7 +1249,7 @@
      "instructors": [
       "Ayman Elias Yousef Zaru"
      ],
-     "enrolled": 14,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -1282,7 +1282,7 @@
      "instructors": [
       "Mohammed Abdel-Qader Mohammed Abu Zayed/Qoud"
      ],
-     "enrolled": 45,
+     "enrolled": 47,
      "capacity": null,
      "meetings": [
       {

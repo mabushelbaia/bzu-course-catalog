@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-26T19:26:31+00:00",
+ "updated_at": "2027-01-01T14:06:15+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -160,7 +160,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 30,
+     "enrolled": 29,
      "capacity": null,
      "meetings": [
       {
@@ -177,7 +177,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 11,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -236,7 +236,7 @@
      "instructors": [
       "Jumane Ali Mustafa Qunnaisse"
      ],
-     "enrolled": 30,
+     "enrolled": 31,
      "capacity": null,
      "meetings": [
       {
@@ -287,7 +287,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 7,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {
@@ -358,7 +358,7 @@
      "instructors": [
       "Nasser Aldden J. K. Khasib"
      ],
-     "enrolled": 12,
+     "enrolled": 13,
      "capacity": null,
      "meetings": [
       {
@@ -391,7 +391,7 @@
      "instructors": [
       "Nashaat A. A. Aqtash"
      ],
-     "enrolled": 8,
+     "enrolled": 9,
      "capacity": null,
      "meetings": [
       {
@@ -594,7 +594,7 @@
      "number": "2",
      "instructor": null,
      "instructors": [],
-     "enrolled": 9,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {
@@ -611,7 +611,7 @@
      "number": "1",
      "instructor": null,
      "instructors": [],
-     "enrolled": 18,
+     "enrolled": 17,
      "capacity": null,
      "meetings": [
       {
@@ -630,7 +630,7 @@
      "instructors": [
       "Khalid Saleem Yousif Salameh"
      ],
-     "enrolled": 18,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -656,7 +656,7 @@
      "instructors": [
       "Walid Omar Awad Shurafa"
      ],
-     "enrolled": 4,
+     "enrolled": 3,
      "capacity": null,
      "meetings": [
       {
@@ -689,7 +689,7 @@
      "instructors": [
       "Walid Omar Awad Shurafa"
      ],
-     "enrolled": 9,
+     "enrolled": 10,
      "capacity": null,
      "meetings": [
       {

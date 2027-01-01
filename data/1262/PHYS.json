@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-26T19:26:31+00:00",
+ "updated_at": "2027-01-01T14:06:15+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -13,8 +13,8 @@
  },
  "prefix": "PHYS",
  "counts": {
-  "courses": 19,
-  "sections": 65,
+  "courses": 20,
+  "sections": 66,
   "instructors": 9,
   "rooms": 19
  },
@@ -67,7 +67,7 @@
      "instructors": [
       "Wafaa Khaled Yehya Khater"
      ],
-     "enrolled": 21,
+     "enrolled": 22,
      "capacity": null,
      "meetings": [
       {
@@ -86,7 +86,7 @@
      "instructors": [
       "Abdallah Salahedin Saleh Sayyed Ahmad"
      ],
-     "enrolled": 20,
+     "enrolled": 23,
      "capacity": null,
      "meetings": [
       {
@@ -122,7 +122,7 @@
      "instructors": [
       "Mohammad Abedalqader Ismail T.Amawi"
      ],
-     "enrolled": 23,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -213,7 +213,7 @@
      "number": "11",
      "instructor": null,
      "instructors": [],
-     "enrolled": 24,
+     "enrolled": 23,
      "capacity": null,
      "meetings": [
       {
@@ -232,7 +232,7 @@
      "instructors": [
       "Eman Abd Alrahem Dawod Raddad"
      ],
-     "enrolled": 22,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -285,11 +285,11 @@
     {
      "type": "Lecture",
      "number": "15",
-     "instructor": "Eman Abd Alrahem Dawod Raddad",
+     "instructor": "Wafaa Khaled Yehya Khater",
      "instructors": [
-      "Eman Abd Alrahem Dawod Raddad"
+      "Wafaa Khaled Yehya Khater"
      ],
-     "enrolled": 23,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -389,7 +389,7 @@
      "instructors": [
       "Khalid Fathi Abdalrazzaq Eid"
      ],
-     "enrolled": 18,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -719,7 +719,7 @@
        "day": "W",
        "start": "08:00",
        "end": "08:50",
-       "room": "SCI214",
+       "room": "SCI113",
        "building": "SCI"
       }
      ]
@@ -906,6 +906,39 @@
        "start": "11:00",
        "end": "11:50",
        "room": "SCI113",
+       "building": "SCI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "PHYS1331",
+   "prefix": "PHYS",
+   "name": "GENERAL PHYSICS FOR PHARMACY",
+   "sections": [
+    {
+     "type": "Lecture",
+     "number": "1",
+     "instructor": "Eman Abd Alrahem Dawod Raddad",
+     "instructors": [
+      "Eman Abd Alrahem Dawod Raddad"
+     ],
+     "enrolled": 1,
+     "capacity": null,
+     "meetings": [
+      {
+       "day": "S",
+       "start": "14:00",
+       "end": "15:20",
+       "room": "SCI214",
+       "building": "SCI"
+      },
+      {
+       "day": "M",
+       "start": "14:00",
+       "end": "15:20",
+       "room": "SCI214",
        "building": "SCI"
       }
      ]
@@ -1212,7 +1245,7 @@
      "instructors": [
       "Isma'El Daoud Mohummad Badran"
      ],
-     "enrolled": 15,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -1304,7 +1337,7 @@
      "instructors": [
       "Khalid Fathi Abdalrazzaq Eid"
      ],
-     "enrolled": 8,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -1323,7 +1356,7 @@
      "instructors": [
       "Khalid Fathi Abdalrazzaq Eid"
      ],
-     "enrolled": 8,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -1415,7 +1448,7 @@
      "instructors": [
       "Mohammad Abedalqader Ismail T.Amawi"
      ],
-     "enrolled": 7,
+     "enrolled": 8,
      "capacity": null,
      "meetings": [
       {

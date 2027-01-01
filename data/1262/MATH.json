@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2026-12-26T19:36:19+00:00",
+ "updated_at": "2027-01-01T14:06:15+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -661,7 +661,7 @@
      "instructors": [
       "Mohammad Yousef Hejaze Madiah"
      ],
-     "enrolled": 43,
+     "enrolled": 44,
      "capacity": null,
      "meetings": [
       {
@@ -687,7 +687,7 @@
      "instructors": [
       "Mohammad Yousef Hejaze Madiah"
      ],
-     "enrolled": 52,
+     "enrolled": 51,
      "capacity": null,
      "meetings": [
       {
@@ -1085,7 +1085,7 @@
      "instructors": [
       "Farah Gh. S. Omar"
      ],
-     "enrolled": 92,
+     "enrolled": 93,
      "capacity": null,
      "meetings": [
       {
@@ -1111,7 +1111,7 @@
      "instructors": [
       "Mohammad Yousef Hejaze Madiah"
      ],
-     "enrolled": 37,
+     "enrolled": 36,
      "capacity": null,
      "meetings": [
       {
@@ -1221,7 +1221,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 23,
+     "enrolled": 24,
      "capacity": null,
      "meetings": [
       {
@@ -1255,7 +1255,7 @@
      "number": "5",
      "instructor": null,
      "instructors": [],
-     "enrolled": 8,
+     "enrolled": 7,
      "capacity": null,
      "meetings": [
       {
@@ -1342,7 +1342,7 @@
      "instructors": [
       "Mohammad Tahseen Mustafa Ishtayeh"
      ],
-     "enrolled": 28,
+     "enrolled": 29,
      "capacity": null,
      "meetings": [
       {
@@ -1359,7 +1359,7 @@
      "number": "11",
      "instructor": null,
      "instructors": [],
-     "enrolled": 12,
+     "enrolled": 11,
      "capacity": null,
      "meetings": [
       {
@@ -1461,7 +1461,7 @@
      "instructors": [
       "Maher Mohammad Abdallah Abdallatif"
      ],
-     "enrolled": 21,
+     "enrolled": 20,
      "capacity": null,
      "meetings": [
       {
@@ -1553,7 +1553,7 @@
      "instructors": [
       "Khaleel I. K. Anaya"
      ],
-     "enrolled": 15,
+     "enrolled": 16,
      "capacity": null,
      "meetings": [
       {
@@ -1612,7 +1612,7 @@
      "instructors": [
       "Ala Ata Abdelhady Talahmeh"
      ],
-     "enrolled": 14,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -1645,7 +1645,7 @@
      "instructors": [
       "Mohammad Ali Deib Saleh"
      ],
-     "enrolled": 13,
+     "enrolled": 14,
      "capacity": null,
      "meetings": [
       {
@@ -1678,7 +1678,7 @@
      "instructors": [
       "Hani Majed Izzo Kabajah"
      ],
-     "enrolled": 6,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -1801,7 +1801,7 @@
      "instructors": [
       "Mohammad Ali Deib Saleh"
      ],
-     "enrolled": 4,
+     "enrolled": 5,
      "capacity": null,
      "meetings": [
       {
@@ -1827,7 +1827,7 @@
      "instructors": [
       "Alaeddin Elayyan Alaeddin Elayyan"
      ],
-     "enrolled": 3,
+     "enrolled": 4,
      "capacity": null,
      "meetings": [
       {
