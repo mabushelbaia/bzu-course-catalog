@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2027-01-01T14:06:15+00:00",
+ "updated_at": "2027-01-02T10:44:37+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -232,7 +232,7 @@
      "instructors": [
       "Eman Abd Alrahem Dawod Raddad"
      ],
-     "enrolled": 24,
+     "enrolled": 23,
      "capacity": null,
      "meetings": [
       {
@@ -289,7 +289,7 @@
      "instructors": [
       "Wafaa Khaled Yehya Khater"
      ],
-     "enrolled": 20,
+     "enrolled": 21,
      "capacity": null,
      "meetings": [
       {
@@ -560,7 +560,7 @@
      "instructors": [
       "Zafer M. A. Hawash"
      ],
-     "enrolled": 193,
+     "enrolled": 192,
      "capacity": null,
      "meetings": [
       {
@@ -612,7 +612,7 @@
      "instructors": [
       "Hazem Sadee Abdul Rahman Abu Sara"
      ],
-     "enrolled": 149,
+     "enrolled": 150,
      "capacity": null,
      "meetings": [
       {
@@ -769,7 +769,7 @@
      "instructors": [
       "Eman Abd Alrahem Dawod Raddad"
      ],
-     "enrolled": 58,
+     "enrolled": 57,
      "capacity": null,
      "meetings": [
       {
@@ -879,7 +879,7 @@
      "instructors": [
       "Wafaa Khaled Yehya Khater"
      ],
-     "enrolled": 45,
+     "enrolled": 46,
      "capacity": null,
      "meetings": [
       {

@@ -1,7 +1,7 @@
 {
  "term": "1261",
  "name": "First Semester 2026/2027",
- "updated_at": "2026-11-14T16:23:19+00:00",
+ "updated_at": "2027-01-02T10:45:05+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1261&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -458,7 +458,7 @@
      "instructors": [
       "Rula Imad Al-Din Said Bakeer"
      ],
-     "enrolled": 130,
+     "enrolled": 129,
      "capacity": null,
      "meetings": [
       {
@@ -688,7 +688,7 @@
      "instructors": [
       "Isma'El Daoud Mohummad Badran"
      ],
-     "enrolled": 37,
+     "enrolled": 36,
      "capacity": null,
      "meetings": [
       {

@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2027-01-01T14:06:15+00:00",
+ "updated_at": "2027-01-02T10:44:37+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -168,7 +168,7 @@
      "instructors": [
       "Bashar Shukri Hanna Al Qara'"
      ],
-     "enrolled": 120,
+     "enrolled": 121,
      "capacity": null,
      "meetings": [
       {
@@ -659,7 +659,7 @@
      "instructors": [
       "Shadi Ahmad Fayez Alhaj"
      ],
-     "enrolled": 26,
+     "enrolled": 25,
      "capacity": null,
      "meetings": [
       {

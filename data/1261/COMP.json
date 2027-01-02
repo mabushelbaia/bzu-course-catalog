@@ -1,7 +1,7 @@
 {
  "term": "1261",
  "name": "First Semester 2026/2027",
- "updated_at": "2026-12-15T23:08:56+00:00",
+ "updated_at": "2027-01-02T10:45:05+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1261&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -546,7 +546,7 @@
      "instructors": [
       "Fadi Atta Aredi Khalil"
      ],
-     "enrolled": 47,
+     "enrolled": 46,
      "capacity": null,
      "meetings": [
       {
@@ -850,7 +850,7 @@
      "instructors": [
       "Refat T. A. Othman"
      ],
-     "enrolled": 20,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {

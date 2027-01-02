@@ -1,7 +1,7 @@
 {
  "term": "1262",
  "name": "Second Semester 2026/2027",
- "updated_at": "2027-01-01T14:06:15+00:00",
+ "updated_at": "2027-01-02T10:44:37+00:00",
  "source": "https://ritaj.birzeit.edu/hemis/courses?term=1262&bu=182&mode=CB&lang=en",
  "days": {
   "S": "Sat",
@@ -372,7 +372,7 @@
      "instructors": [
       "Tasnim M. A. Zayet"
      ],
-     "enrolled": 20,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -391,7 +391,7 @@
      "instructors": [
       "Refat T. A. Othman"
      ],
-     "enrolled": 25,
+     "enrolled": 26,
      "capacity": null,
      "meetings": [
       {
@@ -537,7 +537,7 @@
      "instructors": [
       "Tasnim M. A. Zayet"
      ],
-     "enrolled": 20,
+     "enrolled": 19,
      "capacity": null,
      "meetings": [
       {
@@ -594,7 +594,7 @@
      "instructors": [
       "Refat T. A. Othman"
      ],
-     "enrolled": 11,
+     "enrolled": 12,
      "capacity": null,
      "meetings": [
       {
@@ -2004,7 +2004,7 @@
      "instructors": [
       "Refat T. A. Othman"
      ],
-     "enrolled": 16,
+     "enrolled": 15,
      "capacity": null,
      "meetings": [
       {
@@ -2252,7 +2252,7 @@
      "number": "3",
      "instructor": null,
      "instructors": [],
-     "enrolled": 47,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -2285,7 +2285,7 @@
      "instructors": [
       "Adel Abdul Mughani Abdul Ghani Taweel"
      ],
-     "enrolled": 46,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -2902,7 +2902,7 @@
      "instructors": [
       "Ahmed A. A. Abusnaina"
      ],
-     "enrolled": 2,
+     "enrolled": 3,
      "capacity": null,
      "meetings": []
     },
@@ -3263,7 +3263,7 @@
      "instructors": [
       "Hafez Ali Hafez Barghouthi"
      ],
-     "enrolled": 46,
+     "enrolled": 45,
      "capacity": null,
      "meetings": [
       {
@@ -3457,7 +3457,7 @@
      "instructors": [
       "Mohammed A. A. Husseinali"
      ],
-     "enrolled": 47,
+     "enrolled": 46,
      "capacity": null,
      "meetings": [
       {
